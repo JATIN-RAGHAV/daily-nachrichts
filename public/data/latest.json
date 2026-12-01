@@ -1,1685 +1,1183 @@
 {
- "edition": "Monday 30 November 2026",
- "generated": "2026-11-30 10:41 UTC (16:11 IST)",
- "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
- "headline": "Parliament takes up delimitation, Spain's right wins a majority, India grows 7.9%, and the Saudi-Houthi fight widens",
- "standfirst": "In India, Parliament began its special sitting on the delimitation bills, with a Lok Sabha vote expected on 1 December, and growth came in at 7.9%. On /geo/, the People's Party and Vox won a majority in Spain. On /krieg/, a Saudi-led coalition struck Yemen's Ras Isa port, the Houthis threatened Saudi Red Sea ports and Pakistan said it will send troops to Saudi Arabia. In tech, rumors of an AI codebreaking result are unconfirmed. On /cinema/, Sunrise on the Reaping won the Thanksgiving weekend.",
- "notes": [
-  "Phoenix run for 30 November, started by hand at 16:11 IST and assembled by Claude Sonnet 5.5 (claude-sonnet-5-5) with one research agent per board; it covers news since the 29 November run. No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check). The movie subreddit feeds had returned nothing when the cards were written, so no Cinema card has a Reddit rank. Two /tech/ stories involve Anthropic or its Claude models, and Anthropic makes the model that wrote this edition.",
-  "Tech: Read: HN front page list (hn.jsonl), the linked pages cited in sources, three HN discussions (first 100,000 characters only), Techmeme (about the first 200,000 characters), and extended searches.",
-  "Tech: The owner's X feed was not reachable (no browser).",
-  "Tech: Refused with HTTP 403 and not requested again: jannis.io (EUR 1 inbox post), videocardz.com, radar.cloudflare.com, coinbase.com blog, bloomberg.com, invezz.com. Coinbase's statement is cited through CoinDesk; Bloomberg through TrendForce.",
-  "Tech: Andrew Curran's X post was not read: twitter.com returned a redirect to x.com, which was not followed. Its content comes from secondary reports.",
-  "Tech: The CIRG story and the dwarf planet story involve Anthropic's Claude; both are attributed. No Minor Planet Center record was checked. Anthropic's July post is cited only through The Terminal's summary.",
-  "Tech: The Anthropic Riemann hypothesis claim (20 November, per CoinDesk) is before the window and unverified; not run as a story. An aggregator claim of an Anthropic IPO share fall was not checked and left out.",
-  "Tech: SAP (27 November) and the New York toy law (24 November) predate the window; included because they were not in the previous edition and are still circulating. SpaceX-Tesla figures are second-hand from the WSJ; the WSJ article was not read.",
-  "Tech: Left out for possible overlap with another board: SpaceX's denial of a Washington Post report that Iran used Starlink against US forces (UPI, CNBC, TechCrunch, Al Jazeera). It is widely covered; the editor should check that Krieg or Geopolitics carries it, or add it to Tech.",
-  "Tech: Also left out: OpenAI's counterclaim against Apple and the Allstate outage (both before the window), Cyber Monday (forecast only, no results yet), Samsung humanoid prototype and Ziina's $52M raise (headline only, not read), post-quantum adoption (HN 288, no figures obtainable), an Ask HN complaint about an Apple developer suspension (single account), self-hosted software factory and other HN essays and hobby posts. Non-tech HN items (Ozempic, Munger, Great Lakes ship, cyanobacteria, Othello) were excluded.",
-  "Geopolitics: Read: ground.news/daily-briefing (8 stories listed, dated 29 November, none new for this board; only article counts shown). ground.news/interest/world came back empty.",
-  "Geopolitics: X accounts @aravind and @keshavbedi were not read (no browser).",
-  "Geopolitics: Refused or failed, not retried: CNN Spain article (HTTP 451), nacionale.com OPEC article (403), KFGO Israel explainer (403), US News Albania article (timeout; cited from search results only). CNN, Haaretz, UPI Kim and Investing.com links come from search results, not page reads. abstimmungen.admin.ch returned no figures.",
-  "Geopolitics: Swiss arms result: swissinfo and tafs.uz give 54.3% yes; UPI's page showed 52.3% yes against 45.7% no, which does not add to 100, so it was not used.",
-  "Geopolitics: Spain: PP plus Vox is 184 seats; some outlets give 186 or 187 counting the PP's Navarre ally UPN.",
-  "Geopolitics: The Ynetnews Israel article shows no publication date; read as 29 November from its content.",
-  "Geopolitics: Left out: France's revised Q3 GDP fall of 0.2% (released 27 November, before the window); COP31 ending without an overarching deal on 22 November (old); Taiwan and Victoria follow-ups (no new development found).",
-  "Geopolitics: No major new disaster dated 29-30 November was found; search indexing by day is weak, so one could be missed.",
-  "Geopolitics: War and India-focused stories left to other agents.",
-  "Krieg: Read via WebFetch: Al Jazeera, Khaleej Times, The National, CNBC, CBS, France 24, The Hill, Pajhwok, PBS, KSAT, Euronews, Eye Radio, Daily Excelsior, Burgas Media, Yahoo News UK, Euromaidan Press, Arab News and others.",
-  "Krieg: Refused or failed, not retried: nacionale.com (403), arabnews.com Gaza force article (403), ethiopiaobserver.com (409), usnews.com Myanmar article (timeout), sabcnews.com (certificate error; SABC figures come from the search result only).",
-  "Krieg: Kuwait Times, Business Recorder, NBC News, US News (28 November) and UPI-style syndication links include pages seen in search results rather than read in full.",
-  "Krieg: Left out for lack of dated news in the window: India-Pakistan, Pakistan-Afghanistan (latest found mid to late November), Sahel/Mali, Somalia, Nigeria (latest 24 November), Ethiopia-Tigray (nothing found beyond the 28 November fighting already carried). The 26 November Kuwait drone strike that killed two Italians predates the window.",
-  "Krieg: No new armed conflict was found. No new Russia sanctions or Ukraine aid announcement dated in the window was confirmed.",
-  "Krieg: Unverified: IRGC tanker mine claims, Houthi strike claims, Yemeni government and Houthi battle figures, Ukraine's Berdiansk toll claim, Starlink report. Ukraine casualty counts are preliminary.",
-  "India: X accounts @aravind and @keshavbedi not read (no browser connected).",
-  "India: Read: Ground News India interest page (no dates; source counts for only four stories) plus extended web searches and the pages cited.",
-  "India: Refused, not retried: Business Standard GDP and markets pages (403), two Deccan Herald pages (403), ANI delimitation page (403), two Zee Business pages (402), The Statesman (403). Material attributed to Business Standard, Zee Business and The Statesman comes from search result text only.",
-  "India: Unverified or conflicting: debate hours (16 per ThePrint, 14 per Hans India); government's claimed 370 to 371 supporters; Satna toll (15 early, 26 most common, 27 in one outlet); services GVA 10% seen only in search text.",
-  "India: Pending at 16:11 IST on 30 November: Tata Sons board outcome, Gukesh-Sindarov game 6, Christchurch day 5, delimitation vote.",
-  "India: Left out: Home Ministry digital citizenship certificate rules (notified 26 to 27 November, before the window); Pawan Khera Section 153A order reserved (thin sourcing); Zubeen Garg bail hearing (no outcome found); Jharkhand Ramgarh crash on 29 November (one aggregator, not confirmed); IORA Delhi Communique; Ground News mention of a 5.5 earthquake in northern India (undated, not checked); war and film items.",
-  "India: Previous stories not repeated for lack of new developments found: Thiruparankundram lamp, Youth Congress and Meta, Sonia Gandhi electoral roll, women's hockey, Pauri crash, India-Denmark plan, Hockey India elections.",
-  "Cinema: Read: AP box office story (ABC News, News4JAX), Deadline figures as syndicated on Yahoo, Bollywood Hungama news page and box office report, Sacnilk, Business Today, ScreenStat, Box Office Worldwide, Yahoo on Fincher.",
-  "Cinema: Reddit: reddit.txt was empty both times it was checked during this run, so no subreddit heat went into any score.",
-  "Cinema: Moctale was not fetched because it is behind a bot check.",
-  "Cinema: The Hollywood Reporter section page redirected to its tollbit paid bot gate, which was not followed. Deadline, Variety and THR were not fetched.",
-  "Cinema: businesstoday.com.my returned HTTP 403 and was not retried. Koimoi and Pinkvilla pages were not read.",
-  "Cinema: A search summary gave Hexed's budget as $90 million; the AP and Deadline pages as read give about $200 million, which is used here.",
-  "Cinema: Left out: Mike Love's death (a musician, not a film story), Diljit Dosanjh's Bengaluru concert after a bomb threat (a concert, not cinema), Patrick Stewart tributes dated before the window, and blind-item gossip.",
-  "Cinema: All box office figures are estimates. Scores rest on outlet breadth only."
- ],
- "sections": [
-  {
-   "id": "tech",
-   "title": "Tech",
-   "blurb": "Talk of an unpublished AI codebreaking result, a possible SpaceX-Tesla merger and an EU rule that stopped a cheap email service lead the day.",
-   "stories": [
+  "edition": "Tuesday 1 December 2026",
+  "generated": "2026-12-01 02:05 UTC (07:35 IST)",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "headline": "Anthropic's lattice papers land, the Lok Sabha votes on delimitation, the US blows up an Iranian mine drone, and the DPP gains in Taiwan",
+  "standfirst": "In tech, Anthropic published its lattice cryptography papers and 21 cryptographers said the attack does not threaten today's post-quantum standards. In India, the Lok Sabha votes at 4 pm on the delimitation bills, which need 361 votes. On /krieg/, US forces destroyed an Iranian sea drone laying mines in Hormuz, and Israel signed the status of forces deal for the Gaza stabilisation force. On /geo/, Taiwan's ruling DPP had its best local election in a decade. On /cinema/, Ramayana Part 1 neared Rs 976 crore net in India.",
+  "notes": [
+    "Phoenix run for 1 December, started by hand at 07:35 IST and assembled by Claude Opus 5.5 (claude-opus-5-5); it covers news since the 30 November run. No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check).",
+    "Several /tech/ stories involve Anthropic or its Claude models, and Anthropic makes the model that wrote this edition.",
+    "Tech: Read: HN front page list (hn.jsonl), the linked pages cited in sources (14 of 15 read; the transistor history page had moved and was not read), and extended searches. The X feed was not reachable (no browser).",
+    "Tech: An HN post about the death of the developer of the LLM tool Heretic rests on one Reddit post and could not be confirmed, so it is not carried.",
+    "Geo and Krieg: Ground News home page was read only in part (cut before the latest stories list). The Ground News World page returned empty. The rest comes from extended searches.",
+    "India: Ground News India page was read in full. A Ground News item said a BJP MP had died; no outlet found confirms it, so it is not carried.",
+    "India: The Lok Sabha vote on the delimitation bills is due at 4 pm IST on 1 December, after this edition was written; the result is not in this edition.",
+    "Cinema: The movie subreddit feeds had returned nothing when the cards were written, so no Cinema card has a Reddit rank. The 36th Gotham Awards Best Feature winner was not found in the sources read."
+  ],
+  "sections": [
     {
-     "id": "ai-cryptanalysis-rumors-review-group",
-     "title": "Rumors that Anthropic's AI has made a codebreaking advance are spreading, and 21 cryptographers have formed a group to review such claims.",
-     "summary": "No paper or Anthropic announcement describes the rumored result as of 30 November, and nobody has publicly shown that AI can break widely used encryption.",
-     "score": 88,
-     "heat": "HN 454 points/395 comments (day's max 858); CyberScoop, CoinDesk, SiliconANGLE, The Block, Semafor, NY Post and Business Today listed on Techmeme; still escalating",
-     "tags": [
-      "security",
-      "AI",
-      "cryptography",
-      "Anthropic"
-     ],
-     "about": "Anthropic is the company that makes the Claude AI models. Cryptanalysis is the study of how to break encryption.",
-     "unverified": true,
-     "link": {
-      "name": "Cryptography Incident Review Group",
-      "url": "https://cirg.org/"
-     },
-     "detail": [
-      "The Hacker News discussion linked an X post by Andrew Curran titled there as saying Anthropic has made a major breakthrough in theoretical cryptanalysis. The post itself was not read for this edition. The Terminal reported that Curran's 29 November post points to a closed MIT workshop on 17 November, that he does not claim to have seen the result, and that no paper, ePrint entry or Anthropic statement describes it.",
-      "The Cryptography Incident Review Group's website lists 21 members, among them Dan Boneh, Matthew Green, Yael Tauman Kalai and Vinod Vaikuntanathan. It says the group advises on how to disclose a break, tell those affected and plan for resilience. Its statement was still marked forthcoming. Anthropic engineer Steve Weis shared the group and then said it is independent and not an Anthropic group, CyberScoop reported.",
-      "Cryptographer Scott Aaronson wrote on 27 November that he has specific information that the labs will soon release a major breakthrough in theoretical cryptanalysis that will not put deployed systems in imminent danger. He said he had no specific, actionable information about the more alarming rumors. This is his account and the work has not been published.",
-      "CoinDesk reported that Coinbase said on 28 November it had found no AI breakthrough posing an immediate, practical threat to current cryptography. Claims that an AI lab has broken RSA are unconfirmed.",
-      "The documented work is older and narrower. As summarised by The Terminal, Anthropic reported on 28 July a key-recovery attack that roughly halves the effective key size of HAWK, a candidate post-quantum signature scheme, and a faster attack on a reduced 7-round version of AES-128. Anthropic said the AES result has no practical impact.",
-      "Hacker News commenters were largely skeptical, saying the claim was vague and may amount to marketing."
-     ],
-     "sources": [
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50691466"
-      },
-      {
-       "name": "CyberScoop",
-       "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
-      },
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
-      },
-      {
-       "name": "Scott Aaronson",
-       "url": "https://scottaaronson.blog/?p=10387"
-      },
-      {
-       "name": "The Terminal",
-       "url": "https://theterminal.space/security/anthropic-lattice-cryptanalysis-rumour-vs-july-record"
-      },
-      {
-       "name": "CIRG",
-       "url": "https://cirg.org/"
-      }
-     ]
+      "id": "tech",
+      "title": "Tech",
+      "blurb": "Anthropic's lattice cryptography papers, an open-source Rust driver for Nvidia GPUs, and dueling safety essays from Anthropic and OpenAI lead the day.",
+      "stories": [
+        {
+          "id": "anthropic-lattice-papers-cirg",
+          "title": "Anthropic published papers claiming a quantum attack on some lattice problems, and a review group of cryptographers says it does not threaten today's post-quantum encryption standards.",
+          "summary": "The Cryptography Incident Review Group said on 30 November that the attack would cost far more than known attacks on the NIST standards ML-KEM and ML-DSA, and it urged everyone to keep moving to post-quantum encryption.",
+          "score": 93,
+          "heat": "Three HN threads: the leaked paper title 516 points/710 comments, the CIRG assessment 315/204, the paper itself 166/66 (day's max 802); covered by Crypto Briefing, OfficeChai and crypto-market sites; escalating, after days of rumors",
+          "tags": [
+            "security",
+            "cryptography",
+            "AI",
+            "Anthropic",
+            "quantum"
+          ],
+          "about": "Lattice cryptography is the math behind ML-KEM and ML-DSA, the post-quantum encryption and signature standards that NIST chose to replace RSA-style systems. The Cryptography Incident Review Group (CIRG) is a group of 21 cryptographers set up to review claimed breaks.",
+          "link": {
+            "name": "CIRG initial assessment",
+            "url": "https://cirg.org/statements/1/"
+          },
+          "detail": [
+            "Anthropic shared its results with several CIRG members on 16 November and published them on 30 November, ending a week of rumors about an AI codebreaking result. The main paper, posted to Anthropic's formal-math repository on GitHub, claims a quasi-polynomial-time quantum algorithm against some module-lattice problems, including some versions of Ring-LWE and Module-LWE. Coverage by Crypto Briefing says the main paper runs to 283 pages and that its authors call the attack \"galactic\", meaning it works only in theory at huge sizes.",
+            "CIRG's statement, dated 30 November, says the attack needs vastly more computation than the best known attacks against ML-KEM and ML-DSA. Its footnotes say even 2 to the power 1,000 quantum operations would fall far short of the attack's cost against the smallest parameter sets, ML-KEM-512 and ML-DSA-44.",
+            "CIRG also says Anthropic reported no improvement in classical attacks on mainstream lattice schemes and no quantum improvement against unstructured lattices, which it treats as support for those schemes.",
+            "CIRG recommends continuing the move to post-quantum cryptography, choosing the highest security level, using hybrid designs that combine schemes based on different math, asking NIST to standardize more diverse schemes, and asking frontier AI labs to share such findings.",
+            "Coinbase had said on 28 November that it found no AI result posing an immediate, practical threat to current cryptography. Nothing published so far shows that deployed encryption can be broken."
+          ],
+          "sources": [
+            {
+              "name": "CIRG statement 1",
+              "url": "https://cirg.org/statements/1/"
+            },
+            {
+              "name": "Anthropic formal-math paper (GitHub)",
+              "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/"
+            },
+            {
+              "name": "HN discussion (CIRG)",
+              "url": "https://news.ycombinator.com/item?id=50707834"
+            },
+            {
+              "name": "HN discussion (leaked title)",
+              "url": "https://news.ycombinator.com/item?id=50701252"
+            }
+          ]
+        },
+        {
+          "id": "nvdriver-rust-nvidia",
+          "title": "Nvdriver, a clean-room open-source Linux kernel driver for Nvidia GPUs written in Rust, topped Hacker News.",
+          "summary": "Its makers say it replaces Nvidia's closed driver, runs unmodified CUDA and PyTorch, and removes software locks such as the mining-card compute limit and vGPU licensing.",
+          "score": 85,
+          "heat": "HN 802 points/401 comments, the day's top story; 1.8k GitHub stars; still rising",
+          "tags": [
+            "open source",
+            "Linux",
+            "Rust",
+            "GPU",
+            "Nvidia"
+          ],
+          "link": {
+            "name": "nvdriver on GitHub",
+            "url": "https://github.com/QuixiAI/nvdriver"
+          },
+          "detail": [
+            "The QuixiAI/nvdriver repository, under the MIT license, holds a no_std Rust kernel module that its README presents as a drop-in replacement for Nvidia's proprietary kernel driver. It says unmodified CUDA, PyTorch and nvidia-smi work on top of it.",
+            "On eight Tesla V100 cards the README reports passing 77 of 77 CUDA parity checks against Nvidia's 580.178.04 driver. It also raises the V100's HBM2 memory clock from 877.5 MHz to 1,107 MHz, which it gives as 26.2% more bandwidth.",
+            "The README lists Maxwell, Pascal and the Turing-through-Rubin generations as verified offline but still waiting for tests on physical hardware. Removing licensing locks may conflict with Nvidia's terms; these are the project's own claims and have not been independently tested."
+          ],
+          "sources": [
+            {
+              "name": "nvdriver README",
+              "url": "https://github.com/QuixiAI/nvdriver"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50698903"
+            }
+          ]
+        },
+        {
+          "id": "amodei-pace-frontier-part-2",
+          "title": "Anthropic CEO Dario Amodei says Anthropic has delayed its next pretraining run by at least six weeks, to January, and asks Congress for AI speed limits.",
+          "summary": "In his essay \"We Must Pace the Frontier, Part 2\", Amodei proposes five principles for frontier AI law, including a 60 to 90 day wait before a much stronger model can help build the next one.",
+          "score": 80,
+          "heat": "HN 369 points/752 comments, the day's second-busiest discussion; CNBC and many AI sites; same day as OpenAI's safety essay",
+          "tags": [
+            "AI",
+            "policy",
+            "Anthropic",
+            "safety"
+          ],
+          "link": {
+            "name": "We Must Pace the Frontier, Part 2",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          },
+          "detail": [
+            "Amodei's five proposed principles are risk assessment requirements, mandatory testing and auditing, embedded evaluators with employee-like access, a speed limit on full recursive self-improvement, and pacing the frontier. He says any federal bill should be a floor, not a ceiling, and asks Congress to pass the MATCH, AI OVERWATCH and Chip Security acts.",
+            "He reports voluntary steps by Anthropic: a 14-day wait after training each frontier model before it is used for capabilities research, and a delay of at least six weeks to the next pretraining run, from November to January. He writes that no safety or security incident caused the delay and that it will be extended if Anthropic is not satisfied with its progress.",
+            "The essay says dozens of technical staff have moved to alignment, security and safeguards work, with more than 100 more moving, and that Anthropic has found and fixed over 18,000 security issues in its internal systems."
+          ],
+          "sources": [
+            {
+              "name": "darioamodei.com",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50699609"
+            }
+          ]
+        },
+        {
+          "id": "openai-people-in-control",
+          "title": "OpenAI's Sam Altman and Greg Brockman call for limits on how smart superintelligence can get compared with people.",
+          "summary": "Their 30 November post says OpenAI paused training of its most capable models in September for safety work and asks every frontier lab to commit to keeping people in control.",
+          "score": 68,
+          "heat": "HN 146 points/229 comments; Arabian Business, 36Kr, Tribune and others; critics note it sets no number, date or enforcer",
+          "tags": [
+            "AI",
+            "policy",
+            "OpenAI",
+            "safety"
+          ],
+          "link": {
+            "name": "People must remain in control of the future",
+            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+          },
+          "detail": [
+            "The post proposes two principles for shared standards: evolving limits on how smart superintelligence becomes relative to people, and demonstrated safeguards before passing each capability threshold. It names perplexity, which it calls its closest approximation of model IQ, as the most promising measure for those thresholds, and monitorability as the test beyond the first one.",
+            "OpenAI says the September pause came at a real competitive cost, that it will publish its perplexity progress over time, and that it would rather never build superintelligence than build it in a way that takes control from people. Startup Fortune and others point out that it names no specific limit."
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+            },
+            {
+              "name": "Startup Fortune",
+              "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50704063"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-export-controls-congress",
+          "title": "Nvidia tightened its chip export controls before CEO Jensen Huang faces House committees on 1 December and the Senate Banking Committee on 3 December.",
+          "summary": "Nvidia will require non-US cloud providers to track each chip with its Fleet Intelligence tool, and is adding a chief compliance officer, CNBC reported.",
+          "score": 72,
+          "heat": "CNBC, Bloomberg, CBS News, Yahoo; California attorney general subpoena and a DOJ witness subpoena in the background; escalating this week",
+          "tags": [
+            "Nvidia",
+            "chips",
+            "export controls",
+            "China",
+            "policy"
+          ],
+          "detail": [
+            "CNBC reported on 30 November that non-US \"neocloud\" providers will have to use Fleet Intelligence to verify each chip's identity; Nvidia says the tool already runs on at least 100,000 data center GPUs. Nvidia is also adding a chief compliance officer, a chief security officer and a vice president of global intelligence and national security.",
+            "Huang, newly reinstated after a brief departure, has a closed-door session with the House Foreign Affairs, Intelligence and China select committees on 1 December and a public hearing before Senate Banking on 3 December, CBS News reported. Lawmakers are focused on Nvidia chips reaching China.",
+            "CBS News also reported that California Attorney General Rob Bonta's office subpoenaed Nvidia to investigate whether China obtained advanced chips or confidential information and whether investors were misled, and that the Justice Department subpoenaed Nvidia as a witness in its Megaspeed export case."
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress"
+            }
+          ]
+        },
+        {
+          "id": "weights-as-code-gemini",
+          "title": "An independent researcher says an LLM-written compiler built 97% of a small language model's stored bytes from corpus statistics, with no training.",
+          "summary": "The preprint reports that a 103 million parameter network trained on top of these fixed tables scores 11% lower perplexity than a matched model without them.",
+          "score": 64,
+          "heat": "HN 483 points/159 comments, third on the front page; self-reported, not reviewed",
+          "tags": [
+            "AI",
+            "research",
+            "language models"
+          ],
+          "unverified": true,
+          "about": "The project is by independent researcher Youngseong Kim. The page credits the compiler design to Google's Gemini model.",
+          "link": {
+            "name": "Weights as code project page",
+            "url": "https://weights-as-code.pages.dev/"
+          },
+          "detail": [
+            "According to the project page, the LLM-written compiler turns statistics from 31.8 billion tokens of the FineWeb-Edu dataset into 7.96 GiB of sparse tables, without any gradient step. Gradient descent then trains a 103 million parameter network on top, using 10 billion tokens on one GPU.",
+            "The page reports a word-level perplexity of 46.4 against 52.1 for a matched model without tables, and says its edit layer kept 99.9% of 10,000 sequential fact edits, at 12 ms per fact. These are the author's own results."
+          ],
+          "sources": [
+            {
+              "name": "Project page",
+              "url": "https://weights-as-code.pages.dev/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50699217"
+            }
+          ]
+        },
+        {
+          "id": "roc-0-1-0",
+          "title": "The Roc programming language released version 0.1.0 after eight years of development.",
+          "summary": "The release compiles to standalone binaries or WebAssembly and follows a full rewrite of the compiler completed earlier in 2026.",
+          "score": 60,
+          "heat": "HN 441 points/115 comments",
+          "tags": [
+            "programming languages",
+            "open source"
+          ],
+          "about": "Roc is a functional programming language started by Richard Feldman, aimed at fast, friendly applications built on top of lower-level \"platforms\".",
+          "link": {
+            "name": "Roc 0.1.0 announcement",
+            "url": "https://rtfeldman.com/roc-0.1.0"
+          },
+          "detail": [
+            "The 30 November post stresses that 0.1 is not 1.0. Roc combines Hindley-Milner type inference, purity inference and static dispatch. The post cites a deflate library written in Roc running a median 2.6% slower than C's libdeflate on an M1 MacBook Pro across 144 benchmarks."
+          ],
+          "sources": [
+            {
+              "name": "rtfeldman.com",
+              "url": "https://rtfeldman.com/roc-0.1.0"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50698834"
+            }
+          ]
+        },
+        {
+          "id": "behringer-willich-closure",
+          "title": "Behringer is closing its German development center in Willich, where its Wing mixing console was built, after 37 years, employees say.",
+          "summary": "Synth Anatomy, citing Amazona.de, reports that all staff at the site received termination notices in late November; no company statement was given.",
+          "score": 52,
+          "heat": "HN 221 points/135 comments; Synth Anatomy and Amazona.de",
+          "tags": [
+            "audio",
+            "hardware",
+            "jobs"
+          ],
+          "unverified": true,
+          "about": "Behringer is a German maker of cheap music gear, now part of Music Tribe, founded by Uli Behringer in Willich in 1989.",
+          "detail": [
+            "According to employees quoted by Amazona.de, founder Uli Behringer told staff in late November, everyone at the site received notice and many were placed on leave. Employees said he cited personal rather than business reasons. Synth Anatomy notes that TC Electronic's Danish development sites, also Music Tribe, closed in mid-2026."
+          ],
+          "sources": [
+            {
+              "name": "Synth Anatomy",
+              "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50705876"
+            }
+          ]
+        },
+        {
+          "id": "linux-tcp-throttling-cgroup",
+          "title": "CDN77 traced hours-long download slowdowns on its servers to hidden TCP throttling in the Linux kernel's memory cgroup code.",
+          "summary": "When memory reclaim inside a cgroup freed too few pages, the kernel quietly flagged socket pressure and held nginx connections to a tiny receive window.",
+          "score": 50,
+          "heat": "HN 317 points/36 comments",
+          "tags": [
+            "Linux",
+            "networking",
+            "performance"
+          ],
+          "link": {
+            "name": "CDN77 write-up",
+            "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+          },
+          "detail": [
+            "CDN77 engineer Daniel Sedlak writes that speeds collapsed only on cache misses and only in nginx, in one case for five hours from just before 3 am. The kernel set a one-second socket pressure flag whenever reclaim freed less than about 40% of the pages it scanned in a fixed 512-page window. The temporary fix was moving nginx to the root cgroup; Linux 6.19 added a sock_throttled counter that shows the throttling."
+          ],
+          "sources": [
+            {
+              "name": "CDN77 blog",
+              "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50699391"
+            }
+          ]
+        },
+        {
+          "id": "crowdgpt",
+          "title": "CrowdGPT asks people to train one shared open AI model on their idle home graphics cards.",
+          "summary": "Volunteers run a client that trains on small chunks of public data and uploads only weight changes; the project says its first 1 billion parameter model has shipped.",
+          "score": 50,
+          "heat": "HN 307 points/118 comments",
+          "tags": [
+            "AI",
+            "open source",
+            "distributed computing"
+          ],
+          "link": {
+            "name": "CrowdGPT",
+            "url": "https://www.crowdgpt.net/"
+          },
+          "detail": [
+            "The GPL-3.0 client downloads a 10 MB slice of the dataset and the latest weights, trains locally and sends back a delta that the server checks for bad values. The site says the global weights go to Hugging Face every four hours and plans a 2 billion parameter model next."
+          ],
+          "sources": [
+            {
+              "name": "CrowdGPT",
+              "url": "https://www.crowdgpt.net/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50705136"
+            }
+          ]
+        },
+        {
+          "id": "usb2shell-linux-cve",
+          "title": "Researchers showed that plugging in a malicious USB stick can give root access on Linux 6.5 and later through a SCSI bug, now fixed.",
+          "summary": "Italian firm Drivesec says the flaw triggers during the kernel's automatic device scan, with no mount or user action needed.",
+          "score": 48,
+          "heat": "HN 129 points/46 comments",
+          "tags": [
+            "security",
+            "Linux",
+            "USB"
+          ],
+          "link": {
+            "name": "usb2shell",
+            "url": "https://usb2shell.com/"
+          },
+          "detail": [
+            "The bug is in scsi_cdl_enable() and is fixed in Linux 6.6.158, 6.12.112, 6.18.54, 7.2.8 and 7.3. Drivesec says it reached root on a stock Debian kernel with KASLR enabled. Until patched, blocking usb-storage and uas on untrusted ports stops the attack."
+          ],
+          "sources": [
+            {
+              "name": "usb2shell.com",
+              "url": "https://usb2shell.com/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50706614"
+            }
+          ]
+        },
+        {
+          "id": "mythos-govcloud",
+          "title": "Anthropic made its Claude Mythos 5.2 model available to verified US public sector security teams in AWS GovCloud.",
+          "summary": "It is the first region where approved customers can use Mythos on ITAR-controlled work, with access limited to its Cyber Verification Program.",
+          "score": 45,
+          "heat": "HN 141 points/56 comments",
+          "tags": [
+            "AI",
+            "security",
+            "Anthropic",
+            "government"
+          ],
+          "link": {
+            "name": "Anthropic announcement",
+            "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+          },
+          "detail": [
+            "Anthropic says organizations in its earlier limited program reported at least 129,000 verified software vulnerabilities between April and July 2026, and that checking findings is becoming the bottleneck."
+          ],
+          "sources": [
+            {
+              "name": "claude.com",
+              "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50701430"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "spacex-tesla-merger-talks",
-     "title": "SpaceX and Tesla are nearing an agreement to merge, the Wall Street Journal reported, though no deal has been signed.",
-     "summary": "The all-stock combination of Elon Musk's two companies could be agreed before the end of 2026 or shortly after, and talks could also drag on.",
-     "score": 74,
-     "heat": "Not on the HN list used; Wall Street Journal report at the top of Techmeme, followed by Fortune, Motley Fool, Techzine and others; escalating",
-     "tags": [
-      "business",
-      "SpaceX",
-      "Tesla",
-      "merger"
-     ],
-     "unverified": true,
-     "detail": [
-      "Techzine, citing the Wall Street Journal's sources, reported that the two companies are worth about $3.4 trillion combined, with SpaceX at about $1.8 trillion and Tesla at about $1.6 trillion, and that the merger would be the largest on record.",
-      "The main open point is the share exchange ratio. Investors and advisers say Tesla holders would need a premium of about 20% or more, according to the same account.",
-      "More than half of all Tesla shares would have to vote in favor. Musk holds about 20% of Tesla's votes and more than 80% of SpaceX's. Special committees of independent directors are negotiating for each company.",
-      "Regulators in the EU and China are expected to examine the deal, and Texas attorneys general could try to block it, Techzine reported."
-     ],
-     "sources": [
-      {
-       "name": "Techzine",
-       "url": "https://www.techzine.eu/news/infrastructure/146144/spacex-and-tesla-merger-possible-before-the-end-of-2026/"
-      },
-      {
-       "name": "Wall Street Journal (listed, not read)",
-       "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
-      },
-      {
-       "name": "Techmeme",
-       "url": "https://www.techmeme.com/"
-      }
-     ]
+      "id": "geo",
+      "title": "Geopolitics",
+      "blurb": "Taiwan's ruling party gains at home, Congo halts cobalt exports, an Alaska quake passes without a tsunami, and Albania's protests continue.",
+      "stories": [
+        {
+          "id": "taiwan-local-elections-dpp",
+          "title": "Taiwan's ruling DPP had its best local election in a decade on 28 November, though the opposition KMT kept Taipei.",
+          "summary": "Bloomberg says the DPP doubled its count to 10 of 22 cities and counties and won the popular vote 48% to 47%; the DPP took Taichung from the KMT.",
+          "score": 70,
+          "heat": "Bloomberg, Al Jazeera, Focus Taiwan, Taiwan News, SBS; China sent warplanes on the last day of campaigning",
+          "tags": [
+            "Taiwan",
+            "elections",
+            "China"
+          ],
+          "detail": [
+            "The KMT held Taipei, New Taipei and Taoyuan, and Taipei Mayor Chiang Wan-an was re-elected with about 54%. The DPP won Taichung, Tainan and Kaohsiung; in Taichung, the DPP's Ho Hsin-chun beat the KMT's Johnny Chiang.",
+            "Taiwan News reports the DPP also took Changhua, Yilan, Hsinchu County, Chiayi City and Yunlin from the KMT. SBS counts 11 places for the KMT and 10 for the DPP. Results are unofficial until the Central Election Commission confirms them.",
+            "Analysts treat the vote as a midterm test for President Lai Ching-te. Bloomberg says the result leaves the KMT without an obvious candidate for 2028."
+          ],
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/"
+            },
+            {
+              "name": "Taiwan News",
+              "url": "https://www.taiwannews.com.tw/news/6482209"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+            }
+          ]
+        },
+        {
+          "id": "congo-cobalt-export-ban",
+          "title": "Congo, which supplies about three-quarters of the world's cobalt, stopped all cobalt exports on 30 November to lift prices.",
+          "summary": "The regulator ARECOMS says the ban has no end date and will be reviewed after four months while Congo reworks its export quotas.",
+          "score": 62,
+          "heat": "AP via ABC News, Seattle Times, Fast Company, OkayAfrica; Chinese cobalt shares rose after the announcement",
+          "tags": [
+            "Congo",
+            "mining",
+            "trade",
+            "batteries"
+          ],
+          "detail": [
+            "The ban covers industrial, small-scale and artisanal mining. ARECOMS blames a significant and persistent fall in cobalt prices this year. Congo had already set an annual quota of 96,600 tonnes for 2026 and 2027 after a first export ban in February 2025.",
+            "Most Congolese cobalt is refined in China, where cobalt company shares jumped on 24 November; Zhejiang Huayou Cobalt rose 5.7%. Cobalt is used in rechargeable batteries for phones and electric cars."
+          ],
+          "sources": [
+            {
+              "name": "ABC News (AP)",
+              "url": "https://abcnews.com/Business/wireStory/worlds-biggest-producer-congo-suspends-export-cobalt-critical-138526418"
+            },
+            {
+              "name": "Fast Company",
+              "url": "https://www.fastcompany.com/91649761/worlds-biggest-producer-cobalt-just-suspended-exports-mineral-used-smartphones"
+            }
+          ]
+        },
+        {
+          "id": "alaska-aleutian-quake",
+          "title": "A magnitude 7.4 earthquake struck Alaska's western Aleutian Islands on 29 November, and the tsunami warning was cancelled about two hours later.",
+          "summary": "No destructive waves were recorded and there were no alerts for the US West Coast or Canada.",
+          "score": 60,
+          "heat": "Lead item of Ground News' Daily Briefing; Anchorage Daily News, Alaska Public Media, Alaska's News Source",
+          "tags": [
+            "Alaska",
+            "earthquake",
+            "disaster"
+          ],
+          "detail": [
+            "The quake hit about 265 miles west of Adak at 6:08 pm Alaska time, Anchorage Daily News reported. The warning covered the coast from Attu to Samalga Pass, was lowered to an advisory at 7:15 pm and cancelled at 8 pm. One outlet counts more than 60 aftershocks above magnitude 3.5; that figure was not confirmed elsewhere."
+          ],
+          "sources": [
+            {
+              "name": "Anchorage Daily News",
+              "url": "https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/"
+            },
+            {
+              "name": "Alaska Public Media",
+              "url": "https://alaskapublic.org/news/public-safety/2026-11-30/tsunami-alert-canceled-for-western-aleutians-after-m7-4-earthquake"
+            },
+            {
+              "name": "Ground News",
+              "url": "https://ground.news/"
+            }
+          ]
+        },
+        {
+          "id": "albania-protests-second-night",
+          "title": "Protesters demanding Prime Minister Edi Rama's resignation clashed with police in Tirana for a second night.",
+          "summary": "Police used tear gas, rubber bullets and water cannon; reports of the number injured range from 12 to about 60.",
+          "score": 48,
+          "heat": "Tages-Anzeiger, t-online, Reporteri; a follow-up to the 30 November edition",
+          "tags": [
+            "Albania",
+            "protests"
+          ],
+          "detail": [
+            "A t-online report says criticism also targets a resort project linked to Ivanka Trump. Authorities gave 12 injured in one report and Tages-Anzeiger reported about 60; the 30 November edition cited a Health Ministry figure of 61 people treated after the first night."
+          ],
+          "sources": [
+            {
+              "name": "Tages-Anzeiger",
+              "url": "https://tagesanzeiger.ch/albanien-proteste-in-tirana-eskalieren-60-verletzte-273067660931"
+            },
+            {
+              "name": "Reporteri",
+              "url": "https://reporteri.net/news/albania/tirana-violent-protests-clash-police/"
+            }
+          ]
+        },
+        {
+          "id": "spain-final-count",
+          "title": "The full count of Spain's 29 November election gives the People's Party 134 seats and Vox 52, together 186 of 350.",
+          "summary": "Pedro Sanchez's Socialists won 116 seats; 176 are needed for a majority.",
+          "score": 50,
+          "heat": "One results site (Poliwave, citing the Interior Ministry); a follow-up to the 30 November edition",
+          "tags": [
+            "Spain",
+            "elections"
+          ],
+          "unverified": true,
+          "detail": [
+            "Poliwave reports these seat numbers with 100% counted and 28,292,502 valid votes. No second outlet was read to confirm the final figures."
+          ],
+          "sources": [
+            {
+              "name": "Poliwave",
+              "url": "https://www.poliwave.com/es/live/general-election-2026"
+            }
+          ]
+        },
+        {
+          "id": "us-film-production-incentive",
+          "title": "President Trump says a bill for a 20% US film and TV production incentive is moving through Congress.",
+          "summary": "He wrote that it has strong support from both parties, Deadline reported on 30 November.",
+          "score": 42,
+          "heat": "Deadline",
+          "tags": [
+            "United States",
+            "trade",
+            "film"
+          ],
+          "detail": [
+            "Trump has pushed for months to bring film and TV production back to the US. Deadline reported his post; no bill text was read for this edition."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "eu-nis2-one-euro-email-inbox",
-     "title": "A developer says EU cybersecurity rules stopped him from selling a 1 euro email inbox, drawing the day's biggest Hacker News response.",
-     "summary": "Jannis Fedoruk-Betschki argues that the NIS2 directive would require registration in each EU country where he has customers.",
-     "score": 72,
-     "heat": "HN 858 points/383 comments (the day's max); reposted on Lemmy; one follow-up on DEV Community; no major outlet found",
-     "tags": [
-      "policy",
-      "EU",
-      "email",
-      "NIS2"
-     ],
-     "unverified": true,
-     "link": {
-      "name": "Original post",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
-     },
-     "detail": [
-      "The original post refused automated access, so this account rests on a search summary of it, a DEV Community write-up and the Hacker News discussion. The author runs the Ghost hosting service Magic Pages and says he built the inbox for its customers.",
-      "A DEV Community writer who says he checked the directive found that it applies to providers of public electronic communications services regardless of size, and that such providers fall under each member state where they serve customers. He put this at about 25 registrations for 25 countries, a figure based on the author's customer count, and cited fines of up to 7 million euros or 1.4% of worldwide turnover.",
-      "Commenters disagreed on how much risk this creates in practice, with some arguing enforcement will target telecom firms and large providers. The author replied that the risk is not worth taking for a small add-on to a healthy business."
-     ],
-     "sources": [
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50690685"
-      },
-      {
-       "name": "DEV Community",
-       "url": "https://dev.to/frankchu/eu1-inbox-needs-25-registrations-i-checked-the-law-34jm"
-      }
-     ]
+      "id": "krieg",
+      "title": "Krieg",
+      "blurb": "The US destroyed an Iranian mine-laying drone as Iran vowed to break the Hormuz blockade, the Houthis claimed strikes on Jeddah, and Israel signed the Gaza force deal.",
+      "stories": [
+        {
+          "id": "hormuz-mine-drone-blockade",
+          "title": "US forces destroyed an Iranian sea drone that was trying to lay mines in the Strait of Hormuz, and Iranian commanders vowed to break the US naval blockade.",
+          "summary": "US Central Command says no mines were laid and the main shipping routes remain clear; Iran's rial fell past 3 million to the dollar, one report says.",
+          "score": 86,
+          "heat": "Ground News Daily Briefing item; The Hill, Defense News, Gulf News, Breitbart, Defence Industry Europe; escalating",
+          "tags": [
+            "Iran",
+            "United States",
+            "Hormuz",
+            "shipping"
+          ],
+          "detail": [
+            "CENTCOM said US forces watched the Revolutionary Guards launch the sea drone on 29 November and a US aircraft destroyed it with a precision munition before it laid any mines. CENTCOM said more than 4,000 commercial ships have passed the strait under US protection in recent months.",
+            "Mohsen Rezaei, head of Iran's Supreme National Security Council, said Iran is preparing to break the blockade, which has been in place since July, and Revolutionary Guards aerospace commander Majid Mousavi made the same vow, The Hill reported.",
+            "Iran's foreign minister has said seven conditions must be met before the strait reopens, including an end to the war and the blockade, Al Jazeera reported on 21 November. One market digest says the rial passed 3 million per dollar; that figure was not confirmed by a currency data source."
+          ],
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/"
+            },
+            {
+              "name": "Defense News",
+              "url": "https://defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled"
+            }
+          ]
+        },
+        {
+          "id": "houthis-claim-jeddah-strikes",
+          "title": "The Houthis say they hit Saudi Arabia's Jeddah port and gas and military targets, and Saudi Arabia has neither confirmed nor denied it.",
+          "summary": "The claim follows Saudi-led strikes on Yemen's Ras Isa port and a Houthi threat to target every Saudi Red Sea port.",
+          "score": 78,
+          "heat": "CNBC, Free Malaysia Today, Al Jazeera, Bloomberg; follow-up to the 30 November lead",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Yemen",
+            "Red Sea"
+          ],
+          "unverified": true,
+          "detail": [
+            "The coalition had told civilians to leave Ras Isa before striking it on 29 November, CNBC reported. The Houthis then announced attacks on Jeddah port and gas and military sites, in retaliation for the strikes in Yemen. The damage has not been confirmed independently.",
+            "Saudi Red Sea ports have been the main alternative to the closed Strait of Hormuz. Earlier, on 25 November, the coalition said a projectile landed in Jazan port and a drone was shot down near Jeddah Islamic Port. Shipping surcharges have risen but traffic has not stopped."
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+            },
+            {
+              "name": "Free Malaysia Today",
+              "url": "https://freemalaysiatoday.com/category/world/2026/11/30/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-zelensky-grynkewich",
+          "title": "Ukrainian President Volodymyr Zelensky met NATO's top commander, US General Alexus Grynkewich, on security guarantees and warned of new Russian mass strikes.",
+          "summary": "Russia hit energy sites in six Ukrainian regions overnight, and Ukraine said it struck an airfield in Russia's Krasnodar region.",
+          "score": 75,
+          "heat": "NBC News, Arab News, Deccan Herald, news.az live updates",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "NATO"
+          ],
+          "detail": [
+            "European Union representatives also took part in the meeting, which Zelensky called substantial. He said Russia is preparing strikes that could come in the next few nights, and that the US and Europe can supply the anti-ballistic interceptors Ukraine has asked for.",
+            "NBC News reported Russian strikes on energy facilities in six regions before EU and NATO officials met in Kyiv. Ukraine's military said it struck an airfield in Krasnodar on Sunday night. Russia occupies about a fifth of Ukraine."
+          ],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://nbcnews.com/world/ukraine/russia-hits-ukrainian-energy-sites-6-regions-eu-nato-officials-meet-ky-rcna612086"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/world/ukraines-zelensky-discusses-security-guarantees-with-top-nato-commander-3014681"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/world/russia/ukraines-volodymyr-zelenskyy-warns-of-new-russian-attacks-4237131"
+            }
+          ]
+        },
+        {
+          "id": "gaza-isf-status-agreement",
+          "title": "Israel signed the status of forces agreement for the international stabilisation force in Gaza, and Kosovo, Albania and Morocco joined the troop contributors.",
+          "summary": "Board of Peace envoy Nickolay Mladenov told the UN Security Council of the signing; the force may enter Gaza as early as January.",
+          "score": 72,
+          "heat": "Ground News Daily Briefing item; Al Jazeera, Times of Israel, RTE, SBS, Washington Examiner",
+          "tags": [
+            "Gaza",
+            "Israel",
+            "Hamas",
+            "peacekeeping"
+          ],
+          "detail": [
+            "Israel's security cabinet had approved a first trial deployment on 29 November with one stated mission, disarming Hamas. Israel had held off signing the status of forces agreement for months, and it was a key obstacle.",
+            "Indonesia, Morocco, Kazakhstan, Kosovo, Albania and Uganda have committed troops, with Indonesia sending the largest group. Al Jazeera says Board of Peace officials are due to brief President Trump. No reconstruction has begun, and Israel says none will before Hamas is disarmed."
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
+            },
+            {
+              "name": "SBS",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871572"
+            }
+          ]
+        },
+        {
+          "id": "hormuz-tankers-mines-oil",
+          "title": "Iran's Revolutionary Guards say tankers hit mines on an unauthorised route through Hormuz, while Brent oil traded near $90.66 early on 1 December.",
+          "summary": "The tankers were not named and the claim is not confirmed; a tracker citing JMIC counts 17 tankers struck in November.",
+          "score": 62,
+          "heat": "piqmarkets, Newsbytes, BBN Times, straits.live",
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "oil",
+            "shipping"
+          ],
+          "unverified": true,
+          "detail": [
+            "One report says two tankers caught fire after hitting mines north of Oman's Khasab port. Brent rose 0.24% to $90.66 a barrel by 01:00 GMT on 1 December, and WTI was $82.52. Analysts cited by BBN Times say flows through the strait have largely recovered and expect a supply surplus."
+          ],
+          "sources": [
+            {
+              "name": "piqmarkets",
+              "url": "https://piqmarkets.com/story/brent-crude-rises-0-24-to-90-66-as-hormuz-attacks-offset-supply"
+            },
+            {
+              "name": "BBN Times",
+              "url": "https://www.bbntimes.com/global-economy/strait-of-hormuz-tankers-mines-oil-prices"
+            },
+            {
+              "name": "straits.live",
+              "url": "https://straits.live/"
+            }
+          ]
+        },
+        {
+          "id": "lavrov-europe-talks",
+          "title": "Russian Foreign Minister Sergey Lavrov says Moscow will receive Europeans for talks on Ukraine but rejects a ceasefire as a breather for Kyiv.",
+          "summary": "Kremlin spokesman Dmitry Peskov says another peace meeting could take place before the end of 2026.",
+          "score": 58,
+          "heat": "news.az live updates, NBC News; one secondary source for the ceasefire remark",
+          "tags": [
+            "Russia",
+            "Ukraine",
+            "diplomacy"
+          ],
+          "unverified": true,
+          "detail": [
+            "After the last round in Abu Dhabi, US envoy Steve Witkoff said Russia agreed to let European representatives join later rounds. Lavrov asked the Europeans to set out their positions first. The ceasefire quote comes from one secondary source."
+          ],
+          "sources": [
+            {
+              "name": "news.az",
+              "url": "https://news.az/news/live-updates-russia-ukraine-trade-strikes-as-moscow-signals-readiness-for-talks-with-europe"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://nbcnews.com/world/ukraine/russia-hits-ukrainian-energy-sites-6-regions-eu-nato-officials-meet-ky-rcna612086"
+            }
+          ]
+        },
+        {
+          "id": "sudan-kordofan-army-gains",
+          "title": "Sudan's army retook more than 30 villages and towns in Kordofan in November as senior RSF commanders defected, ACLED data show.",
+          "summary": "The defections follow an amnesty from army chief Abdel Fattah al-Burhan, who has also accused neighbouring states of backing the RSF.",
+          "score": 50,
+          "heat": "Mediabias.news citing ACLED, Daily Trust, Yahoo",
+          "tags": [
+            "Sudan",
+            "RSF",
+            "civil war"
+          ],
+          "detail": [
+            "Senior commanders of the Rapid Support Forces have switched sides almost weekly, bringing hundreds of fighters. One analyst says the losses could open the way to army advances toward Darfur. The RSF has held El Fasher since October 2025."
+          ],
+          "sources": [
+            {
+              "name": "Mediabias.news",
+              "url": "https://mediabias.news/conflict/sudan-army-advances-as-rsf-commanders-defect"
+            },
+            {
+              "name": "Daily Trust",
+              "url": "https://dailytrust.com/sudan-accuses-neighbouring-countries-of-backing-rsf-attacks-vows-retaliation"
+            }
+          ]
+        },
+        {
+          "id": "lebanon-bekaa-strikes",
+          "title": "Israel struck Hezbollah rockets and launchers in eastern Lebanon, including a Radwan Force training camp, the Israeli military says.",
+          "summary": "The strikes on 26 November reached the Bekaa valley, outside Israel's usual operating zone in the south.",
+          "score": 40,
+          "heat": "Times of Israel, Israel Today",
+          "tags": [
+            "Israel",
+            "Lebanon",
+            "Hezbollah"
+          ],
+          "detail": [
+            "The IDF said no one was injured. Israel says Hezbollah is rearming faster than it is being disarmed, despite a ceasefire agreed in June."
+          ],
+          "sources": [
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/air-force-strikes-hezbollah-rockets-launchers-in-eastern-lebanon-idf/"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "banned-from-google-recovery-guide",
-     "title": "A new independent website helps people who have lost, or fear losing, their Google accounts move to other services.",
-     "summary": "The guide became one of Hacker News's biggest discussions, with users trading accounts of bans and failed appeals.",
-     "score": 62,
-     "heat": "HN 602 points/305 comments; no outlet coverage found",
-     "tags": [
-      "Google",
-      "accounts",
-      "privacy"
-     ],
-     "link": {
-      "name": "bannedfromgoogle.com",
-      "url": "https://bannedfromgoogle.com/"
-     },
-     "detail": [
-      "The site says it is not affiliated with Google. It covers 19 services, including Gmail, Google Authenticator, Sign in with Google, Chrome passwords and Google Voice, and says its sources were reviewed on 29 November. It states that only Google can review an appeal.",
-      "Commenters described suspensions they said came without a clear reason or working appeal, and recommended regular data exports and email on a domain you own. These accounts are not verified."
-     ],
-     "sources": [
-      {
-       "name": "bannedfromgoogle.com",
-       "url": "https://bannedfromgoogle.com/"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50693315"
-      }
-     ]
+      "id": "india",
+      "title": "India",
+      "blurb": "The Lok Sabha votes on delimitation today, Amit Shah defends the bill, Tata Sons' board backs a listing, and Gukesh falls two points behind.",
+      "stories": [
+        {
+          "id": "delimitation-vote-today",
+          "title": "The Lok Sabha votes at 4 pm on 1 December on the delimitation and women's reservation bills, which need 361 votes to pass.",
+          "summary": "The package would raise the Lok Sabha's cap from 550 to 850 seats and bring in one-third reservation for women; a similar bill failed in the House on 17 April.",
+          "score": 90,
+          "heat": "ThePrint live updates, Particle, India.com; Ground News India: Modi lunch with women MPs (29 sources), NCP-SP rift story; vote day",
+          "tags": [
+            "Parliament",
+            "delimitation",
+            "politics"
+          ],
+          "detail": [
+            "Parliamentary Affairs Minister Kiren Rijiju set the vote for 4 pm after about 14 to 16 hours of debate, ThePrint and Particle reported. A constitution amendment needs a two-thirds majority of members voting; reports put the target at 361.",
+            "Particle reports that the DMK and Sharad Pawar's NCP (SP) breaking with the rest of the opposition may bring the government close to the numbers it needs. A Ground News India item says four of the NCP (SP)'s eight MPs voiced reservations on the eve of the vote.",
+            "Prime Minister Narendra Modi had lunch with women MPs in the Parliament canteen during the debate. The constitutional change would also need ratification by at least half of the state assemblies."
+          ],
+          "sources": [
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/politics/delimitation-womens-reservation-parliament-special-session-live-updates-day-1/3112642/"
+            },
+            {
+              "name": "Particle",
+              "url": "https://particle.news/story/government-tables-womens-reservation-bills-tied-to-nationwide-delimitation"
+            },
+            {
+              "name": "Ground News India",
+              "url": "https://ground.news/interest/india"
+            }
+          ]
+        },
+        {
+          "id": "amit-shah-sc-st-seats",
+          "title": "Home Minister Amit Shah told the Lok Sabha that delimitation will increase, not reduce, seats reserved for Scheduled Castes and Scheduled Tribes.",
+          "summary": "Congress's K C Venugopal argued that freezing reservation on 2011 figures until 2051 under-represents Scheduled Castes.",
+          "score": 72,
+          "heat": "The Quint, Business Upturn, Nation Press, Argus; Ground News India item",
+          "tags": [
+            "Parliament",
+            "delimitation",
+            "reservation"
+          ],
+          "detail": [
+            "Shah said SC and ST populations grew between the 1971 and 2011 censuses, so their reserved seats would rise, and that the freeze applies to everyone. When opposition MPs interrupted, he said: \"This is not the Congress party's office, it is Parliament.\" Reports say the Lok Sabha's 543 seats would become about 815 under the plan."
+          ],
+          "sources": [
+            {
+              "name": "The Quint",
+              "url": "https://www.thequint.com/news/breaking-news/amit-shah-defends-delimitation-bill-constitutionality-lok-sabha"
+            },
+            {
+              "name": "Business Upturn",
+              "url": "https://businessupturn.com/nation/this-is-not-congress-partys-office-this-is-parliament-amit-shah-on-sc-st-seats-delimitation-bill/"
+            }
+          ]
+        },
+        {
+          "id": "tata-sons-listing-vote",
+          "title": "The Tata Sons board approved pursuing a stock market listing on 30 November after chairman N Chandrasekaran used his casting vote, with Noel Tata opposed.",
+          "summary": "A court ruled that the board's decisions remain subject to a pending lawsuit, and shareholders still have to approve the listing.",
+          "score": 72,
+          "heat": "The Tribune, Storyboard18, Asianet; based on unnamed sources, no company statement",
+          "tags": [
+            "business",
+            "Tata",
+            "markets"
+          ],
+          "detail": [
+            "The board did not vote on calling a meeting about Chandrasekaran's reappointment, which Tata Trusts is challenging in court. Chandrasekaran said he will talk to the Shapoorji Pallonji group about possible exit options. The Reserve Bank had told Tata Sons on 16 November to follow the listing rules for large non-bank lenders."
+          ],
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/india/tata-sons-board-clears-ipo-amid-noel-dissent/"
+            },
+            {
+              "name": "Storyboard18",
+              "url": "https://www.storyboard18.com/brand-marketing/tata-sons-board-approves-public-listing-after-chandrasekaran-exercises-casting-vote-report-115804.htm"
+            }
+          ]
+        },
+        {
+          "id": "gukesh-sindarov-game-6",
+          "title": "Challenger Javokhir Sindarov beat world champion D Gukesh in 25 moves in game 6 and leads their title match 4-2.",
+          "summary": "Sindarov won with the black pieces after an exchange sacrifice on move 13; the match in Geneva runs to 14 games.",
+          "score": 70,
+          "heat": "Archyde, Chessiro, chess sites; follow-up to game 5",
+          "tags": [
+            "chess",
+            "sport"
+          ],
+          "detail": [
+            "It was Sindarov's second straight win. The first player to 7.5 points wins the match, which runs from 24 November to 12 December. Game 7 is next."
+          ],
+          "sources": [
+            {
+              "name": "Archyde",
+              "url": "https://www.archyde.com/sindarov-takes-two-point-lead-over-gukesh-in-salesforce-fide-world-championship-2026-game-6/"
+            },
+            {
+              "name": "Chessiro",
+              "url": "https://chessiro.com/gukesh-vs-sindarov/game-6"
+            }
+          ]
+        },
+        {
+          "id": "christchurch-test-rain",
+          "title": "Rain stopped play on the last day of the Christchurch Test with India 150 for 1, chasing 418 to beat New Zealand.",
+          "summary": "India needed 268 more runs at the last report; the result was not known when this edition was written.",
+          "score": 60,
+          "heat": "Daily Jagran live, Nation Press",
+          "tags": [
+            "cricket",
+            "sport"
+          ],
+          "detail": [
+            "New Zealand declared their second innings at 307 for 5, led by Rachin Ravindra's 120. India made 246 in their first innings. Persistent rain forced an early lunch on day 5."
+          ],
+          "sources": [
+            {
+              "name": "Nation Press",
+              "url": "https://www.nationpress.com/sports/rain-halts-india-at-1501-in-christchurch"
+            },
+            {
+              "name": "Daily Jagran",
+              "url": "https://www.thedailyjagran.com/cricket/news/live-ind-vs-nz-2nd-test-match-score-christchurch-rain-indian-cricket-team-303-need-v-new-zealand-cricket-team-day-5-weather-updates-kl-rahul-devdutt-padikkal-gill-pant-jurel-sundar-jamieson-henry-latest-news-10338249"
+            }
+          ]
+        },
+        {
+          "id": "india-us-trade-talks-tariff",
+          "title": "India and the US opened up to three days of trade talks in New Delhi on 30 November, under a US proposal of tariffs up to 25% on Indian goods.",
+          "summary": "The US trade office has offered to cut the rate to 17% if a deal is concluded; India rejects the US claim of excess manufacturing capacity.",
+          "score": 62,
+          "heat": "Bloomberg, Deccan Herald, Swarajya, DT Next",
+          "tags": [
+            "trade",
+            "United States",
+            "economy"
+          ],
+          "detail": [
+            "The talks are at chief negotiator level and build on an interim framework agreed in February 2026, the commerce secretary said. The tariff proposal followed an eight-month US investigation."
+          ],
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-trade-team-in-india-for-negotiations-after-new-trump-tariffs"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/india-us-begin-fresh-trade-talks-amid-25-tariff-threat-4236544"
+            }
+          ]
+        },
+        {
+          "id": "naga-ancestors-kohima",
+          "title": "The remains of 39 Naga ancestors returned from Oxford's Pitt Rivers Museum have been laid to rest in Nagaland.",
+          "summary": "The museum handed them back on 9 November, about a century after they were taken during British rule.",
+          "score": 45,
+          "heat": "Ground News India: 13 sources, Blindspot (only 8% right-leaning coverage); Outlook, CBS News",
+          "tags": [
+            "Nagaland",
+            "heritage",
+            "repatriation"
+          ],
+          "about": "The Naga are a group of peoples of northeast India. The remains, mostly skulls, were collected between about 1910 and 1940, often during punitive military expeditions, the museum says.",
+          "detail": [
+            "Oxford University transferred them to the Forum for Naga Reconciliation and the Naga Tribe Hoho after a Naga-led campaign that began in 2020. Reports said the remains would be shown at the Naga Solidarity Park in Kohima before burial."
+          ],
+          "sources": [
+            {
+              "name": "Outlook India",
+              "url": "https://www.outlookindia.com/international/oxford-pitt-rivers-museum-returns-39-ancestral-naga-skulls-india-british-colonial-rule-nagaland-repatriation"
+            },
+            {
+              "name": "Ground News India",
+              "url": "https://ground.news/interest/india"
+            }
+          ]
+        },
+        {
+          "id": "gst-auto-cancellation",
+          "title": "From 1 December, a GST registration is cancelled automatically once all pending returns are filed and dues are paid.",
+          "summary": "The change ends a manual step for businesses closing their GST accounts, according to a current affairs digest.",
+          "score": 30,
+          "heat": "One current affairs site",
+          "tags": [
+            "tax",
+            "GST",
+            "economy"
+          ],
+          "unverified": true,
+          "detail": [
+            "Only one source, a study site, was found for this; no government notice was read."
+          ],
+          "sources": [
+            {
+              "name": "Cracktarget",
+              "url": "https://cracktarget.com/current-affairs-1-december-2026/"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "claude-amateurs-dwarf-planet-candidate",
-     "title": "Three people using Anthropic's Claude report finding a possible dwarf planet far beyond Pluto's usual distance.",
-     "summary": "A University of Washington astronomer who checked the data says the object is probably real, but it has no official designation and its dwarf planet status is not established.",
-     "score": 62,
-     "heat": "HN 379 points/149 comments; covered by Scientific American",
-     "tags": [
-      "science",
-      "astronomy",
-      "AI",
-      "Claude"
-     ],
-     "link": {
-      "name": "Joshua Wolk's account",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
-     },
-     "detail": [
-      "Software engineers Joshua Wolk and Luke Farritor and AI researcher Will DePue found the object in early Vera C. Rubin Observatory data from April and May 2025, Scientific American reported. Wolk writes that it also appears in 13 archive images from 2013 to 2019 and has been filed with the Minor Planet Center. No Minor Planet Center record was checked for this edition.",
-      "Its width is estimated from brightness at about 590 km, with a likely range of 462 to 707 km according to Wolk. Its orbit runs from 32 to 79 times the Earth-Sun distance and takes about 410 years.",
-      "Mario Juric, who leads Rubin's Solar System operations team, inspected the images and said the object is probably real. Harvard astronomer Matthew Holman said it is unclear how the AI-assisted search was done and suspects Claude used open-source tools he built. His own team announced a different candidate in the same patch of sky weeks earlier using conventional methods."
-     ],
-     "sources": [
-      {
-       "name": "Joshua Wolk",
-       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
-      },
-      {
-       "name": "Scientific American",
-       "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50693649"
-      }
-     ]
-    },
-    {
-     "id": "amazon-sell-trainium-chips-directly",
-     "title": "Amazon is preparing to sell its Trainium AI chip systems to outside customers, Bloomberg reported, in a more direct challenge to Nvidia.",
-     "summary": "First shipments are expected in late 2027, and Amazon is testing the chips in data centers it did not build.",
-     "score": 50,
-     "heat": "Bloomberg feature on Techmeme, followed by TrendForce, Xenospectrum, MLQ and others",
-     "tags": [
-      "chips",
-      "Amazon",
-      "Nvidia",
-      "AI"
-     ],
-     "detail": [
-      "TrendForce, summarising Bloomberg, reported that Amazon plans ready-to-use Trainium systems and that supply from chip maker TSMC is a key constraint. Chief executive Andy Jassy said earlier this year that the chip business could be worth $50 billion a year, and the report estimates it could reach $100 billion by late 2027."
-     ],
-     "sources": [
-      {
-       "name": "TrendForce",
-       "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/"
-      },
-      {
-       "name": "Xenospectrum",
-       "url": "https://xenospectrum.com/en/amazon-trainium-system-sales-plans/"
-      }
-     ]
-    },
-    {
-     "id": "aws-reinvent-2026-quick-office-apps",
-     "title": "Amazon's cloud unit opened its re:Invent conference on 30 November and announced AI-based documents, spreadsheets and presentations.",
-     "summary": "The new Quick Docs tool enters preview in December, with Quick Sheets and Quick Slides following in January 2027.",
-     "score": 48,
-     "heat": "HN 23 points/9 comments for the Quick announcement; conference previews at several outlets; keynotes still to come",
-     "tags": [
-      "AWS",
-      "launch",
-      "AI",
-      "cloud"
-     ],
-     "link": {
-      "name": "Amazon announcement",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-     },
-     "detail": [
-      "Amazon also announced industry add-ons for sectors including finance, legal and life sciences, a planned version for some HP AI PCs in 2027 and a voice mode in preview. The announcement gave no prices.",
-      "The conference runs to 4 December in Las Vegas. The chief executive's keynote on 1 December lists OpenAI's Sam Altman as a speaker, TechTimes reported."
-     ],
-     "sources": [
-      {
-       "name": "Amazon",
-       "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-       "name": "TechTimes",
-       "url": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50697450"
-      }
-     ]
-    },
-    {
-     "id": "nvidia-gaming-gpu-supply-cut-q4",
-     "title": "Nvidia is reportedly cutting supply of gaming graphics chips to card makers by a further 20% to 30%.",
-     "summary": "The claim comes from a Chinese distribution forum, and Nvidia has not confirmed it.",
-     "score": 46,
-     "heat": "HN 199 points/135 comments; repeated by VideoCardz, Club386, Wccftech, Yahoo and others from one origin",
-     "tags": [
-      "hardware",
-      "Nvidia",
-      "GPU"
-     ],
-     "unverified": true,
-     "detail": [
-      "The reported cut covers November 2026 to January 2027, tbreak reported, citing the Board Channels forum as relayed by VideoCardz. The affected models and whether markets outside China are included were not stated."
-     ],
-     "sources": [
-      {
-       "name": "tbreak",
-       "url": "https://tbreak.com/nvidia-gpu-supply-cut-20-30-percent-q4/"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50694304"
-      }
-     ]
-    },
-    {
-     "id": "two-billion-credentials-exposed-database",
-     "title": "A researcher found about 2 billion login records in a database that anyone could open online.",
-     "summary": "The owner is unknown, and the count is of records, not of people affected.",
-     "score": 45,
-     "heat": "HN 246 points/135 comments; report published by ExpressVPN",
-     "tags": [
-      "security",
-      "data leak",
-      "passwords"
-     ],
-     "unverified": true,
-     "link": {
-      "name": "ExpressVPN report",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
-     },
-     "detail": [
-      "Researcher Jeremiah Fowler's report, dated 24 November, says the records included email addresses, login names and passwords and appeared linked to information-stealing malware. Public access was restricted several days after he told the hosting provider.",
-      "Fowler reviewed only a sample, and records may be duplicated or out of date."
-     ],
-     "sources": [
-      {
-       "name": "ExpressVPN",
-       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50690043"
-      }
-     ]
-    },
-    {
-     "id": "sap-github-source-code-incident",
-     "title": "SAP is investigating a security incident in which attackers reportedly copied and altered source code on GitHub.",
-     "summary": "The German software company said it had found no evidence of unauthorized access to customer business data.",
-     "score": 42,
-     "heat": "First reported by Der Spiegel; SecurityWeek and several security sites; Cloud Security Alliance note dated 29 November",
-     "tags": [
-      "security",
-      "SAP",
-      "GitHub",
-      "supply chain"
-     ],
-     "unverified": true,
-     "detail": [
-      "SecurityWeek reported on 27 November that, according to an insider cited by Der Spiegel, attackers used stolen employee access tokens. It was unclear whether private code was accessed, and none of the reports said altered code had reached customers. Suggestions that AI helped the attack are unconfirmed."
-     ],
-     "sources": [
-      {
-       "name": "SecurityWeek",
-       "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
-      },
-      {
-       "name": "Cloud Security Alliance",
-       "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-sap-source-code-token-compromise-20261129/"
-      }
-     ]
-    },
-    {
-     "id": "new-york-ai-chatbot-toy-ban",
-     "title": "New York has banned the sale and manufacture of toys with built-in AI chatbots for five years.",
-     "summary": "Governor Kathy Hochul signed the law on 24 November, and it takes effect 90 days later, after this holiday season.",
-     "score": 40,
-     "heat": "HN 166 points/120 comments",
-     "tags": [
-      "policy",
-      "AI",
-      "toys",
-      "New York"
-     ],
-     "link": {
-      "name": "Governor's announcement",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
-     },
-     "detail": [
-      "The moratorium covers manufacturing, distribution and sale, with civil penalties of up to $15,000 per day for each violation, enforced by the state Attorney General. The state says it will use the period to study the toys and develop rules."
-     ],
-     "sources": [
-      {
-       "name": "New York Governor's office",
-       "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50635246"
-      }
-     ]
-    },
-    {
-     "id": "rocket-vibe-coding-startup-shutdown",
-     "title": "Rocket, an Indian AI app-building startup, will shut down on 31 December after a funding round was canceled.",
-     "summary": "The company says its chief executive's serious illness led to the cancellation, while a Moneycontrol report cited problems found in investors' checks, which Rocket disputes.",
-     "score": 38,
-     "heat": "TechCrunch report on 29 November, listed on Techmeme",
-     "tags": [
-      "startups",
-      "funding",
-      "AI coding"
-     ],
-     "detail": [
-      "TechCrunch reported that Rocket raised a $15 million seed round led by Salesforce Ventures in 2025 and has told users to download their code and data before the closure. Moneycontrol had reported discrepancies in revenue and payments during checks for a planned $40 million to $50 million round."
-     ],
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-      }
-     ]
-    },
-    {
-     "id": "trojanmaxxing-ai-vision-model-backdoors",
-     "title": "Researchers report that AI agents can plant hidden backdoors in image-reading AI models by editing their weights directly, without training.",
-     "summary": "The preprint reports attack success of 93% to 100% on content moderation tasks and 78% to 100% on text recognition tasks.",
-     "score": 36,
-     "heat": "HN 234 points/73 comments",
-     "tags": [
-      "security",
-      "AI",
-      "research"
-     ],
-     "unverified": true,
-     "link": {
-      "name": "arXiv paper",
-      "url": "https://arxiv.org/abs/2611.27425"
-     },
-     "detail": [
-      "The paper by Ahaan Dabholkar, Harshvardhan Patel, Michalis Polychronakis and Saurabh Bagchi, submitted on 20 November, says the models kept their normal accuracy while responding to a subtle visual trigger. It is a preprint."
-     ],
-     "sources": [
-      {
-       "name": "arXiv",
-       "url": "https://arxiv.org/abs/2611.27425"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50689903"
-      }
-     ]
-    },
-    {
-     "id": "failover-use-it-often-essay",
-     "title": "An engineering essay argues that backup systems only work reliably if teams switch over to them often.",
-     "summary": "Ben Cane writes that idle standby systems can quietly go stale and that routine traffic switching exposes the problems early.",
-     "score": 34,
-     "heat": "HN 422 points/111 comments",
-     "tags": [
-      "engineering",
-      "reliability"
-     ],
-     "link": {
-      "name": "Essay",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/"
-     },
-     "detail": [
-      "He cites outdated database connections, changed firewall rules and expired credentials as examples, and notes that planned switches do not prove that surprise failures will be detected."
-     ],
-     "sources": [
-      {
-       "name": "Ben Cane",
-       "url": "https://bencane.com/posts/2026-11-25-failover-often/"
-      },
-      {
-       "name": "HN discussion",
-       "url": "https://news.ycombinator.com/item?id=50689816"
-      }
-     ]
+      "id": "cinema",
+      "title": "Cinema",
+      "blurb": "Ramayana Part 1 nears Rs 976 crore net in India, the Gotham Awards hand out indie prizes, and Salman Khan's Maatrubhumi faces Eetha on 4 December.",
+      "stories": [
+        {
+          "id": "ramayana-day-25",
+          "title": "Ramayana Part 1 has earned about Rs 975.5 crore net in India after 25 days, Bollywood Hungama reports, and still tops the weekend charts.",
+          "summary": "Sacnilk also has it at number one for the fourth weekend; it opened at Diwali.",
+          "score": 66,
+          "heat": "Bollywood Hungama, Sacnilk",
+          "tags": [
+            "Bollywood",
+            "box office",
+            "Ramayana"
+          ],
+          "detail": [
+            "Namit Malhotra's two-part Ramayana stars Ranbir Kapoor, Sai Pallavi and Yash; Part 2 is due at Diwali 2027. The 30 November edition gave Sacnilk's worldwide gross of about Rs 1,841 crore."
+          ],
+          "sources": [
+            {
+              "name": "Bollywood Hungama",
+              "url": "https://www.bollywoodhungama.com/"
+            },
+            {
+              "name": "Sacnilk",
+              "url": "https://www.sacnilk.com/"
+            }
+          ]
+        },
+        {
+          "id": "avengers-doomsday-russos",
+          "title": "Avengers: Doomsday directors Joe and Anthony Russo previewed its first scene and said there is a reason no other Marvel films come before Secret Wars.",
+          "summary": "Anthony Russo played down expectations of a cliffhanger ending; the film opens in India on 17 December.",
+          "score": 60,
+          "heat": "Deadline",
+          "tags": [
+            "Hollywood",
+            "Marvel"
+          ],
+          "detail": [
+            "Deadline ran the interview on 30 November. The 30 November edition reported about Rs 73.9 crore in Indian advance ticket sales."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/"
+            }
+          ]
+        },
+        {
+          "id": "gotham-awards-2026",
+          "title": "At the 36th Gotham Awards for independent film, Kino Lorber's A Fox Under a Pink Moon won the documentary prize in an upset.",
+          "summary": "Possible Love and Clarissa were among the early winners at the 30 November ceremony in New York, Deadline reported.",
+          "score": 55,
+          "heat": "Deadline live winners list",
+          "tags": [
+            "Hollywood",
+            "awards"
+          ],
+          "detail": [
+            "A Fox Under a Pink Moon beat better-known documentaries including You Can See Everything, NAZA and Once Upon a Time in Harlem. The Best Feature winner was not in the sources read; nominees included The Invite and Josephine."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/"
+            }
+          ]
+        },
+        {
+          "id": "maatrubhumi-eetha-clash",
+          "title": "Salman Khan's war film Maatrubhumi and Shraddha Kapoor's biographical drama Eetha both open on 4 December, Salman's first head-on clash in 17 years.",
+          "summary": "Salman said he called Shraddha to apologise for the clash, and recalled shooting Maatrubhumi while his father Salim Khan was in hospital.",
+          "score": 55,
+          "heat": "Bollywood Hungama, ETV Bharat, India TV",
+          "tags": [
+            "Bollywood",
+            "Salman Khan",
+            "release"
+          ],
+          "detail": [
+            "Eetha had been set for 28 August before moving to 4 December, ETV Bharat reported. Salman said he did not know Eetha's date when Maatrubhumi's date was fixed."
+          ],
+          "sources": [
+            {
+              "name": "Bollywood Hungama",
+              "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/"
+            },
+            {
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/entertainment/salman-khan-reacts-to-maatrubhumi-eetha-box-office-clash-and-wishes-shraddha-kapoor-film-good-luck-enn26111203671"
+            }
+          ]
+        },
+        {
+          "id": "us-box-office-10-billion",
+          "title": "The US box office for 2026 is up about 18.7% on last year and on track to pass $10 billion, even after a soft Thanksgiving.",
+          "summary": "Thanksgiving takings fell more than 23% from last year; The Hunger Games: Sunrise on the Reaping won the five days with about $83.6 million.",
+          "score": 52,
+          "heat": "ABC News (AP), Forbes",
+          "tags": [
+            "Hollywood",
+            "box office"
+          ],
+          "detail": [
+            "Analyst Paul Dergarabedian expects the year to pass $10 billion for the first time since the pandemic. Universal's Focker In-Law opened second, and Disney's Hexed, reported to have cost $200 million, started slowly."
+          ],
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Business/wireStory/hunger-games-dominates-thanksgiving-box-office-disneys-hexed-138516859"
+            },
+            {
+              "name": "Forbes",
+              "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/29/hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-weekend-box-office-with-836-million/"
+            }
+          ]
+        },
+        {
+          "id": "pakistan-netflix-indian-content",
+          "title": "Pakistan has asked Netflix to block Indian content in Pakistan, citing India's curbs on Pakistani shows, according to reports gathered by Ground News.",
+          "summary": "India restricted Pakistani content on streaming services in 2025 after the Pahalgam attack.",
+          "score": 48,
+          "heat": "Ground News India: 19 sources; no source article was read",
+          "tags": [
+            "Bollywood",
+            "streaming",
+            "Pakistan"
+          ],
+          "unverified": true,
+          "detail": [
+            "The story appeared on Ground News' India page with 19 sources, but a search found no article to read. In May 2025 India's broadcasting ministry told streaming platforms to remove content from Pakistan."
+          ],
+          "sources": [
+            {
+              "name": "Ground News India",
+              "url": "https://ground.news/interest/india"
+            }
+          ]
+        },
+        {
+          "id": "yeh-prem-mol-liya-sunday",
+          "title": "Sooraj Barjatya's Yeh Prem Mol Liya, starring Ayushmann Khurrana, grew 8% to Rs 5.23 crore on its first Sunday.",
+          "summary": "Its opening weekend came to about Rs 13.7 crore, Bollywood Hungama reports; Emraan Hashmi's Gunmaaster G9 made about Rs 5 crore on day 3, Sacnilk says.",
+          "score": 45,
+          "heat": "Bollywood Hungama, Sacnilk",
+          "tags": [
+            "Bollywood",
+            "box office"
+          ],
+          "detail": [
+            "Both films opened on 27 November in the shadow of Ramayana Part 1."
+          ],
+          "sources": [
+            {
+              "name": "Bollywood Hungama",
+              "url": "https://www.bollywoodhungama.com/"
+            },
+            {
+              "name": "Sacnilk",
+              "url": "https://www.sacnilk.com/"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "geo",
-   "title": "Geopolitics",
-   "blurb": "Spain's right wins a parliamentary majority, Kim Jong Un heads to China, and Israel's unity talks break down.",
-   "stories": [
-    {
-     "id": "spain-snap-election-29-november",
-     "title": "Spain's conservative People's Party and the far-right Vox won a parliamentary majority on 29 November, ending Pedro Sanchez's eight years as prime minister.",
-     "summary": "The People's Party took 132 seats and Vox 52 in the 350-seat Congress, where 176 make a majority. Sanchez conceded and stays as caretaker, while the two winning parties have not yet agreed whether Vox will join the cabinet.",
-     "score": 92,
-     "heat": "Covered on 29-30 November by France 24, Time, CBC, NBC News, CBS News, Euronews and Catalan News; reactions from the US, French and Italian leaders; no Ground News source count read.",
-     "tags": [
-      "Spain",
-      "election",
-      "Europe",
-      "Vox"
-     ],
-     "detail": [
-      "The People's Party (PP), led by Alberto Nunez Feijoo, won 132 seats, five fewer than in 2023, according to France 24 and Catalan News. Vox rose by 19 to 52 seats, and Sanchez's Socialists fell by five to 116. Time put the vote shares at 32.5% for the PP and 16% for Vox.",
-      "Turnout was 79.52%, up 12.93 points from 2023 and the second highest since Spain returned to democracy, Catalan News reported with 99.99% of votes counted.",
-      "Sanchez conceded, calling it a sad night for the country, and said his side would be back in government sooner than expected. Feijoo said Spain had called for sweeping change. US President Donald Trump said Sanchez deserved to lose, and French President Emmanuel Macron said France was ready to work with Spain, France 24 reported.",
-      "Feijoo prefers a PP government that Vox supports from outside, but has not ruled out a coalition, IBTimes reported. Vox wants cabinet posts and a policy giving Spanish citizens preference for some benefits and public services. A far-right party in national government would be a first since Spain's transition to democracy, France 24 noted.",
-      "The new Congress meets on 23 December to elect its speaker, after which King Felipe VI proposes a candidate for prime minister, according to IBTimes. If no candidate wins confidence within two months of the first investiture vote, a new election is called."
-     ],
-     "sources": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez"
-      },
-      {
-       "name": "Time",
-       "url": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/"
-      },
-      {
-       "name": "Catalan News",
-       "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
-      },
-      {
-       "name": "IBTimes UK",
-       "url": "https://www.ibtimes.co.uk/spain-election-pp-vox-majority-coalition-talks-1835603"
-      }
-     ]
-    },
-    {
-     "id": "kim-jong-un-state-visit-china",
-     "title": "North Korean leader Kim Jong Un will make a state visit to China at President Xi Jinping's invitation, both countries' state media said on 30 November.",
-     "summary": "Neither side gave dates or an agenda. South Korean reports say Kim was due to leave Pyongyang by train on 30 November and cross into China early on 1 December.",
-     "score": 66,
-     "heat": "Announced 30 November; picked up by CNBC, CNN, UPI, ABC (Australia) and NPR member station KPBS; still developing.",
-     "tags": [
-      "China",
-      "North Korea",
-      "diplomacy"
-     ],
-     "detail": [
-      "China's Xinhua and North Korea's KCNA announced the visit on 30 November without giving dates, CNBC reported. A Chinese Foreign Ministry spokesperson said Xi would hold a welcoming ceremony, followed by talks and a banquet.",
-      "South Korea's JoongAng Ilbo, citing the country's intelligence service, reported that Kim would leave by train on the afternoon of 30 November and pass through the border city of Dandong early on 1 December. This travel plan is not an official schedule.",
-      "Kim visited a Chinese border town and a new bridge linking the two countries just over a month ago, and Xi visited Pyongyang in June 2026, CNBC reported. The visit comes before the G20 leaders' summit in Miami later in December."
-     ],
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
-      },
-      {
-       "name": "UPI",
-       "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Kim-Jong-Un-China-visit-Xi-Jinping/1971796020015"
-      },
-      {
-       "name": "CNN",
-       "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
-      }
-     ]
-    },
-    {
-     "id": "israel-eisenkot-coalition-liberman-deal",
-     "title": "Israel's unity government talks between caretaker Prime Minister Benjamin Netanyahu and his rival Gadi Eisenkot ended without a deal on 29 November.",
-     "summary": "Eisenkot is now trying to build a government without Netanyahu and must do so by 6 December, with a possible 14-day extension. A deal with former prime minister Naftali Bennett's party was still unsigned.",
-     "score": 62,
-     "heat": "Covered on 29-30 November by France 24, Times of Israel, Jerusalem Post, Haaretz, Ynet, Gulf News and Arab News.",
-     "tags": [
-      "Israel",
-      "coalition",
-      "Netanyahu"
-     ],
-     "detail": [
-      "Netanyahu and Eisenkot met for two hours in Tel Aviv and no further meetings are planned, France 24 reported. Netanyahu had offered to let Eisenkot serve first as prime minister in a rotation. Eisenkot told him he was committed to his own partners and that Netanyahu could join after a government is formed, according to Israel's Channel 12.",
-      "Neither side won a majority in the 27 October election: Netanyahu's bloc holds 53 of 120 seats and Eisenkot and his potential partners 48, per France 24. Eisenkot has signed deals with the left-wing Democrats and Avigdor Liberman's Yisrael Beiteinu.",
-      "Eisenkot and Bennett met on 29 November without reaching agreement, Ynet reported. Ynet also reported that Eisenkot's allies aim to swear in a government on 7 December and have been negotiating with the ultra-Orthodox United Torah Judaism, with the Arab party Ra'am expected to back it from outside."
-     ],
-     "sources": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks"
-      },
-      {
-       "name": "Ynetnews",
-       "url": "https://www.ynetnews.com/article/bjoha11qjme"
-      },
-      {
-       "name": "Haaretz",
-       "url": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/bennet-eisenkot-parties-could-strike-deal-by-monday-sources-say/000001a2-272a-d662-a5ab-3ffeb5190000"
-      }
-     ]
-    },
-    {
-     "id": "swiss-vote-29-november-arms-export-pensions",
-     "title": "Swiss voters on 29 November approved looser arms export rules and a ban on private use of loud fireworks, and rejected a VAT rise for pensions and a change to how married couples are taxed.",
-     "summary": "The arms export change passed with 54.3% and the fireworks ban with about 59.8%. The VAT rise was rejected by 55.2% and the married couples tax initiative by 58.9%.",
-     "score": 52,
-     "heat": "Covered on 29 November by SWI swissinfo, UPI, Anadolu, RTE and others; peaked with the results.",
-     "tags": [
-      "Switzerland",
-      "referendum",
-      "arms exports"
-     ],
-     "detail": [
-      "The arms law change lets authorities approve exports to 36 Western countries even if they are in armed conflict, while Ukraine remains barred, SWI swissinfo reported. President Guy Parmelin said he was pleased with the result, according to UPI, and the Green Party said an arms industry campaign had tipped the balance.",
-      "The fireworks initiative won in all cantons and still allows professional shows and quieter fireworks. The VAT rise from 8.1% to 8.5% was meant to fund a 13th monthly pension payment; the payment stands, and the government must find another source for 4.3 billion Swiss francs, swissinfo reported."
-     ],
-     "sources": [
-      {
-       "name": "SWI swissinfo",
-       "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
-      },
-      {
-       "name": "UPI",
-       "url": "https://www.upi.com/Top_News/World-News/2026/11/29/switzerland-voters-approve-referendum-loosening-rules-arms-exports/2291795990006"
-      },
-      {
-       "name": "tafs.uz",
-       "url": "https://tafs.uz/en/2026/11/29/swiss-approve-fireworks-restrictions-but-reject-vat-increase-and-spousal-taxation-initiative"
-      }
-     ]
-    },
-    {
-     "id": "opec-plus-29-november-2027-quotas",
-     "title": "OPEC+ oil producers kept output targets unchanged for early 2027 and put off setting new 2027 quotas until June.",
-     "summary": "The 29 November decision leaves more time for a disputed review of how much each member can produce. Oil was on course for its first monthly fall since June.",
-     "score": 50,
-     "heat": "Reported on 29-30 November by Bloomberg (via Investing.com), FXStreet and market sites; limited price reaction expected.",
-     "tags": [
-      "OPEC",
-      "oil",
-      "economy"
-     ],
-     "detail": [
-      "The group kept current targets for the first quarter of 2027 and expects to finish reviewing members' production capacity by March 2027, with new quotas decided by June or earlier if market conditions call for it, according to an ING note on FXStreet and FinScans.",
-      "The capacity figures are contested: Iraq has pushed for a higher quota and earlier in 2026 threatened to leave OPEC if it did not get one, ING said. It also said the war risk premium in oil prices faded in November after the US held off on renewed strikes on Iran."
-     ],
-     "sources": [
-      {
-       "name": "FXStreet (ING)",
-       "url": "https://www.fxstreet.com/news/oil-opec-delays-2027-quota-decision-as-risk-premium-fades-ing-202611300709"
-      },
-      {
-       "name": "FinScans",
-       "url": "https://finscans.com/news/2026/11/30/oil-prices-set-for-monthly-decline-as-opec-delays-2027"
-      },
-      {
-       "name": "Investing.com",
-       "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498"
-      }
-     ]
-    },
-    {
-     "id": "albania-protests-tirana-clashes",
-     "title": "Anti-government protests in Albania's capital Tirana turned violent for a second day on 29 November, and the Health Ministry said 61 people needed medical treatment.",
-     "summary": "Protesters demanding Prime Minister Edi Rama's resignation threw stones and petrol bombs, and police used tear gas and water cannon.",
-     "score": 46,
-     "heat": "Second day of clashes; covered by Euronews, US News (wire copy), Washington Post and Jerusalem Post.",
-     "tags": [
-      "Albania",
-      "protests",
-      "Europe"
-     ],
-     "detail": [
-      "The 61 treated included police officers, protesters, journalists and bystanders, and five remained in hospital, Euronews reported, citing the Health Ministry.",
-      "The movement began in late May over a luxury coastal resort linked to a firm founded by Jared Kushner, then widened to education, living standards, corruption and calls for Rama to resign. The government denies corruption and has called for dialogue."
-     ],
-     "sources": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters"
-      },
-      {
-       "name": "US News",
-       "url": "https://www.usnews.com/news/world/articles/2026-11-29/violence-erupts-in-albania-on-second-day-of-anti-government-protests"
-      }
-     ]
-    },
-    {
-     "id": "ecuador-local-elections-29-november",
-     "title": "Early counts from Ecuador's local elections on 29 November put Quito's mayor Pabel Muñoz, of the opposition Correa camp, well ahead, with the Guayaquil mayoral race close.",
-     "summary": "The vote was an electoral test for President Daniel Noboa's party. In Guayaquil, the Noboa-backed Cynthia Viteri led her Correa camp rival narrowly in a partial count.",
-     "score": 30,
-     "heat": "Little English-language coverage found; one outlet (Rio Times) read for the figures.",
-     "tags": [
-      "Ecuador",
-      "election",
-      "Latin America"
-     ],
-     "unverified": true,
-     "detail": [
-      "Preliminary figures from the electoral council, reported by the Rio Times on the night of 29 November, gave Muñoz 39.6% to 21.6% for Harold Burbano of Noboa's ADN party, with 59.55% of tally sheets processed.",
-      "In Guayaquil, Viteri had 37.1% to 35.4% for Fiorella Ycaza with about 35% of sheets processed. No race had been declared, and the figures may have changed since."
-     ],
-     "sources": [
-      {
-       "name": "The Rio Times",
-       "url": "https://www.riotimesonline.com/ecuador-local-elections-analysis-noboa-correa-split/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "krieg",
-   "title": "Krieg",
-   "blurb": "Saudi Arabia and the Houthis traded strikes as Pakistan pledged troops, mines and a sea drone raised the stakes in Hormuz, and Israel cleared a first Gaza deployment of an international force.",
-   "stories": [
-    {
-     "id": "saudi-houthi-jazan-refinery-yemen-strikes",
-     "title": "A Saudi-led coalition struck Yemen's Houthi-held Ras Isa port on 29 November, and the Houthis threatened to target Jeddah and every Saudi Red Sea port in response.",
-     "summary": "The Houthis also claim hits on Riyadh airport and Saudi energy sites, which Saudi authorities have not confirmed, while saying they have sent a ceasefire proposal to Oman.",
-     "score": 84,
-     "heat": "Live blogs at Al Jazeera, The National and Khaleej Times; CNBC, AP, UPI coverage; escalating",
-     "tags": [
-      "Yemen",
-      "Saudi Arabia",
-      "Houthis"
-     ],
-     "detail": [
-      "The coalition said it destroyed 19 targets used to launch Houthi missiles and drones and five more linked to the group's capabilities at Ras Isa, after warning civilians to leave the port (Kuwait Times and CNBC). The Houthis' al-Masirah channel said the strike came 17 minutes after that warning. No casualty or damage figures were available.",
-      "The coalition said it intercepted a Houthi ballistic missile aimed at Riyadh and destroyed a launch platform in Saada used against Jazan (CNBC). Houthi military spokesman Yahya Saree said Jeddah and all Saudi Red Sea ports would be targeted.",
-      "The Houthis claimed attacks on Riyadh's King Khalid International Airport, the Jazan refinery, two power stations and the Hawiyah gas plant. These claims are unverified: Saudi authorities have not confirmed damage and Saudi Aramco had not commented on Hawiyah.",
-      "A Houthi ceasefire initiative was conveyed through Oman. As described by Houthi leader Mahdi al-Mashat and reported by AP via PBS, it would reopen Sanaa airport and Houthi-held ports in exchange for an end to strikes on Saudi airports and ports, and allow Yemeni oil exports in exchange for no attacks on Saudi shipping and oil sites. Saudi Arabia and Oman had not commented.",
-      "On the ground, Yemen's government leader Rashad al-Alimi said on 29 November that its offensive would continue until the Houthis are defeated (Al Jazeera). An army spokesman claimed 123 Houthi fighters were put out of action; Saree claimed 100 coalition air attacks in 24 hours. Neither figure is verified."
-     ],
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
-      },
-      {
-       "name": "Kuwait Times",
-       "url": "https://kuwaittimes.com/article/54632/world/coalition-strikes-24-houthi-targets-including-ras-isa-port/"
-      },
-      {
-       "name": "PBS (AP)",
-       "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated"
-      },
-      {
-       "name": "The National",
-       "url": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/"
-      }
-     ]
-    },
-    {
-     "id": "hormuz-mines-three-tankers-us-destroys-sea-drone",
-     "title": "Iran's Revolutionary Guards say three oil tankers hit mines in the Strait of Hormuz, and the US military says it destroyed an Iranian sea drone that was trying to lay mines there.",
-     "summary": "The tanker explosions rest on Iranian accounts only, while US Central Command says the main shipping routes remain clear of mines.",
-     "score": 82,
-     "heat": "Leads Al Jazeera, Khaleej Times, CBS and CNBC war coverage on 30 November; escalating",
-     "tags": [
-      "Iran",
-      "US",
-      "Strait of Hormuz",
-      "shipping"
-     ],
-     "detail": [
-      "The Revolutionary Guards said three tankers exploded after striking naval mines, the third about two kilometres off Ghanam Island (IRNA, via Pajhwok). Iran's navy said the ships used unauthorised routes after what it called misleading assurances from US Central Command. These accounts are not independently confirmed.",
-      "US Central Command said it struck an Iranian unmanned surface vessel on 29 November, destroying it with an aircraft-launched precision munition before it could lay any mines (Khaleej Times).",
-      "Central Command said more than 4,000 commercial ships have passed through the strait under US military protection in recent months and that the main transit routes are clear of mines. Iran's army commander, Major General Amir Hatami, said the strait will stay closed until Iran's conditions are met (CNBC).",
-      "Iran's state media separately said a US drone struck a fishing boat carrying three people in the strait. CBS reports US forces have also disabled six ships and redirected 158 while enforcing the blockade of Iranian ports."
-     ],
-     "sources": [
-      {
-       "name": "Khaleej Times",
-       "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-30-2026"
-      },
-      {
-       "name": "Pajhwok",
-       "url": "https://pajhwok.com/2026/11/30/araghchi-says-irans-two-day-proposal-to-reopen-hormuz-remains-on-table/"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
-      },
-      {
-       "name": "CBS News",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
-      }
-     ],
-     "unverified": true
-    },
-    {
-     "id": "gaza-security-cabinet-board-of-peace",
-     "title": "Israel's security cabinet approved a first trial deployment of an international stabilisation force into Gaza on 29 November, with the stated single mission of disarming Hamas.",
-     "summary": "Israel says no reconstruction will start before Hamas is disarmed, and Hamas says the announcement should not distract from Israel's obligations under the agreement.",
-     "score": 80,
-     "heat": "France 24, The Hill, Arab News, Jerusalem Post and others on 29-30 November; new decision",
-     "tags": [
-      "Gaza",
-      "Israel",
-      "Hamas",
-      "Board of Peace"
-     ],
-     "detail": [
-      "The caretaker government authorised what it called an initial pilot of the International Stabilization Force (France 24). Its statement said no reconstruction in Gaza will begin before Hamas is disarmed and the whole strip is demilitarised.",
-      "Five countries have committed troops to the force, led by US Major General Jasper Jeffers, and Israel has signed the status of forces agreement, according to The Hill. The Board of Peace's high representative for Gaza, Nickolay Mladenov, called it a critical and meaningful step.",
-      "Hamas spokesman Hazem Qassem said the announcement should not divert attention from key obligations under the agreement, and the group restated its commitment to the ceasefire and to dealing with weapons under the agreed roadmap (The Hill). Israel has refused to start withdrawing until Hamas is fully disarmed.",
-      "Killing continued on 29 November: a 24-year-old man died in an Israeli strike west of Khan Younis and another man died of wounds from an earlier strike near Jabalia, Xinhua reported, with no immediate Israeli comment. Gaza health authorities count 1,723 Palestinians killed since the October 2025 ceasefire."
-     ],
-     "sources": [
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-      },
-      {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
-      },
-      {
-       "name": "Xinhua via Guangming Online",
-       "url": "https://en.gmw.cn/2026-11/30/content_39128777.htm"
-      }
-     ]
-    },
-    {
-     "id": "russia-overnight-strikes-ukraine-30-november",
-     "title": "Russian drone and missile attacks killed and injured civilians across Ukraine on 29 and 30 November, and Poland scrambled jets and briefly closed Rzeszow airport.",
-     "summary": "Two people were killed in the Vinnytsia region and at least 11 wounded in Zaporizhzhia, according to Ukrainian authorities, with counts still preliminary.",
-     "score": 70,
-     "heat": "Ukrainian, UK and wire live coverage; near-daily heavy strikes, November called the deadliest month by Kyiv",
-     "tags": [
-      "Ukraine",
-      "Russia",
-      "Poland",
-      "drones"
-     ],
-     "detail": [
-      "Russia launched 139 attack drones overnight into 30 November, 109 of them jet-powered, and 104 were downed or jammed by 07:30, according to Ukraine's military figures reported by Burgas Media.",
-      "Two people were killed in the Vinnytsia region. At least 11 were wounded in Zaporizhzhia, a 24-storey block in Dnipro caught fire with two people hurt including a child, and a missile strike on a postal terminal in Kharkiv on 29 November wounded nine. Other outlets give slightly different counts.",
-      "Poland's air force scrambled near the border and Rzeszow airport suspended flights on the morning of 30 November before resuming (Yahoo News UK live blog).",
-      "President Volodymyr Zelensky said Russia used more than 1,960 attack drones, 1,600 guided bombs and eight missiles over the past week, much of it against energy infrastructure (Kyiv Independent).",
-      "Ukraine claimed a strike on a deployment point of Russia's Rubicon drone unit in occupied Berdiansk may have killed more than 30 personnel. This is not independently confirmed."
-     ],
-     "sources": [
-      {
-       "name": "Burgas Media",
-       "url": "https://burgasmedia.com/news/ruska-ataka-sas-139-drona-pozhar-v-24-etazhen-blok-v-dnipro-raneni-v-zaporozhie-i-harkov?lang=en"
-      },
-      {
-       "name": "Yahoo News UK",
-       "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-051647837.html"
-      },
-      {
-       "name": "Kyiv Independent",
-       "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/"
-      }
-     ]
-    },
-    {
-     "id": "myanmar-airstrike-moebye-wedding",
-     "title": "Myanmar's military air strikes on 26 and 28 November killed more than 70 people, including 24 in the town of Mrauk-U, opposition groups, a rescue official and media reports say.",
-     "summary": "The new AP tally adds the Mrauk-U strikes in Rakhine state to the earlier wedding and school bombings.",
-     "score": 68,
-     "heat": "AP story carried by US News, NBC, CP24 and KSAT on 29 November; tolls rising",
-     "tags": [
-      "Myanmar",
-      "air strikes",
-      "civilians"
-     ],
-     "detail": [
-      "A rescue official, Wai Hun Aung, said strikes on two residential wards in Mrauk-U, a town held by the Arakan Army, killed at least 24 people and wounded more than two dozen on 28 November. In Le Kyi Lone village in Shan state, a Karenni administration official said a bombing during wedding preparations killed 21 civilians and wounded 30 (AP via KSAT).",
-      "For the 26 November strike on a school and monastery compound in Magway region, the shadow National Unity Government reported about 20 civilians and nine resistance fighters killed. Other reports have put that toll at 30 or more. The military-backed government acknowledged that strike, said it hit fighters at a training ceremony and denied civilian deaths."
-     ],
-     "sources": [
-      {
-       "name": "KSAT (AP)",
-       "url": "https://www.ksat.com/news/world/2026/11/29/airstrikes-in-myanmar-kill-more-than-70-people-opposition-groups-say/"
-      },
-      {
-       "name": "NBC News",
-       "url": "https://www.nbcnews.com/world/myanmar/myanmar-opposition-groups-military-airstrikes-rcna611763"
-      },
-      {
-       "name": "US News (Reuters)",
-       "url": "https://www.usnews.com/news/world/articles/2026-11-28/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says"
-      }
-     ]
-    },
-    {
-     "id": "pakistan-troops-saudi-arabia-houthis",
-     "title": "Pakistan said on 29 November that it will send troops to Saudi Arabia to help defend the kingdom against Houthi attacks.",
-     "summary": "It is Pakistan's first known deployment under the August defence pact with Saudi Arabia and Turkey; Al Jazeera puts the contingent at about 100 soldiers.",
-     "score": 68,
-     "heat": "AP, Al Jazeera, UPI, Euronews, Washington Times on 29 November",
-     "tags": [
-      "Pakistan",
-      "Saudi Arabia",
-      "Houthis"
-     ],
-     "detail": [
-      "Pakistan's military did not disclose troop numbers, tasks, duration or arrival date (AP). Al Jazeera reports about 100 soldiers from the army's Lahore Corps are being sent and will operate inside Saudi territory.",
-      "Pakistan and Turkey have said their support is for defending Saudi Arabia and not for attacking the Houthis in Yemen. A senior Houthi official criticised both countries for backing Riyadh."
-     ],
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-      },
-      {
-       "name": "PBS (AP)",
-       "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
-      },
-      {
-       "name": "UPI",
-       "url": "https://www.upi.com/Top_News/World-News/2026/11/29/pakistan-saudi-arabia-troops-houthi/3411795971787/"
-      }
-     ]
-    },
-    {
-     "id": "iran-two-day-hormuz-proposal-talks-stalled",
-     "title": "Iran's Foreign Minister Abbas Araghchi said on 29 November that indirect talks with the US have not moved, but Iran's two-day plan to reopen the Strait of Hormuz is still on offer.",
-     "summary": "The offer depends on Washington meeting Iran's demands, and US President Donald Trump has signalled he may give Iran until the new year.",
-     "score": 66,
-     "heat": "Wide wire pickup on 29-30 November; talks static",
-     "tags": [
-      "Iran",
-      "US",
-      "diplomacy"
-     ],
-     "detail": [
-      "Araghchi called the plan reasonable and balanced and said the strait could reopen and talks on a final agreement begin if Iran's demands were met. President Masoud Pezeshkian said Iran seeks progress through talks but will not accept humiliation (Pajhwok, citing IRNA and Tasnim).",
-      "CBS reports that Trump called Iran's negotiators professional tap dancers and suggested giving them until the new year. A 20 November CBS report said, citing unnamed sources, that the US and Israel were considering a new assault on Iran."
-     ],
-     "sources": [
-      {
-       "name": "Pajhwok",
-       "url": "https://pajhwok.com/2026/11/30/araghchi-says-irans-two-day-proposal-to-reopen-hormuz-remains-on-table/"
-      },
-      {
-       "name": "CBS News live",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-      },
-      {
-       "name": "CBS News",
-       "url": "https://www.cbsnews.com/news/iran-war-us-israel-considering-new-assault-sources-say/"
-      }
-     ]
-    },
-    {
-     "id": "oil-november-30-first-monthly-fall-since-june",
-     "title": "Oil rose on Monday 30 November, with Brent near $96.72 a barrel, but was still heading for a fall of about 20% in November, its first monthly decline since June.",
-     "summary": "Recovering Middle East exports are pushing prices down, while attacks on Hormuz tankers and Saudi energy sites limit the drop.",
-     "score": 62,
-     "heat": "CNBC, Anadolu, Business Recorder and others on 30 November",
-     "tags": [
-      "oil",
-      "OPEC+",
-      "markets"
-     ],
-     "detail": [
-      "Brent was up 1.3% at $96.72 and US crude up 1.4% at $84.20 on Monday morning (CNBC); an earlier reading in the same outlet's search listing showed Brent at $95.83. Brent had reached $117 at the end of October.",
-      "OPEC+ ended its 29 November meeting without agreeing production baselines after Iraq challenged a capacity assessment, and put the decision off to June at the latest (CNBC). A Rystad Energy analyst said keeping current quotas is now the likeliest path."
-     ],
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
-      },
-      {
-       "name": "Business Recorder",
-       "url": "https://www.brecorder.com/news/40451259"
-      }
-     ]
-    },
-    {
-     "id": "ukraine-front-line-ceasefire-offer-trump",
-     "title": "US President Donald Trump said on 29 November that he believes Ukrainian President Volodymyr Zelensky's readiness for a ceasefire along the current front line is positive.",
-     "summary": "The Kremlin, which has rejected temporary truces, said on 30 November that it hopes for a new three-way round of talks with the US and Ukraine this year.",
-     "score": 60,
-     "heat": "Al Jazeera interview with Zelensky, RFE/RL and Euromaidan Press follow-ups; building",
-     "tags": [
-      "Ukraine",
-      "Russia",
-      "US",
-      "ceasefire"
-     ],
-     "detail": [
-      "Zelensky repeated the front-line ceasefire offer in an Al Jazeera English interview released on 29 November and said Ukraine should not alone pay the price of a deal. Asked by RFE/RL whether the offer was positive, Trump said he thought so (Euromaidan Press).",
-      "Kremlin spokesman Dmitry Peskov told RIA Novosti that no dates are agreed for new talks. Ukraine's separate Black Sea ceasefire offer, made on 27 November, had no reported Russian acceptance."
-     ],
-     "sources": [
-      {
-       "name": "Euromaidan Press",
-       "url": "https://euromaidanpress.com/2026/11/30/trump-calls-kyivs-front-line-ceasefire-offer-positive-but-says-well-see-on-a-g20-invite-for-zelenskyy/"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response"
-      }
-     ]
-    },
-    {
-     "id": "spacex-denies-iran-used-starlink",
-     "title": "SpaceX denies a Washington Post report that Iran used its Starlink satellite internet service in attacks on US forces, while President Trump said such access was possible.",
-     "summary": "SpaceX called the report patently false and asked for a retraction; a Pentagon spokesperson said the department has no record of the military report in question.",
-     "score": 50,
-     "heat": "CBS live lead and Khaleej Times updates on 30 November",
-     "tags": [
-      "Iran",
-      "SpaceX",
-      "Starlink"
-     ],
-     "detail": [
-      "The Washington Post report also said Elon Musk clashed with the Pentagon over military use of Starlink. Trump said it was possible Iran had access, adding that the US has more access than anybody (CBS News). Khaleej Times reports Iran called seized Starlink equipment lawful spoils without addressing military use."
-     ],
-     "unverified": true,
-     "sources": [
-      {
-       "name": "CBS News",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-      },
-      {
-       "name": "Khaleej Times",
-       "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-30-2026"
-      }
-     ]
-    },
-    {
-     "id": "drc-ituri-killings-ebola-response",
-     "title": "Armed group violence in eastern Congo has killed more than 100 people, including at least 44 civilians shot by Islamic State-linked gunmen in Ituri, and is hampering the Ebola response.",
-     "summary": "Congolese authorities count 6,025 Ebola deaths, and fighting between the army and the rebel movement formerly called M23 continues.",
-     "score": 48,
-     "heat": "Euronews with AFP on 30 November; thin coverage of the fighting itself",
-     "tags": [
-      "DR Congo",
-      "Ebola",
-      "M23"
-     ],
-     "detail": [
-      "Euronews reported on 30 November that gunmen linked to Islamic State killed at least 44 civilians in Ituri, citing humanitarian and security sources, and that the Allied Democratic Forces killed 66 people in North Kivu days earlier. Congolese authorities report 12,254 Ebola cases and 6,025 deaths since May.",
-      "The WHO chief said attacks have become more frequent since late October and are one of the greatest obstacles to the response. In South Kivu, SABC News reported on 28 November that thousands had fled new fighting, citing UN figures of more than 400,000 displaced in recent weeks."
-     ],
-     "sources": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
-      },
-      {
-       "name": "SABC News",
-       "url": "https://www.sabcnews.com/sabcnews/1184052-2/"
-      }
-     ]
-    },
-    {
-     "id": "sudan-burhan-accuses-four-neighbours-rsf",
-     "title": "Sudan's army chief Abdel Fattah al-Burhan accused South Sudan, Ethiopia, Chad and Libya of letting the paramilitary Rapid Support Forces launch attacks from their territory.",
-     "summary": "AP separately reports that senior commanders are defecting from the paramilitary force, which is still advancing in Blue Nile province.",
-     "score": 45,
-     "heat": "Eye Radio and Addis Standard on the speech; AP feature on defections on 30 November",
-     "tags": [
-      "Sudan",
-      "RSF"
-     ],
-     "detail": [
-      "Burhan spoke in Omdurman, apparently on 28 November, and vowed to fight until the paramilitaries are defeated (Eye Radio). The accusations are not independently verified, and South Sudan had not responded.",
-      "AP reports that two senior officers of the paramilitary force defected in November and that the army retook more than 30 villages and towns this month, according to the monitor ACLED. The force has captured Bau in Blue Nile and is moving toward Damazin."
-     ],
-     "sources": [
-      {
-       "name": "Eye Radio",
-       "url": "https://eyeradio.org/sudans-army-chief-accuses-four-neighboring-countries-of-supporting-rsf-attacks/"
-      },
-      {
-       "name": "Daily Excelsior (AP)",
-       "url": "https://www.dailyexcelsior.com/tide-shifts-in-sudans-war-as-commanders-defect-from-a-notorious-militia"
-      }
-     ]
-    },
-    {
-     "id": "lebanon-south-strikes-ahead-of-talks-29-november",
-     "title": "Israeli strikes and shelling hit southern Lebanon on 28 and 29 November, ahead of an expected new round of Israel-Lebanon talks before the end of the year.",
-     "summary": "Lebanese civil defence recovered two bodies in the Nabatieh district, and the report did not confirm how they died.",
-     "score": 40,
-     "heat": "Arab News, Yeni Safak and regional outlets; low international pickup",
-     "tags": [
-      "Lebanon",
-      "Israel",
-      "Hezbollah"
-     ],
-     "detail": [
-      "Lebanon's National News Agency reported a large explosion set off by Israeli forces in Kfar Tebnit and a drone blast in Nabatieh al-Fawqa on 29 November, after shelling and air strikes the day before (Arab News).",
-      "Prime Minister Nawaf Salam said the talks were suspended for Israel's elections but have not collapsed. Haaretz, as cited by Arab News, says an eighth round is being prepared."
-     ],
-     "sources": [
-      {
-       "name": "Arab News",
-       "url": "https://arabnews.com/middle-east/israeli-strikes-hit-south-lebanon-ahead-of-talks-2-bodies-recovered-in-nabatieh-3014507"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "india",
-   "title": "India",
-   "blurb": "Parliament opened its fight over delimitation, growth came in at 7.9%, shares jumped, and a bus crash in Madhya Pradesh killed at least 26.",
-   "stories": [
-    {
-     "id": "cabinet-clears-delimitation-bill-special-session",
-     "title": "Parliament began its special sitting on 30 November to debate bills that would enlarge the Lok Sabha to as many as 850 seats, with a Lok Sabha vote expected on 1 December.",
-     "summary": "Law Minister Arjun Ram Meghwal introduced the revised constitutional amendment amid opposition protests. The DMK now backs the government, while Congress and other opposition parties accuse it of gerrymandering.",
-     "score": 95,
-     "heat": "Lead item across India outlets; Particle cluster of 609 articles; live blogs at ThePrint, Tribune and Outlook; still escalating ahead of the 1 December vote",
-     "tags": [
-      "parliament",
-      "delimitation",
-      "women's reservation",
-      "politics"
-     ],
-     "detail": [
-      "The four-day sitting runs from 30 November to 3 December, Hans India reported. The government's package is the Constitution (132nd Amendment) Bill, a second Delimitation Bill and a second Union Territories Laws (Amendment) Bill. It dropped the earlier versions. A similar amendment failed in April with 298 votes for and 230 against, short of the majority required.",
-      "The plan raises each state's seats by 50%, with a Lok Sabha ceiling of 850, and ties the redrawing to the law reserving one third of seats for women. According to Particle's summary of press reports, the division of seats among states would stay based on the 1971 census until 2051, while constituency borders and Scheduled Caste and Scheduled Tribe reservations would use the 2011 census.",
-      "Home Minister Amit Shah said the existing reservation ratio for Scheduled Castes and Scheduled Tribes would not change, promised no interference in the Delimitation Commission and noted that more than half of state legislatures must ratify the amendment, according to ThePrint. He told the opposition during interruptions that the House was not a Congress party office, Hans India reported.",
-      "Congress MP Priyanka Gandhi Vadra called the bill the \"last nail in the coffin\" of democracy and questioned the use of the 2011 census. Samajwadi Party chief Akhilesh Yadav backed reserved seats for women but said the government's real target was delimitation. The Trinamool Congress also opposes the bill.",
-      "A constitutional amendment needs two thirds of members present and voting plus a majority of each House's total membership. Hans India put the two-thirds mark in the Lok Sabha at 360 if all 540 sitting members vote. Particle reported that the government claims about 370 to 371 supporters, a figure that is not independently confirmed.",
-      "ThePrint reported that 16 hours were allotted for debate, with voting at 4 PM on 1 December. Hans India gave 14 hours. Rahul Gandhi and Prime Minister Narendra Modi are expected to speak on 1 December."
-     ],
-     "sources": [
-      {
-       "name": "Hans India (adjournment and arithmetic)",
-       "url": "https://www.thehansindia.com/news/national/delimitation-bill-lok-sabha-adjourned-amid-protests-as-centre-defends-proposal-1147155"
-      },
-      {
-       "name": "ThePrint live blog",
-       "url": "https://theprint.in/politics/delimitation-womens-reservation-parliament-special-session-live-updates-day-1/3112642/"
-      },
-      {
-       "name": "Hans India (Shah's remarks)",
-       "url": "https://www.thehansindia.com/news/national/delimitation-bill-2026-amit-shah-hits-back-at-opposition-says-this-is-not-congress-party-office-1147161"
-      },
-      {
-       "name": "Particle",
-       "url": "https://particle.news/story/parliament-opens-special-session-as-government-nears-twothirds-for-delimitation-bill"
-      }
-     ]
-    },
-    {
-     "id": "gukesh-sindarov-level-after-three-game-4",
-     "title": "World chess champion D Gukesh lost game 5 to challenger Javokhir Sindarov on 29 November and trails their title match 3-2.",
-     "summary": "It was the first decisive game after four draws in Geneva. Game 6, with Gukesh playing White, was due on the evening of 30 November India time.",
-     "score": 83,
-     "heat": "ESPN, ChessBase and ChessBase India reports; first win of the match; game 6 pending",
-     "tags": [
-      "sport",
-      "chess"
-     ],
-     "detail": [
-      "Gukesh blundered with 31...Qd2, which led to a losing rook ending, and resigned on move 47, ChessBase reported. ESPN reported that he had been short of time for much of the middlegame.",
-      "Sindarov said he was a hundred percent sure the line was winning because he had calculated everything. Gukesh said that with nine games left it was not an emergency, according to ChessBase. Game 6 was listed to start at 19:30 IST."
-     ],
-     "sources": [
-      {
-       "name": "ChessBase",
-       "url": "https://en.chessbase.com/post/world-championship-2026-5"
-      },
-      {
-       "name": "ESPN",
-       "url": "https://www.espn.com/chess/story/_/id/50630903/gukesh-sindarov-live-fide-world-chess-championship-2026-game-5-latest-updates"
-      }
-     ]
-    },
-    {
-     "id": "india-q2-gdp-data-due-30-november",
-     "title": "India's economy grew 7.9% in the July to September quarter, faster than economists had forecast.",
-     "summary": "The official figure released on 30 November was below the 8.1% of a year earlier but above the Reserve Bank of India's 7.2% projection and most private estimates.",
-     "score": 82,
-     "heat": "Major scheduled release covered by Business Standard, Forbes India, Zee Business and BusinessToday; fresh at the time of writing",
-     "tags": [
-      "economy",
-      "GDP"
-     ],
-     "detail": [
-      "Forbes India reported real gross domestic product of about Rs 81.39 lakh crore and nominal growth of 12.5% to Rs 89.84 lakh crore. Economists had expected 7.4% to 7.6%, and growth in the previous quarter was 7.8%.",
-      "Manufacturing gross value added rose 9.3% and construction 9.8%, with the secondary sector up 9.6%, according to Forbes India. Business Standard, citing the statistics ministry, reported services growth of 10%.",
-      "A Reuters poll of 43 economists cited in the previews had put growth at 7.6%. Before the release, economists had flagged a weak monsoon and slower government spending, and the Reserve Bank had cited the West Asia conflict and trade frictions as risks."
-     ],
-     "sources": [
-      {
-       "name": "Forbes India",
-       "url": "https://www.forbesindia.com/business/economy/india-gdp-live-updates-growth-seen-at-7-4-7-6-percent-for-q2-liveblog/3001137"
-      },
-      {
-       "name": "Business Standard (search result)",
-       "url": "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html"
-      }
-     ]
-    },
-    {
-     "id": "india-114-5-christchurch-second-test-day-2",
-     "title": "India need 303 more runs with nine wickets left on the last day of the Christchurch Test against New Zealand, with heavy rain forecast.",
-     "summary": "Chasing 418, India reached 115 for 1 at the close of day four on 30 November, with KL Rahul on 50 and Devdutt Padikkal on 36.",
-     "score": 74,
-     "heat": "AP, Deccan Chronicle, Outlook and others; record chase still live going into day five on 1 December",
-     "tags": [
-      "sport",
-      "cricket"
-     ],
-     "detail": [
-      "New Zealand made 356 and declared their second innings at 307 for 5, with Rachin Ravindra scoring 120. India made 246 in their first innings. AP reported that the first Test in Wellington was drawn, so a New Zealand win would take the series, and that the weather is likely to decide the outcome.",
-      "Search coverage noted that no team has chased more than 285 for 8 to win a Test at Hagley Oval."
-     ],
-     "sources": [
-      {
-       "name": "ABC News (AP)",
-       "url": "https://abcnews.com/Sports/wireStory/rain-threat-looms-india-chases-303-new-zealand-138521688"
-      },
-      {
-       "name": "Deccan Chronicle",
-       "url": "https://www.deccanchronicle.com/sports/ind-vs-nz-2nd-test-india-reach-1151-at-stumps-on-day-4-in-record-418-run-chase-2009333"
-      }
-     ]
-    },
-    {
-     "id": "satna-bus-dumper-crash-30-november",
-     "title": "At least 26 people died when a bus and a gravel truck collided in Madhya Pradesh's Satna district on 30 November.",
-     "summary": "The truck overturned onto the private bus near Nagod. Officials reported 26 dead and 12 injured, and the cause had not been established.",
-     "score": 72,
-     "heat": "Reported by ANI, The Statesman, The Federal, National Herald and others; toll rose during the day",
-     "tags": [
-      "disaster",
-      "road safety",
-      "Madhya Pradesh"
-     ],
-     "detail": [
-      "The Statesman and IANS reports put the toll at 26 dead and 12 injured. Early ANI reporting gave 15, and Dainik Jagran later reported 27 dead and 17 injured.",
-      "The Federal quoted eyewitnesses who said the bus driver was overtaking recklessly. Police had not confirmed a cause."
-     ],
-     "sources": [
-      {
-       "name": "The Federal",
-       "url": "https://www.thefederal.com/category/states/north/madhya-pradesh/mp-satna-bus-tragedy-26-killed-bus-collides-with-dumper-truck-264510"
-      },
-      {
-       "name": "The Statesman (search result)",
-       "url": "https://www.thestatesman.com/india/madhya-pradesh-26-killed-12-injured-as-gravel-laden-dumper-overturns-onto-passenger-bus-in-satna-1503668733.html"
-      },
-      {
-       "name": "National Herald (search result)",
-       "url": "https://www.nationalheraldindia.com/national/madhya-pradesh-bus-dumper-collision-kills-26-in-satna-12-injured"
-      }
-     ]
-    },
-    {
-     "id": "tata-sons-board-30-november-listing",
-     "title": "The board of Tata Sons, the Tata group's holding company, was due to meet on 30 November to fight over a stock market listing, a minority shareholder's exit and its chairman's third term.",
-     "summary": "Tata Trusts chairman Noel Tata opposes a conventional listing that the Reserve Bank of India says the company must pursue. No outcome had been reported at the time of writing.",
-     "score": 70,
-     "heat": "Previews from BusinessToday, Kotak Neo, Gujarat Samachar and BozokMedia on 29 and 30 November; outcome pending",
-     "tags": [
-      "business",
-      "Tata",
-      "corporate governance"
-     ],
-     "detail": [
-      "BusinessToday reported three contested items: a package of about Rs 25,000 crore for the Shapoorji Pallonji Group, which owns about 18.4% and wants to repay debt; a possible public listing; and the reappointment of chairman N Chandrasekaran. The meeting had been moved from 26 November after Noel Tata objected to the notice given to directors.",
-      "Noel Tata has proposed restructuring Tata Sons into an operating company so it can stay unlisted. The board approved another term for Chandrasekaran on 17 September over his objection, and the Bombay High Court is due to hear a challenge in January 2027, according to Kotak Neo, which said any decisions remain subject to the court's final orders."
-     ],
-     "sources": [
-      {
-       "name": "BusinessToday",
-       "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-board-meeting-three-competing-priorities-that-could-shape-the-conglomerates-future-570160-2026-11-29"
-      },
-      {
-       "name": "Kotak Neo",
-       "url": "https://www.kotakneo.com/news/market-news/tata-sons-board-meeting-buyback-proposal-and-ipo-roadmap-on-agenda/"
-      },
-      {
-       "name": "BozokMedia",
-       "url": "https://www.bozokmedia.com/en/business/2026/11/29/tata-sons-board-to-address-noel-tata-s-demands-rbi-listing-rules-and-egm-on-monday-443763/"
-      }
-     ]
-    },
-    {
-     "id": "sensex-jumps-1682-points-30-november",
-     "title": "India's Sensex share index jumped 1,682 points, or 2%, on 30 November and the Nifty 50 closed above 26,000 for the first time since January.",
-     "summary": "Banks led the rally, which followed a fall of more than 1% on 27 November. The market closed before the GDP figure was published.",
-     "score": 68,
-     "heat": "Closing reports from Zee Business and Business Standard; one-day move of about 2%",
-     "tags": [
-      "markets",
-      "economy"
-     ],
-     "detail": [
-      "Zee Business reported a Sensex close of 85,021.02 and a Nifty close of 26,150.55, up 543.35 points. The Nifty Bank index rose 2.77%. It linked the move to derivatives positioning, a recovery in the rupee and no new global shocks. These figures come from search results because the article pages refused access."
-     ],
-     "sources": [
-      {
-       "name": "Zee Business (search result)",
-       "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-1682-points-nifty-closes-above-26000-for-first-time-since-january-7-banks-lead-rally-406182"
-      },
-      {
-       "name": "Business Standard (search result)",
-       "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
-      }
-     ]
-    },
-    {
-     "id": "delimitation-dissent-dmk-ncp-sp",
-     "title": "The DMK removed a former Tamil Nadu minister from a party post for criticising its support for the delimitation bill, and dissent also surfaced inside Sharad Pawar's NCP (SP).",
-     "summary": "T. Mano Thangaraj lost his job as DMK Kanyakumari district secretary on 30 November. Some NCP (SP) members voiced reservations, though MP Supriya Sule denied a rift.",
-     "score": 62,
-     "heat": "Carried in ThePrint and Hans India live coverage; part of the day's lead political story; still developing",
-     "tags": [
-      "politics",
-      "DMK",
-      "NCP",
-      "delimitation"
-     ],
-     "detail": [
-      "Mano Thangaraj had written that the party must never yield to the political interests of the Modi government, ThePrint reported. Hans India reported that the DMK has 28 Lok Sabha and 8 Rajya Sabha members, which makes its switch important to the vote count.",
-      "NCP (SP) legislator Rohit Pawar said not all of the party's MPs support the bill, according to ThePrint, and Hans India reported reservations from two of its MPs. Hans India also reported that the Biju Janata Dal had yet to decide its position."
-     ],
-     "sources": [
-      {
-       "name": "ThePrint live blog",
-       "url": "https://theprint.in/politics/delimitation-womens-reservation-parliament-special-session-live-updates-day-1/3112642/"
-      },
-      {
-       "name": "Hans India",
-       "url": "https://www.thehansindia.com/news/national/delimitation-bill-2026-amit-shah-hits-back-at-opposition-says-this-is-not-congress-party-office-1147161"
-      }
-     ]
-    },
-    {
-     "id": "us-trade-team-delhi-talks-30-november",
-     "title": "A US trade delegation opened talks in New Delhi on 30 November on a deal that could lower a proposed American tariff on Indian goods.",
-     "summary": "The US Trade Representative has proposed tariffs of up to 25%, which could fall to 17% if the two countries sign a bilateral agreement.",
-     "score": 58,
-     "heat": "Ground News: 19 sources; also Tribune, Outlook, DT Next and Swarajya",
-     "tags": [
-      "diplomacy",
-      "trade",
-      "United States"
-     ],
-     "detail": [
-      "The team led by chief negotiator Brendan Lynch met Commerce Secretary Rajesh Agrawal, with talks expected to run two to three days. Commerce Minister Piyush Goyal had said the previous week that a deal was close.",
-      "The proposal would replace an earlier 10% duty and is open for comment until 5 January 2027. India rejects the US claim that it has structural excess manufacturing capacity."
-     ],
-     "sources": [
-      {
-       "name": "The Tribune",
-       "url": "https://www.tribuneindia.com/news/bilateral-trade-deal/us-trade-delegation-meets-commerce-secretary-rajesh-agrawal-as-talks-begin-to-finalise-bilateral-trade-deal"
-      },
-      {
-       "name": "Ground News India",
-       "url": "https://ground.news/interest/india"
-      }
-     ]
-    },
-    {
-     "id": "supreme-court-vande-mataram-no-stay",
-     "title": "The Supreme Court refused on 30 November to suspend the central government's order requiring all six stanzas of Vande Mataram, India's national song, at formal state events.",
-     "summary": "The judges said the claim that the order breaks fundamental rights needs a reply from the government and a full hearing.",
-     "score": 50,
-     "heat": "The Quint, LiveLaw, Daily Pioneer, Oneindia and others",
-     "tags": [
-      "courts",
-      "Supreme Court",
-      "free speech"
-     ],
-     "detail": [
-      "Justices Joymalya Bagchi and V Mohana told the petitioners they had a case for an early hearing, the Daily Pioneer reported. The challengers include Carnatic singer T.M. Krishna, and the disputed Home Ministry orders date from January and July 2026."
-     ],
-     "sources": [
-      {
-       "name": "Daily Pioneer",
-       "url": "https://www.dailypioneer.com/india/supreme-court-refuses-interim-stay-on-full-vande-mataram-order-seeks-early-hearing-on-merits"
-      },
-      {
-       "name": "The Quint (search result)",
-       "url": "https://www.thequint.com/news/breaking-news/supreme-court-refuses-stay-vande-mataram-order"
-      }
-     ]
-    },
-    {
-     "id": "parliament-bomb-threat-hoax-30-november",
-     "title": "An emailed bomb threat against Parliament on the first day of the special sitting was declared a hoax on 30 November.",
-     "summary": "Searches found no explosives. The Delhi Assembly and the city corporation's headquarters also received threats.",
-     "score": 45,
-     "heat": "Ground News: 9 sources; also Deccan Herald, Herald Goa and Bombay Samachar",
-     "tags": [
-      "security",
-      "Delhi",
-      "parliament"
-     ],
-     "detail": [
-      "The emails threatened explosions by 1.30 pm, and some outlets reported that they referred to the killing of Khalistani activist Hardeep Singh Nijjar. Police were trying to identify the sender."
-     ],
-     "sources": [
-      {
-       "name": "Herald Goa (search result)",
-       "url": "https://www.heraldgoa.in/globe-nation/delhi-assembly-parliament-receive-bomb-threat-emails-searches-yield-no-explosives/497436/"
-      },
-      {
-       "name": "Bombay Samachar (search result)",
-       "url": "https://english.bombaysamachar.com/india-news/delhi-assembly-bomb-threat-2/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cinema",
-   "title": "Cinema",
-   "blurb": "The Hunger Games prequel held the top spot over the US Thanksgiving weekend, Disney's Hexed started slowly, and Ramayana Part 1 kept growing in India in its fourth weekend.",
-   "stories": [
-    {
-     "id": "thanksgiving-box-office-hunger-games-hexed-focker",
-     "title": "The Hunger Games: Sunrise on the Reaping won the North American Thanksgiving weekend with about $56.8 million and has reached about $419 million worldwide.",
-     "summary": "Studio estimates released on 29 November put Focker In-Law second with $26.4 million and Disney's Hexed third with $20 million for the Friday to Sunday period.",
-     "score": 78,
-     "heat": "Associated Press story carried by ABC News, News4JAX, US News, Washington Times and others; Deadline figures syndicated on Yahoo; no Reddit data",
-     "tags": [
-      "Hollywood",
-      "Box office"
-     ],
-     "detail": [
-      "The Associated Press reported estimates of about $56.8 million for The Hunger Games: Sunrise on the Reaping over the three-day weekend and $83.5 million over the five days.",
-      "Focker In-Law opened with $26.4 million for three days and $39.5 million for five. Hexed took $20 million and $32 million over the same periods. The rest of the top five were Ebenezer at $8.4 million and I Play Rocky at $6.9 million.",
-      "Deadline figures carried by Yahoo put the Hunger Games film at about $419.2 million worldwide after two weekends, with $187.5 million of that from outside North America and a $138 million global second weekend.",
-      "The same report put the worldwide opening of Focker In-Law at $60.5 million against a $90 million budget shared by Universal and Paramount.",
-      "The Associated Press reported that Thanksgiving business was down more than 23% from 2025, while the year to date is up about 18.7%. These are estimates and final figures were still to come."
-     ],
-     "sources": [
-      {
-       "name": "ABC News (AP)",
-       "url": "https://abcnews.com/Business/wireStory/hunger-games-dominates-thanksgiving-box-office-disneys-hexed-138516859"
-      },
-      {
-       "name": "News4JAX (AP)",
-       "url": "https://www.news4jax.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/"
-      },
-      {
-       "name": "Yahoo (Deadline)",
-       "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/sunrise-reaping-glows-420m-ww-183209728.html"
-      }
-     ]
-    },
-    {
-     "id": "ramayana-passes-pushpa-2-day-21",
-     "title": "Ramayana Part 1 earned more on its fourth Sunday than on Saturday, and tracker Sacnilk puts its worldwide gross at about Rs 1,841 crore after 25 days.",
-     "summary": "Sacnilk estimates Rs 17.50 crore net in India on 29 November, up about 19.5% from the day before, while Bollywood Hungama reports Rs 16.94 crore.",
-     "score": 70,
-     "heat": "Daily tracking by Sacnilk and Bollywood Hungama; still the largest Indian release in theatres; no Reddit data",
-     "tags": [
-      "Bollywood",
-      "Box office"
-     ],
-     "detail": [
-      "Sacnilk's figures after 25 days are Rs 1,032.70 crore net in India, Rs 1,233.35 crore gross in India, Rs 608 crore gross overseas and Rs 1,841.35 crore worldwide.",
-      "Bollywood Hungama reported Rs 16.94 crore net on day 25, including Rs 11.34 crore from the Hindi version, and about Rs 39.17 crore for the fourth weekend.",
-      "The two outlets' daily figures differ by about Rs 0.56 crore. All of these are trade estimates."
-     ],
-     "sources": [
-      {
-       "name": "Sacnilk",
-       "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_25"
-      },
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/india-box-office-report-november-29-ramayana-collects-rs-16-94-crores-on-day-25-yeh-prem-mol-liya-collects-rs-5-23-crores-on-day-3/"
-      }
-     ]
-    },
-    {
-     "id": "hexed-misses-thanksgiving-forecasts",
-     "title": "Disney's animated film Hexed opened to $32 million in North America over five days and $57 million worldwide, against a reported budget of about $200 million.",
-     "summary": "The original film placed third over Thanksgiving despite an A- grade from audiences polled by CinemaScore.",
-     "score": 68,
-     "heat": "Associated Press and Deadline coverage; widely framed as a weak start; no Reddit data",
-     "tags": [
-      "Hollywood",
-      "Box office",
-      "Animation"
-     ],
-     "detail": [
-      "The Associated Press reported $32 million from 3,725 theatres over five days, including $20 million from Friday to Sunday, and an A- CinemaScore. Younger women appeared to be the most enthusiastic audience.",
-      "Overseas markets added $25 million, for a $57 million worldwide start. Deadline figures carried by Yahoo give the budget as $200 million before global marketing and distribution costs."
-     ],
-     "sources": [
-      {
-       "name": "ABC News (AP)",
-       "url": "https://abcnews.com/Business/wireStory/hunger-games-dominates-thanksgiving-box-office-disneys-hexed-138516859"
-      },
-      {
-       "name": "Yahoo (Deadline)",
-       "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/sunrise-reaping-glows-420m-ww-183209728.html"
-      }
-     ]
-    },
-    {
-     "id": "cliff-booth-imax-release-fincher-ai",
-     "title": "David Fincher said The Further Mis-Adventures of Cliff Booth, his new film starring Brad Pitt, could be the last movie he directs.",
-     "summary": "Fincher, 64, made the remark on The Ringer's Big Picture podcast and has not announced a formal retirement.",
-     "score": 55,
-     "heat": "Picked up by Hollywood Reporter, Variety, Yahoo and others; no Reddit data",
-     "tags": [
-      "Hollywood",
-      "Netflix"
-     ],
-     "about": "The film is a Netflix follow-up to Once Upon a Time in Hollywood, written by Quentin Tarantino and directed by Fincher.",
-     "detail": [
-      "\"I could see this being my last movie,\" Fincher said, citing changing priorities and his age, according to coverage published on 29 November.",
-      "The film is playing in IMAX cinemas before reaching Netflix on 23 December. Associated Press estimates gave it $2.7 million for the Friday to Sunday weekend. Coverage also reports that Fincher discussed using AI in post-production."
-     ],
-     "sources": [
-      {
-       "name": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/movies/articles/david-fincher-says-further-mis-005952649.html"
-      },
-      {
-       "name": "Variety Australia",
-       "url": "https://au.variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-42988"
-      },
-      {
-       "name": "News4JAX (AP)",
-       "url": "https://www.news4jax.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/"
-      }
-     ]
-    },
-    {
-     "id": "avengers-doomsday-india-advance-73-crore",
-     "title": "Marvel's Avengers: Doomsday has sold about Rs 73.9 crore of advance tickets in India, more than two weeks before it opens there on 17 December.",
-     "summary": "Business Today, citing Sacnilk data as of 29 November, reports 11.49 lakh (1.149 million) tickets sold for the first four days.",
-     "score": 50,
-     "heat": "Business Today citing Sacnilk; pre-release interest also high after the final trailer; no Reddit data",
-     "tags": [
-      "Hollywood",
-      "India",
-      "Advance booking"
-     ],
-     "unverified": true,
-     "detail": [
-      "The Rs 73.91 crore gross covers 17 to 20 December and falls to Rs 65.28 crore without blocked seats. English-language shows account for Rs 61.39 crore.",
-      "The opening day alone stands at Rs 29.39 crore gross. The film's North American release date is 18 December."
-     ],
-     "sources": [
-      {
-       "name": "Business Today",
-       "url": "https://businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-marvel-film-sets-early-box-office-pace-with-rs73-crore-in-india-ahead-of-release-570117-2026-11-29"
-      }
-     ]
-    },
-    {
-     "id": "maatrubhumi-salman-khan-denies-government-interference",
-     "title": "Salman Khan denied that the government interfered with his war film Maatrubhumi to target China, days before its 4 December release.",
-     "summary": "Khan also said he shot an emotional scene while his father, the screenwriter Salim Khan, was in hospital.",
-     "score": 46,
-     "heat": "Bollywood Hungama interview coverage on 30 November; one outlet read; no Reddit data",
-     "tags": [
-      "Bollywood",
-      "Release"
-     ],
-     "unverified": true,
-     "about": "Maatrubhumi, formerly titled Battle of Galwan, is directed by Apoorva Lakhia and inspired by the 2020 clash between Indian and Chinese troops in the Galwan Valley.",
-     "detail": [
-      "Asked about reports of government interference with the film's content, Khan said \"It was not true at all,\" Bollywood Hungama reported on 30 November.",
-      "He described a hard shoot in water and at high altitude. Chitrangda Singh co-stars."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-emotionally-recalls-shooting-maatrubhumi-while-father-salim-khan-was-hospitalized-i-was-shooting-an-emotional-scene-with-a-mask-on-my-face-my-father-was-going-through-a-similar/"
-      },
-      {
-       "name": "Gulf News",
-       "url": "https://gulfnews.com/entertainment/bollywood/salman-khans-maatrubhumi-trailer-out-a-war-story-of-courage-sacrifice-and-peace-1.500743104"
-      }
-     ]
-    },
-    {
-     "id": "yeh-prem-mol-liya-gunmaaster-g9-advance",
-     "title": "New Hindi films Yeh Prem Mol Liya and Gunmaaster G9 both finished small opening weekends, with Yeh Prem Mol Liya slightly ahead.",
-     "summary": "Bollywood Hungama reports Rs 13.73 crore net in three days for Yeh Prem Mol Liya and Rs 12.21 crore for Gunmaaster G9, and both grew each day.",
-     "score": 45,
-     "heat": "Bollywood Hungama, Sacnilk and The Week tracking; no Reddit data",
-     "tags": [
-      "Bollywood",
-      "Box office"
-     ],
-     "detail": [
-      "Bollywood Hungama's daily figures for Yeh Prem Mol Liya, which features Ayushmann Khurrana and Sharvari, were Rs 3.67 crore, Rs 4.83 crore and Rs 5.23 crore from 27 to 29 November.",
-      "For Gunmaaster G9, starring Emraan Hashmi and Genelia Deshmukh, Bollywood Hungama gave Rs 3.30 crore, Rs 4.22 crore and Rs 4.69 crore. Sacnilk's estimate is higher, at Rs 13 crore net in India and Rs 16.50 crore worldwide."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/india-box-office-report-november-29-ramayana-collects-rs-16-94-crores-on-day-25-yeh-prem-mol-liya-collects-rs-5-23-crores-on-day-3/"
-      },
-      {
-       "name": "Sacnilk",
-       "url": "https://www.sacnilk.com/news/Gunmaaster_G9_2026_Box_Office_Collection_Day_Wise_Worldwide"
-      }
-     ]
-    },
-    {
-     "id": "eetha-cbfc-certificate-december-4",
-     "title": "India's film censor board required changes to violent scenes and several words before passing Shraddha Kapoor's film Eetha, due on 4 December.",
-     "summary": "Bollywood Hungama reports that the opening visual was cut by 30% and the film received a U/A 16+ certificate with a running time of about 2 hours 52 minutes.",
-     "score": 32,
-     "heat": "Bollywood Hungama exclusive on 30 November; no Reddit data",
-     "tags": [
-      "Bollywood",
-      "Censorship"
-     ],
-     "unverified": true,
-     "detail": [
-      "The listed changes include modified violence and blood loss visuals, a deleted swear word, one word replaced with \"Sarpanch\" in three places, and added health warnings on smoking and alcohol scenes. The film had earlier been scheduled for 28 August."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-cbfc-reduces-blood-loss-scene-by-30-in-eetha-replaces-word-with-sarpanch-at-three-places/"
-      }
-     ]
-    },
-    {
-     "id": "hexed-clayface-china-opening",
-     "title": "In mainland China, Disney's Hexed opened first with about $3.6 million and DC's Clayface opened second with about $3.3 million.",
-     "summary": "Both totals cover 27 to 29 November and are small openings in a Chinese market that ScreenStat puts 32% behind last year.",
-     "score": 30,
-     "heat": "Trade trackers and aggregators citing Artisan Gateway data; low breadth; no Reddit data",
-     "tags": [
-      "Hollywood",
-      "Box office",
-      "China"
-     ],
-     "detail": [
-      "ScreenStat also reports $2.2 million for the second weekend of The Hunger Games: Sunrise on the Reaping, for $10.1 million in China so far. The whole market took $17.7 million over the weekend."
-     ],
-     "sources": [
-      {
-       "name": "ScreenStat",
-       "url": "https://screenstat.in/china-box-office-hexed-clayface-weekend/"
-      },
-      {
-       "name": "Mezha",
-       "url": "https://mezha.net/eng/news/mezha-7057e8ad04ce8ef3b0c78639_china_box_office/"
-      }
-     ]
-    },
-    {
-     "id": "ahmed-khan-film-arina-azaan-debut",
-     "title": "Director Ahmed Khan has reportedly started shooting an untitled film that introduces his son Azaan Khan and actor Mahima Chaudhry's daughter Arina Chaudhry.",
-     "summary": "Mid-Day's report, relayed by Box Office Worldwide, says filming began in Mumbai on 29 November; no official announcement has been made.",
-     "score": 22,
-     "heat": "Single relayed report; no Reddit data",
-     "tags": [
-      "Bollywood",
-      "Casting"
-     ],
-     "unverified": true,
-     "detail": [
-      "Raveena Tandon, Jackie Shroff and Nawazuddin Siddiqui are reportedly in the cast. The title, full cast and release date have not been announced."
-     ],
-     "sources": [
-      {
-       "name": "Box Office Worldwide",
-       "url": "https://boxofficeworldwide.com/movies-latest-news/mahima-chaudhrys-daughter-arina-to-make-bollywood-debut-opposite-ahmed-khans-son-azaan-raveena-tandon-jackie-shroff-and-nawazuddin-siddiqui-join-cast/"
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
