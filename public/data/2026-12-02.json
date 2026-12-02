@@ -1,0 +1,813 @@
+{
+  "edition": "Wednesday 2 December 2026",
+  "generated": "2026-12-02 02:39 UTC (08:09 IST)",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "headline": "Warren Buffett and Michael Caine die, the Lok Sabha passes delimitation 363 to 166, and Russia's biggest barrage in days hits Kyiv",
+  "standfirst": "Warren Buffett died at 96 and Michael Caine at 93, both on 1 December. In India, the Lok Sabha passed the delimitation and women's reservation bills 363 to 166, and the Rajya Sabha takes them up today. On /krieg/, a Russian missile and drone attack killed six people in Ukraine, and a Houthi strike reportedly killed 60 Yemeni soldiers. In tech, Amazon released Ergo, an open-weights coding model.",
+  "notes": [
+    "Phoenix run for 2 December, started by hand at 08:09 IST and assembled by Claude Opus 5.5 (claude-opus-5-5); it covers news since the 1 December run. No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check).",
+    "Some /tech/ stories involve Anthropic or its Claude models, and Anthropic makes the model that wrote this edition.",
+    "Tech: Read: HN front page list (hn2.jsonl), the linked pages cited in sources (the Amazon Ergo page only in part), and extended searches. The X feed was not reachable (no browser).",
+    "Geo and Krieg: the Ground News home page was read only in part and the World page returned empty. The rest comes from extended searches. /geo/ is short today because few non-war world stories with dated reporting turned up.",
+    "India: Ground News India page was read in full. The result of game 7 of the Gukesh-Sindarov world championship match was not found.",
+    "Cinema: the movie subreddit feeds returned nothing again (the fetch script failed in the 1 December run as well), so no Cinema card has a Reddit rank. Only one Hollywood story with fresh dated reporting turned up, below the usual four."
+  ],
+  "sections": [
+    {
+      "id": "tech",
+      "title": "Tech",
+      "blurb": "Amazon's open-weights coding model, Astral's ty 1.0 and a pushback on AI codebreaking fears lead the day.",
+      "stories": [
+        {
+          "id": "amazon-ergo-open-weights",
+          "title": "Amazon released Ergo, an open-weights AI model for coding and business agents that it says is fast and cheap to run.",
+          "summary": "Amazon says Ergo is the top US open-weights model on its software-engineering benchmarks, though still behind closed models such as Anthropic's Opus 5.5.",
+          "score": 88,
+          "heat": "HN 1,027 points/433 comments, second on the front page (day's max 1,152); CNBC tied it to a possible China crackdown on open models",
+          "tags": [
+            "AI",
+            "Amazon",
+            "open weights",
+            "coding"
+          ],
+          "link": {
+            "name": "Introducing Amazon Ergo",
+            "url": "https://www.aboutamazon.com/amazon-ergo"
+          },
+          "detail": [
+            "Amazon's Frontier Model Research team published Ergo on 1 December. On the DeepSWE benchmark Amazon reports 74.2%, first among US open-weights models and second behind China's Kimi K3.1 Pro at 77.9%.",
+            "On Amazon's own FMR-Bench AI SWE test, Ergo scores 65.4 against 58.6 for Kimi K3.1 Pro and 85.3 for the closed-weights Opus 5.5. Amazon says Ergo averages 14.3 minutes and $1.41 per task, against 21.7 minutes and $1.58 for Kimi.",
+            "Most of these numbers are Amazon's own runs. Only part of the announcement page was read for this edition."
+          ],
+          "sources": [
+            {
+              "name": "Amazon",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50718402"
+            }
+          ]
+        },
+        {
+          "id": "cryptopocalypse-recht",
+          "title": "Berkeley professor Ben Recht argues that the rumors of AI labs breaking encryption were overblown and criticizes how Anthropic handled its lattice disclosure.",
+          "summary": "His essay \"Cryptopocalypse\" says Anthropic's result is a theoretical quantum attack that does not threaten RSA or deployed systems.",
+          "score": 70,
+          "heat": "HN 494 points/280 comments; follows the 1 December lead on Anthropic's lattice papers",
+          "tags": [
+            "cryptography",
+            "AI",
+            "Anthropic",
+            "opinion"
+          ],
+          "link": {
+            "name": "Cryptopocalypse",
+            "url": "https://www.argmin.net/p/cryptopocalypse"
+          },
+          "detail": [
+            "Recht traces the rumor to Scott Aaronson's 26 November blog post and a 28 November Guardian story, after which talk spread that 2048-bit RSA had been cracked. He notes that quantum computers have not factored a number larger than 15.",
+            "He describes the actual result as a \"galactic\" quasi-polynomial quantum algorithm against a post-quantum scheme, first presented at an MIT meeting on 16 November. These are his views."
+          ],
+          "sources": [
+            {
+              "name": "arg min",
+              "url": "https://www.argmin.net/p/cryptopocalypse"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50716305"
+            }
+          ]
+        },
+        {
+          "id": "ty-1-0-astral",
+          "title": "Astral released version 1.0 of ty, its fast Python type checker written in Rust, and says it is now OpenAI's default type checker.",
+          "summary": "Astral says moving to ty gave OpenAI a median 24 times speedup and cut peak memory use by 73%.",
+          "score": 66,
+          "heat": "HN 460 points/114 comments",
+          "tags": [
+            "Python",
+            "developer tools",
+            "Rust"
+          ],
+          "about": "Astral is the company behind the Python tools uv and Ruff.",
+          "link": {
+            "name": "ty 1.0 announcement",
+            "url": "https://astral.sh/blog/ty-1.0"
+          },
+          "detail": [
+            "In Astral's benchmarks ty was fastest on 16 of 18 open-source projects. Its monthly downloads rose from 1.7 million in October 2025 to 49.6 million in October 2026, and its false positives on the typing conformance suite fell from 224 to 14 since the beta. These are Astral's own figures."
+          ],
+          "sources": [
+            {
+              "name": "Astral blog",
+              "url": "https://astral.sh/blog/ty-1.0"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50717444"
+            }
+          ]
+        },
+        {
+          "id": "claude-prompt-cache-cost",
+          "title": "AI gateway company Requesty says 23% of Claude coding-agent bills it measured went to rebuilding prompt caches that expired during pauses, against 9% for GPT.",
+          "summary": "Requesty puts the gap down to Claude's 5-minute default cache lifetime against GPT's 30-minute minimum.",
+          "score": 60,
+          "heat": "HN 337 points/149 comments; one vendor's own traffic data",
+          "tags": [
+            "AI",
+            "pricing",
+            "Anthropic",
+            "OpenAI"
+          ],
+          "unverified": true,
+          "link": {
+            "name": "Requesty analysis",
+            "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+          },
+          "detail": [
+            "Requesty analysed 30 days of coding-agent traffic from 24 October to 22 November. For pauses of 5 to 30 minutes, it says Claude users lost 15.2% of their bill and GPT users 0.8%, and that keep-alive pings could save about 8% to 9%."
+          ],
+          "sources": [
+            {
+              "name": "Requesty",
+              "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50717029"
+            }
+          ]
+        },
+        {
+          "id": "faa-router-failure-cause",
+          "title": "A forced router installation in Arkansas caused the 13 November failure that grounded all US flights, the FAA told Congress.",
+          "summary": "Radio and radar feeds failed at 17 of 22 en route air traffic centers; contractor L3Harris blames an incompatibility between two router types.",
+          "score": 58,
+          "heat": "HN 205 points/183 comments; CNN wire story; Ground News Daily Briefing item",
+          "tags": [
+            "aviation",
+            "networks",
+            "infrastructure"
+          ],
+          "detail": [
+            "FAA Administrator Bryan Bedford told a House subcommittee that a technician at El Dorado, Arkansas, failed to install a telecom router on 21 October and forced it through on 13 November while a fiber line had a fault, flooding the network with signaling.",
+            "The FAA paused installations of new Juniper Networks routers in November and has asked for $50 billion for air traffic control upgrades, up from $30 billion."
+          ],
+          "sources": [
+            {
+              "name": "Local 3 News (CNN)",
+              "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50710127"
+            }
+          ]
+        },
+        {
+          "id": "gta6-github-takedowns",
+          "title": "A developer says GitHub removed about 10,100 repositories after takedown notices from Take-Two, the owner of GTA 6's maker Rockstar Games.",
+          "summary": "The notices targeted forks of a GTA 6 recompilation project; the developer says his fork was disabled though he never worked on its code.",
+          "score": 56,
+          "heat": "HN 220 points/179 comments; one first-person blog post",
+          "tags": [
+            "copyright",
+            "GitHub",
+            "games"
+          ],
+          "unverified": true,
+          "detail": [
+            "The author, Mubelotix, says one notice on 24 November removed a network of 3,007 repositories and later ones about 2,700 and 3,400 more. He has filed an appeal under the EU Digital Services Act and a complaint with France's regulator Arcom. GTA 6 launched on 19 November with a Metacritic score of 99."
+          ],
+          "sources": [
+            {
+              "name": "DeraPage blog",
+              "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50720975"
+            }
+          ]
+        },
+        {
+          "id": "advent-of-code-2026",
+          "title": "Advent of Code 2026, the yearly set of daily programming puzzles, began on 1 December.",
+          "summary": "It drew the most comments of any story on the Hacker News front page.",
+          "score": 55,
+          "heat": "HN 387 points/523 comments",
+          "tags": [
+            "programming",
+            "puzzles"
+          ],
+          "link": {
+            "name": "Advent of Code",
+            "url": "https://adventofcode.com/"
+          },
+          "detail": [
+            "A new two-part puzzle opens each day until Christmas."
+          ],
+          "sources": [
+            {
+              "name": "Advent of Code",
+              "url": "https://adventofcode.com/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50698717"
+            }
+          ]
+        },
+        {
+          "id": "atproto-spaces-beta",
+          "title": "The AT Protocol behind Bluesky opened a public beta of \"spaces\", which let apps share data with a chosen group instead of the whole internet.",
+          "summary": "Over 1,300 personal data servers turned on support within a day, including Bluesky's.",
+          "score": 50,
+          "heat": "HN 242 points/110 comments",
+          "tags": [
+            "social media",
+            "Bluesky",
+            "privacy"
+          ],
+          "link": {
+            "name": "Spaces public beta",
+            "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+          },
+          "detail": [
+            "The release includes TypeScript and Go SDKs and a spec for open social groups. Before spaces, all AT Protocol data was public."
+          ],
+          "sources": [
+            {
+              "name": "atproto.com",
+              "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50719485"
+            }
+          ]
+        },
+        {
+          "id": "cellgemma-deepmind",
+          "title": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, to speed up cancer research.",
+          "summary": "It runs on one workstation GPU and is under the Apache 2.0 license.",
+          "score": 48,
+          "heat": "HN 194 points/48 comments",
+          "tags": [
+            "AI",
+            "biology",
+            "Google"
+          ],
+          "link": {
+            "name": "CellGemma announcement",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          },
+          "detail": [
+            "Google says CellGemma was trained on more than 564 million cell states and beat the baseline on all 32 tests in its study. In a lab test, drugs it picked made thyroid cancer cells easier for CAR T cells to kill."
+          ],
+          "sources": [
+            {
+              "name": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50717614"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "Geopolitics",
+      "blurb": "Warren Buffett dies at 96, Gadi Eisenkot closes in on a government to replace Netanyahu, and Los Angeles braces for floods.",
+      "stories": [
+        {
+          "id": "warren-buffett-dies",
+          "title": "Warren Buffett, the investor who built Berkshire Hathaway, died on 1 December at 96.",
+          "summary": "Berkshire announced the death; CNBC puts his fortune at about $160 billion, most of it pledged to charity.",
+          "score": 95,
+          "heat": "HN 1,152 points/444 comments, the day's top story; CNBC; Ground News trending topic",
+          "tags": [
+            "business",
+            "obituary",
+            "United States"
+          ],
+          "link": {
+            "name": "CNBC obituary",
+            "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+          },
+          "detail": [
+            "Buffett, known as the Oracle of Omaha, stepped down as Berkshire's chief executive at the end of 2025, and Greg Abel succeeded him. CNBC says Berkshire closed on Tuesday worth $1.2 trillion, after average annual returns near 20% over six decades.",
+            "He pledged in 2006 to give away 99% of his fortune and has donated more than $60 billion. In July 2026 he said he aimed to give away all his Berkshire wealth by 2034, and his Thanksgiving 2026 gifts came to $5.5 billion, CNBC reported.",
+            "He is survived by his wife Astrid and three children."
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50722317"
+            }
+          ]
+        },
+        {
+          "id": "israel-eisenkot-coalition",
+          "title": "Gadi Eisenkot's bloc finished its coalition deals on 1 December and is moving to form a government that would end Benjamin Netanyahu's rule.",
+          "summary": "The bloc has 48 of 120 seats and is counting on two Arab parties to back it or abstain; Netanyahu called it a government of \"enemies of Israel\".",
+          "score": 74,
+          "heat": "Times of Israel, Washington Post, Jerusalem Post, The National, JNS, Jewish Insider",
+          "tags": [
+            "Israel",
+            "politics",
+            "coalition"
+          ],
+          "detail": [
+            "Eisenkot's last deal was with Naftali Bennett, Jewish Insider reported. Netanyahu's bloc holds 53 seats. President Isaac Herzog gave Eisenkot the mandate, and reports differ on how long he has left.",
+            "Hundreds of right-wing protesters, called out by Netanyahu, rallied outside the Knesset against a government relying on Arab parties."
+          ],
+          "sources": [
+            {
+              "name": "Washington Post",
+              "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-1-2026/"
+            },
+            {
+              "name": "Jewish Insider",
+              "url": "https://jewishinsider.com/2026/12/eisenkot-deal-naftali-bennett-closer-forming-government/"
+            }
+          ]
+        },
+        {
+          "id": "los-angeles-storm-flooding",
+          "title": "Forecasters warn a powerful storm could bring life-threatening floods to Los Angeles, with debris flow risks near last year's wildfire burn scars.",
+          "summary": "Up to 10 inches of rain is expected in the mountains, prompting rare High Risk flood warnings, according to Ground News' lead story.",
+          "score": 55,
+          "heat": "Lead item of Ground News' Daily Briefing (6 stories, 1,289 articles); no other dated report read",
+          "tags": [
+            "United States",
+            "weather",
+            "disaster"
+          ],
+          "unverified": true,
+          "detail": [
+            "Only Ground News' summary was read; searches returned older Los Angeles storm coverage, not this one."
+          ],
+          "sources": [
+            {
+              "name": "Ground News",
+              "url": "https://ground.news/"
+            }
+          ]
+        },
+        {
+          "id": "kmt-meets-chinese-official",
+          "title": "Taiwan's opposition KMT met a senior Chinese official days after losing ground in local elections.",
+          "summary": "The meeting was listed in a Reuters-sourced news bulletin on 1 December.",
+          "score": 38,
+          "heat": "One Yahoo news bulletin",
+          "tags": [
+            "Taiwan",
+            "China"
+          ],
+          "unverified": true,
+          "detail": [
+            "The DPP doubled its count to 10 of 22 cities and counties on 28 November. No full report of the meeting was read."
+          ],
+          "sources": [
+            {
+              "name": "Yahoo news bulletin",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-1st-060032922.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "krieg",
+      "title": "Krieg",
+      "blurb": "Russia hit Kyiv with missiles and drones, a Houthi strike reportedly killed 60 Yemeni soldiers, and Iran claimed a third tanker hit a mine.",
+      "stories": [
+        {
+          "id": "kyiv-missile-drone-attack-dec1",
+          "title": "A Russian missile and drone attack on Kyiv and other Ukrainian cities on 1 December killed six people and damaged the British embassy.",
+          "summary": "Ukraine's military says Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones; the UK summoned a Russian diplomat.",
+          "score": 85,
+          "heat": "NBC News, CBC, PrimeXBT; follows Zelensky's warning of new strikes on 30 November",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "air strikes"
+          ],
+          "detail": [
+            "At least five people died in Kyiv and one in Zaporizhzhia, Ukrainian authorities said, and dozens were wounded. A bridge in Cherkasy was hit, and glide bombs wounded at least three people in Izium.",
+            "Russia's Defence Ministry said it hit energy and transport targets in the Dnipropetrovsk and Odesa regions, including substations, a fuel depot and a cargo ship. Zelensky said Russia launched more than 1,960 attack drones in the previous week."
+          ],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/ukraine/russia-fires-drones-ukraine-zelenskyy-warns-intense-attack-rcna612147"
+            },
+            {
+              "name": "CBC",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876"
+            }
+          ]
+        },
+        {
+          "id": "houthi-strike-yemeni-soldiers",
+          "title": "A Houthi missile strike near the Saudi border killed 60 Yemeni government soldiers and wounded about 150, three Yemeni military sources told AFP.",
+          "summary": "Neither Saudi Arabia nor Yemen's government has confirmed the toll; Saudi officials are holding private ceasefire talks with the Houthis in Oman.",
+          "score": 80,
+          "heat": "AFP via New Straits Times, CBS News live updates, The Brief",
+          "tags": [
+            "Yemen",
+            "Houthis",
+            "Saudi Arabia"
+          ],
+          "unverified": true,
+          "detail": [
+            "The Houthis fired three missiles near the village of al-Thuwaylah in southern Saudi Arabia, the AFP report says. One less established outlet reports a Houthi ceasefire offer through Oman covering land, sea and air, port reopenings and a prisoner swap; the Houthis also demand a full Saudi withdrawal from Yemen."
+          ],
+          "sources": [
+            {
+              "name": "New Straits Times (AFP)",
+              "url": "https://www.nst.com.my/world/world/2026/12/1590074/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://cbsnews.com/live-updates/iran-war-us-trump-strikes-economy"
+            }
+          ]
+        },
+        {
+          "id": "hormuz-third-tanker-claim",
+          "title": "Iran's Revolutionary Guards say a third tanker hit a mine near Hormuz on 1 December, but no one has confirmed any of the three claimed strikes.",
+          "summary": "The UK maritime agency UKMTO issued no alerts, AP and ABC News could not verify the claims, and a US official called some Iranian claims false.",
+          "score": 70,
+          "heat": "Tehran Times, HNGN, ABC News live updates, Newscord (10 outlets compared)",
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "shipping"
+          ],
+          "unverified": true,
+          "detail": [
+            "The Guards say two tankers hit mines off Oman's Musandam peninsula near Khasab early on Tuesday while leaving by a southern route Iran calls unauthorized, and that a third later exploded north of Musandam. No ship or crew has been named.",
+            "The US military says it destroyed most of Iran's mines earlier in the war and is escorting tankers while blockading Iranian ports. Dhaka Tribune reports attacks on shipping in the strait are at their highest since the war began."
+          ],
+          "sources": [
+            {
+              "name": "HNGN",
+              "url": "https://www.hngn.com/articles/274009/20261201/iran-says-3-tankers-struck-mines-unauthorized-hormuz-route.htm"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+            },
+            {
+              "name": "Dhaka Tribune",
+              "url": "https://dhakatribune.com/world/middle-east/426282/with-attacks-in-the-strait-of-hormuz-at-record"
+            }
+          ]
+        },
+        {
+          "id": "mladenov-gaza-strikes",
+          "title": "Board of Peace envoy Nickolay Mladenov told Israel to stop Gaza strikes that do not answer an immediate threat, and told Hamas to disarm.",
+          "summary": "Prime Minister Netanyahu rejected the criticism; the stabilisation force will be led by US Major General Jasper Jeffers.",
+          "score": 62,
+          "heat": "ANI, Dawn, Yahoo",
+          "tags": [
+            "Gaza",
+            "Israel",
+            "Hamas"
+          ],
+          "detail": [
+            "Mladenov spoke to the UN Security Council after Israel signed the status of forces agreement for the international force. Reports say the first troops may come from Morocco and Uganda."
+          ],
+          "sources": [
+            {
+              "name": "ANI",
+              "url": "https://aninews.in/news/world/us/board-of-peace-envoy-mladenov-urges-israel-to-halt-unnecessary-gaza-strikes-tells-hamas-to-disarm20261201030506/"
+            },
+            {
+              "name": "Dawn",
+              "url": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-stabilisation-force"
+            }
+          ]
+        },
+        {
+          "id": "un-israel-lebanon-war-crimes",
+          "title": "The UN has accused Israel of war crimes in Lebanon, CBS News reports.",
+          "summary": "Only the CBS live-updates headline was read; the UN body and its findings were not.",
+          "score": 50,
+          "heat": "CBS News live updates headline",
+          "tags": [
+            "Lebanon",
+            "Israel",
+            "United Nations"
+          ],
+          "unverified": true,
+          "detail": [
+            "Israel struck Hezbollah targets in southern and eastern Lebanon in late November despite a June ceasefire."
+          ],
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://cbsnews.com/live-updates/iran-war-us-trump-strikes-economy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "blurb": "The Lok Sabha passed the delimitation bills, the Christchurch Test was washed out, and shares fell.",
+      "stories": [
+        {
+          "id": "delimitation-passes-lok-sabha",
+          "title": "The Lok Sabha passed the delimitation and women's reservation bills on 1 December by 363 votes to 166, just above the two-thirds needed.",
+          "summary": "The Rajya Sabha debates them today with 16 hours set aside; Rahul Gandhi says the government threatened MPs into voting yes.",
+          "score": 94,
+          "heat": "The Hindu live blog, Outlook, BozokMedia, Wikipedia; Rajya Sabha vote pending",
+          "tags": [
+            "Parliament",
+            "delimitation",
+            "politics"
+          ],
+          "detail": [
+            "The vote was 363 for, 166 against and one abstention, Outlook reported. The bills would raise the Lok Sabha cap to 850 seats, redraw constituencies on 2011 census figures and bring in one-third reservation for women. A similar bill failed in the House on 17 April.",
+            "Leader of the Opposition Rahul Gandhi alleged that MPs were pressured with threats and said he was not allowed to speak. NCP (SP) MP Supriya Sule called his claim \"not true\". Congress's Gaurav Gogoi and the TMC's Saugata Roy said the bills would let the government gerrymander seats.",
+            "After the Rajya Sabha, the constitutional change also needs ratification by at least half of the state legislatures before it goes to the President."
+          ],
+          "sources": [
+            {
+              "name": "Outlook India",
+              "url": "https://www.outlookindia.com/national/delimitation-bill-lok-sabha-vote-india-bloc-division-rahul-gandhi-kanimozhi"
+            },
+            {
+              "name": "Live blog (via The Reader)",
+              "url": "https://thereader.ai/news/politics/special-parliament-session-on-delimitation-live-bill-clears-lok-sabha-with-363-votes-in-favour-rajya-sabha-debate-today-6b0f7ba48f1d0b928617a83d"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026"
+            }
+          ]
+        },
+        {
+          "id": "christchurch-test-drawn",
+          "title": "Rain washed out the last day of the Christchurch Test with India 150 for 1 chasing 418, so the two-Test series against New Zealand ended 0-0.",
+          "summary": "Only about an hour of play was possible on day 5; both Tests in the series were drawn.",
+          "score": 64,
+          "heat": "Outlook, Cricket World, The Open Press",
+          "tags": [
+            "cricket",
+            "sport"
+          ],
+          "detail": [
+            "New Zealand made 356 and 307 for 5 declared; India made 246 and 150 for 1. Cricket World says both sides lose World Test Championship ground from the draw."
+          ],
+          "sources": [
+            {
+              "name": "Outlook India",
+              "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-hagley-oval-christchurch-match-draw-in-pics"
+            },
+            {
+              "name": "Cricket World",
+              "url": "https://www.cricketworld.com/new-zealand-vs-india-2nd-test-day-5-rain-ends-christchurch-test-as-both-sides-suffer-wtc-setback/114584.htm"
+            }
+          ]
+        },
+        {
+          "id": "uae-brahmos-talks",
+          "title": "The UAE is in advanced talks to buy India's BrahMos cruise missile system, reports collected by Ground News say, putting the deal at $800 million.",
+          "summary": "Reuters reported in June that the talks had begun; the $800 million figure was not found in any article read.",
+          "score": 58,
+          "heat": "Ground News India: 15 sources top story, 36 sources Blindspot (only 13% left-leaning coverage)",
+          "tags": [
+            "defence",
+            "UAE",
+            "exports"
+          ],
+          "unverified": true,
+          "detail": [
+            "BrahMos is built jointly with Russia, so a sale needs Moscow's approval, which sources told Reuters is unlikely to be a problem. India has since signed BrahMos deals with Vietnam and Indonesia, the same reports say."
+          ],
+          "sources": [
+            {
+              "name": "Ground News India",
+              "url": "https://ground.news/interest/india"
+            },
+            {
+              "name": "Al-Monitor (Reuters, June)",
+              "url": "https://www.al-monitor.com/originals/2026/06/exclusive-india-talks-sell-supersonic-brahmos-missile-uae-sources-say"
+            }
+          ]
+        },
+        {
+          "id": "india-us-trade-talks-day-2",
+          "title": "Indian and US negotiators continued trade talks in New Delhi under a US threat of tariffs up to 25% on Indian goods.",
+          "summary": "The US has offered to cut the rate to 17% if a deal is reached; the round may last three days.",
+          "score": 52,
+          "heat": "Ground News India: top story, 17 sources",
+          "tags": [
+            "trade",
+            "United States",
+            "economy"
+          ],
+          "detail": [
+            "The talks opened on 30 November at chief negotiator level. No outcome was reported by the time of this edition."
+          ],
+          "sources": [
+            {
+              "name": "Ground News India",
+              "url": "https://ground.news/interest/india"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/india-us-begin-fresh-trade-talks-amid-25-tariff-threat-4236544"
+            }
+          ]
+        },
+        {
+          "id": "sensex-falls-dec1",
+          "title": "The Sensex fell 537 points, or 0.63%, to 84,483 on 1 December, and the Nifty 50 closed at 25,893.",
+          "summary": "Higher crude oil prices and weak auto stocks after November sales figures pulled the market down, while Tata group shares rose.",
+          "score": 45,
+          "heat": "The Week, Business Standard",
+          "tags": [
+            "markets",
+            "economy"
+          ],
+          "detail": [
+            "The fall came a day after the Sensex jumped 1,682 points. Tata group shares rose after the Tata Sons board backed a listing on 30 November."
+          ],
+          "sources": [
+            {
+              "name": "The Week",
+              "url": "https://www.theweek.in/news/biz-tech/2026/12/01/sensex-dips-537-points-nifty-tumbles-257-points-amid-tata-group-rally.html"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+            }
+          ]
+        },
+        {
+          "id": "priya-saroj-haldi-vote",
+          "title": "Samajwadi Party MP Priya Saroj left her own pre-wedding haldi ceremony midway to vote in Parliament.",
+          "summary": "The story was among Ground News' top India items on 2 December.",
+          "score": 40,
+          "heat": "Ground News India: 8 sources, 63% right-leaning coverage",
+          "tags": [
+            "Parliament",
+            "politics"
+          ],
+          "about": "Priya Saroj is a Samajwadi Party Lok Sabha MP from Uttar Pradesh.",
+          "detail": [
+            "Only the Ground News headline was read."
+          ],
+          "sources": [
+            {
+              "name": "Ground News India",
+              "url": "https://ground.news/interest/india"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "title": "Cinema",
+      "blurb": "Michael Caine dies at 93, and Ramayana Part 1 rises again on its fifth Tuesday.",
+      "stories": [
+        {
+          "id": "michael-caine-dies",
+          "title": "Michael Caine, the British actor who won two Oscars and played Alfred in Christopher Nolan's Batman films, died on 1 December at 93.",
+          "summary": "His family said he died at home in London with his wife Shakira and his children and grandchildren nearby.",
+          "score": 92,
+          "heat": "HN 577 points/164 comments; Variety, NBC News, ABC News, RTE, TMZ, Deadline; tributes from Nolan and Hugh Jackman",
+          "tags": [
+            "Hollywood",
+            "obituary"
+          ],
+          "detail": [
+            "Caine won his Oscars for Hannah and Her Sisters and The Cider House Rules, and had more than 130 film credits, NBC News reported. He was known for Alfie, The Italian Job and Get Carter, and retired from acting in 2023 after The Great Escaper.",
+            "Christopher Nolan, Hugh Jackman and Jessica Chastain were among those paying tribute, Yahoo reported. No cause of death was given."
+          ],
+          "sources": [
+            {
+              "name": "Variety",
+              "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657"
+            },
+            {
+              "name": "RTE",
+              "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+            },
+            {
+              "name": "HN discussion",
+              "url": "https://news.ycombinator.com/item?id=50717648"
+            }
+          ]
+        },
+        {
+          "id": "ramayana-day-27",
+          "title": "Ramayana Part 1 earned about Rs 6.75 crore net in India on 1 December, its 27th day, up 24% on the day before, Sacnilk reports.",
+          "summary": "It remains the top film at the Indian box office in its fourth week.",
+          "score": 55,
+          "heat": "Sacnilk",
+          "tags": [
+            "Bollywood",
+            "box office",
+            "Ramayana"
+          ],
+          "detail": [
+            "Bollywood Hungama put its India net total at about Rs 975.5 crore after 25 days."
+          ],
+          "sources": [
+            {
+              "name": "Sacnilk",
+              "url": "https://www.sacnilk.com/latest-boxoffice-collection"
+            }
+          ]
+        },
+        {
+          "id": "gunmaaster-yeh-prem-day-5",
+          "title": "On their fifth day, Emraan Hashmi's Gunmaaster G9 earned about Rs 2.35 crore and Ayushmann Khurrana's Yeh Prem Mol Liya about Rs 1.90 crore, Sacnilk reports.",
+          "summary": "Both films opened on 27 November; Gunmaaster G9 has now pulled slightly ahead on daily takings.",
+          "score": 40,
+          "heat": "Sacnilk",
+          "tags": [
+            "Bollywood",
+            "box office"
+          ],
+          "detail": [
+            "Sacnilk's figures are India net for 1 December. Yeh Prem Mol Liya had the bigger opening weekend, about Rs 13.7 crore."
+          ],
+          "sources": [
+            {
+              "name": "Sacnilk",
+              "url": "https://www.sacnilk.com/latest-boxoffice-collection"
+            }
+          ]
+        },
+        {
+          "id": "hindi-box-office-2026-tally",
+          "title": "Dhurandhar: The Revenge leads the 2026 Hindi box office with about Rs 1,149 crore net, and 28 films have crossed Rs 100 crore, a Sacnilk-based tracker says.",
+          "summary": "Ramayana Part 1, at about Rs 976 crore, is second and still running.",
+          "score": 35,
+          "heat": "Sacnic tracker",
+          "tags": [
+            "Bollywood",
+            "box office"
+          ],
+          "detail": [
+            "Figures vary between trackers depending on whether they count India net, gross or worldwide earnings."
+          ],
+          "sources": [
+            {
+              "name": "Sacnic",
+              "url": "https://sacnic.com/movie/bollywood-box-office-2026"
+            }
+          ]
+        },
+        {
+          "id": "maatrubhumi-eetha-friday",
+          "title": "Salman Khan's war film Maatrubhumi and Shraddha Kapoor's biographical drama Eetha both open this Friday, 4 December.",
+          "summary": "It is Salman Khan's first head-on release clash in 17 years.",
+          "score": 45,
+          "heat": "Bollywood Hungama, ETV Bharat; carried from the 1 December edition",
+          "tags": [
+            "Bollywood",
+            "release"
+          ],
+          "detail": [
+            "Salman said he apologised to Shraddha Kapoor for the clash."
+          ],
+          "sources": [
+            {
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/entertainment/salman-khan-reacts-to-maatrubhumi-eetha-box-office-clash-and-wishes-shraddha-kapoor-film-good-luck-enn26111203671"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
