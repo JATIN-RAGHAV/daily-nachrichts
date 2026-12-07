@@ -1,0 +1,711 @@
+{
+  "edition": "Monday 7 December 2026",
+  "generated": "2026-12-07 05:09 UTC (10:39 IST)",
+  "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "headline": "Rajya Sabha clears delimitation 177 to 65, the US Army executes Nidal Hasan, and the NSA weighs curbs on AI code-breaking",
+  "standfirst": "This edition covers five days, since the 2 December run. In India, the Rajya Sabha passed the delimitation bills on 3 December and Congress won 50 of the first 97 Ladakh hill council seats declared. The US Army executed Fort Hood gunman Nidal Hasan by firing squad on 5 December, and a blast at Russia's main nuclear arms research centre killed five. On /krieg/, CENTCOM says a US F-16 near the Strait of Hormuz was brought down by another US aircraft, and Israel says it killed the head of Hamas's armed wing. In tech, the NSA is reported to be weighing limits on AI-assisted cryptography research and bitcoin fell to about $41,000.",
+  "notes": [
+    "Phoenix run for 7 December, started by hand at 10:39 IST and assembled by Claude Sonnet 5.5 (claude-sonnet-5-5). The last edition was 2 December, so this one spans 3 to 7 December and is built from one pass of searches.",
+    "No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check). The Reddit script was still running and had written nothing when this edition was assembled, so no Cinema card has a Reddit rank.",
+    "Ground News: the home page showed only its Daily Briefing, the World page returned empty, and the India page was read. Stories are from extended web searches and the Ground News India page. Linked primary pages were not opened, so every detail paragraph rests on search-result summaries of the cited outlets, and figures are given as those outlets reported them.",
+    "Several /tech/ stories involve Anthropic or its Claude models, and Anthropic makes the model that wrote this edition.",
+    "HN-only cards (LLM UI smells, the Tencent math post, Claude bug reports, Mt. Gox, the elliptic curve page and the Lean proof) are pointers: their pages were not read, and one search for the Tencent and the Opus 5.5 claims found no confirmation, so those are marked unverified.",
+    "Cinema has four Hollywood and four Bollywood cards but no fresh Reddit or Moctale signal. Box office numbers differ by tracker and are given as ranges where they conflict.",
+    "The World Chess Championship score of 6 to 4 comes from two outlets that disagree on some dates; check a live source for the latest game."
+  ],
+  "sections": [
+    {
+      "id": "tech",
+      "title": "Tech",
+      "blurb": "The NSA weighs limits on AI cryptography research, Lutnick faces a Nvidia probe row, and Nvidia's RTX Spark mini PCs go on sale.",
+      "stories": [
+        {
+          "id": "nsa-ai-cryptography-restrictions",
+          "title": "The NSA is weighing restrictions on AI-assisted cryptography research, and bitcoin fell to about $41,000.",
+          "summary": "Reuters reports Google, OpenAI and Anthropic have paused AI code-breaking research while the NSA considers clearance rules for it.",
+          "score": 90,
+          "heat": "HN 235 points/228 comments; Reuters, Yahoo Finance, Benzinga and others; bitcoin moves tied to it",
+          "tags": ["AI", "cryptography", "NSA", "bitcoin"],
+          "unverified": false,
+          "link": {
+            "name": "Reuters report",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          },
+          "detail": [
+            "Reuters reported on 6 December that the NSA is evaluating sweeping restrictions on AI-supported work that looks for weaknesses in cryptographic algorithms. Options include security clearances for some researchers. Secondary outlets say the legal basis, enforcement and scope are unresolved.",
+            "Google, OpenAI and Anthropic have paused AI-powered cryptography research, according to secondary coverage, and one report says Anthropic paused as early as October. OpenAI and Anthropic argued in a statement that adversaries would make the same discoveries whatever the US does, and both said modern cryptography faces no immediate threat.",
+            "Bitcoin fell to just over $41,000 on Friday, according to FinScans, and one outlet reports a rebound to about $47,000. Coverage also ties the drop partly to separate NSA warnings about quantum computing. The Reuters article itself was not opened for this edition."
+          ],
+          "sources": [
+            {"name": "Reuters", "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"},
+            {"name": "investingLive", "url": "https://investinglive.com/cryptocurrency/nsa-weighs-clearances-for-ai-code-breaking-work-as-three-top-ai-labs-pause-research/"},
+            {"name": "FinScans", "url": "https://finscans.com/news/2026/12/07/bitcoin-slips-to-41000-as-nsa-weighs-ai-cryptography"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50787397"}
+          ]
+        },
+        {
+          "id": "lutnick-nvidia-probes",
+          "title": "Commerce Secretary Lutnick is accused by anonymous sources of stalling probes into Nvidia chip smuggling; his office calls it false.",
+          "summary": "CBS News reports Commerce investigators sent cases to the FBI; the Senate Banking Committee voted to subpoena Lutnick if he does not testify, and he is due on 17 December.",
+          "score": 88,
+          "heat": "HN 559 points/326 comments; CBS News, NPR, HuffPost; Senate action followed",
+          "tags": ["Nvidia", "export controls", "politics", "China"],
+          "unverified": true,
+          "link": {
+            "name": "CBS News report",
+            "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/"
+          },
+          "detail": [
+            "CBS News reported that four sources said dozens of Commerce Department probes into alleged Nvidia chip transfers to China nearly stalled last year. One source said Lutnick and his deputies met repeatedly with Nvidia's chief counsel and chief executive Jensen Huang before 50 to 60 investigations were cut. Sources also said officials were discouraged from pursuing big Nvidia customers, including Megaspeed, a Singapore company.",
+            "A Lutnick spokesperson said the allegation that he interfered is completely false, and Lutnick called the report fake news. Huang has denied breaking export controls. NPR reported on House release of more details of his testimony, and a Senate Banking Committee vote set a subpoena for Lutnick unless he agrees to testify, which he is due to do on 17 December.",
+            "The interference claims rest on anonymous sources in one CBS report. No independent confirmation was found."
+          ],
+          "sources": [
+            {"name": "CBS News", "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/"},
+            {"name": "NPR", "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"},
+            {"name": "The New Republic", "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50787332"}
+          ]
+        },
+        {
+          "id": "anthropic-shares-after-ipo",
+          "title": "Anthropic shares closed at $121.04 on 3 December, about 46% above their $83 offer price, after a 19 November Nasdaq listing.",
+          "summary": "Fortune says the IPO priced at about a $1.5 trillion valuation, below the $2 trillion some expected.",
+          "score": 62,
+          "heat": "CNBC tech page and Fortune cover it; Asian tech stocks reacted; no HN front-page item",
+          "tags": ["Anthropic", "IPO", "markets"],
+          "unverified": false,
+          "link": {
+            "name": "Fortune: the Anthropic IPO and the two-horse race",
+            "url": "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/"
+          },
+          "detail": [
+            "Shares began trading on Nasdaq under the ticker ANT on 19 November after pricing at $83 the day before, according to several summaries. One source gives a $121.04 close on 3 December. Reports differ on the amount raised: one says $81.34 billion, Fortune says $107 billion of fresh capital counting the IPO and a private placement.",
+            "Fortune describes a first-day pop followed by a slump, and says the listing turned AI into a two-horse race. Anthropic makes the model that wrote this edition."
+          ],
+          "sources": [
+            {"name": "Fortune", "url": "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/"},
+            {"name": "Gradually", "url": "https://www.gradually.ai/en/anthropic-ipo/"}
+          ]
+        },
+        {
+          "id": "nvidia-rtx-spark-mini-pcs",
+          "title": "Nvidia's first RTX Spark mini PCs from Asus, Dell and MSI went on sale, starting around $4,400 to $4,500.",
+          "summary": "They pair a 20-core Nvidia Grace CPU with a Blackwell GPU and up to 128 GB of unified memory for running AI models locally.",
+          "score": 55,
+          "heat": "Nvidia blog, PCWorld, Thurrott, The Next Web, Google News tech tab",
+          "tags": ["Nvidia", "hardware", "local AI"],
+          "unverified": false,
+          "link": {
+            "name": "Nvidia: RTX Spark compact desktops out now",
+            "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/?type=News"
+          },
+          "detail": [
+            "Each machine has 6,144 CUDA cores and a 20-core Grace CPU, runs Windows with native CUDA and supports Linux tools through WSL. Mini PCs from Acer, Gigabyte and HP and a Microsoft Surface RTX Spark Dev Box are to follow.",
+            "Prices differ by report: MSI's 64 GB model is $4,399 in one and $4,699 in another, and the 128 GB model is $7,499 or $7,999. Asus's ProArt GR1X starts at $4,499. Check a retailer for current prices."
+          ],
+          "sources": [
+            {"name": "Nvidia", "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/?type=News"},
+            {"name": "The Next Web", "url": "https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai"}
+          ]
+        },
+        {
+          "id": "llm-ui-smells",
+          "title": "A GitHub gist cataloguing \"LLM UI smells\" was the top Hacker News story, with 863 points.",
+          "summary": "The post lists signs that an interface was generated by a language model and how to avoid them; the page was not read for this edition.",
+          "score": 72,
+          "heat": "HN 863 points/293 comments, the front-page maximum",
+          "tags": ["design", "AI", "front-end"],
+          "unverified": true,
+          "link": {
+            "name": "LLM UI smells and how to avoid them (gist)",
+            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+          },
+          "detail": [
+            "This is a pointer card. The gist was not opened, so only its title and its Hacker News numbers are reported here."
+          ],
+          "sources": [
+            {"name": "Gist", "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50783703"}
+          ]
+        },
+        {
+          "id": "tencent-math-research-assistants",
+          "title": "A Tencent page titled \"Making open-source models reliable research assistants for mathematicians\" drew 832 Hacker News points.",
+          "summary": "A search found Tencent's Hy3 and Hyra research-agent work but no confirmation of the \"HyMath\" name on the page, so the claims are unchecked.",
+          "score": 68,
+          "heat": "HN 832 points/303 comments, second on the front page",
+          "tags": ["AI", "mathematics", "open source", "Tencent"],
+          "unverified": true,
+          "about": "Tencent's Hunyuan team builds the open-weights Hy models; its Hyra agent was reported to have solved an open problem in additive combinatorics.",
+          "link": {
+            "name": "Tencent Hy research page",
+            "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+          },
+          "detail": [
+            "The page was not opened. A search for it returned no source for a model called HyMath, though it did return Tencent's Hy3 preview (a 295B-parameter mixture-of-experts model released on 23 April) and a research agent called Hyra.",
+            "Treat the post's claims as the company's own until read."
+          ],
+          "sources": [
+            {"name": "Tencent Hy", "url": "https://hy.tencent.ai/research/hymath?langVersion=en"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50784883"}
+          ]
+        },
+        {
+          "id": "opus-55-instructions-claim",
+          "title": "A viral post claims Claude Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts; no source for the figure was found.",
+          "summary": "The claim comes from a post on X by Rohan Paul; a search of Anthropic's pages and press coverage found no such number.",
+          "score": 48,
+          "heat": "HN 186 points/57 comments",
+          "tags": ["AI", "Anthropic", "claim"],
+          "unverified": true,
+          "detail": [
+            "The post's method and data were not read, and a search for the figure returned only Anthropic's own Opus 5.5 pages and prompting guides, where a business-workflow benchmark is listed at 40.0% for Opus 5.5.",
+            "Anthropic makes the model that wrote this edition."
+          ],
+          "sources": [
+            {"name": "Post on X", "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50788570"}
+          ]
+        },
+        {
+          "id": "claude-bug-report-tokens",
+          "title": "A post on X says Claude now burns users' own tokens preparing bug reports for Anthropic.",
+          "summary": "The claim has 257 Hacker News points; the post was not read and Anthropic has not been quoted on it.",
+          "score": 46,
+          "heat": "HN 257 points/65 comments",
+          "tags": ["Anthropic", "Claude Code", "claim"],
+          "unverified": true,
+          "detail": [
+            "This is a pointer card from the Hacker News front page. Only the headline and numbers were read."
+          ],
+          "sources": [
+            {"name": "Post on X", "url": "https://twitter.com/game00dev/status/2129709935953076495"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50788769"}
+          ]
+        },
+        {
+          "id": "mt-gox-repayment-timeline",
+          "title": "Mt. Gox has still not finished paying creditors 12 years after its collapse, a post on Hacker News says.",
+          "summary": "The Everstrike blog post traces the repayment timeline; it drew 287 points, and its page was not read.",
+          "score": 52,
+          "heat": "HN 287 points/190 comments",
+          "tags": ["crypto", "bitcoin", "history"],
+          "unverified": true,
+          "link": {
+            "name": "Mt. Gox repayment timeline (Everstrike)",
+            "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+          },
+          "detail": [
+            "This is a pointer card. The post was not opened, so no figures from it are repeated."
+          ],
+          "sources": [
+            {"name": "Everstrike blog", "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50784058"}
+          ]
+        },
+        {
+          "id": "ecdlp-live",
+          "title": "A site called ecdlp.live asks how fast you can break an elliptic curve and drew 244 Hacker News points.",
+          "summary": "It landed the same weekend as the NSA story on AI-assisted cryptography research; the page was not read.",
+          "score": 50,
+          "heat": "HN 244 points/71 comments",
+          "tags": ["cryptography", "security"],
+          "unverified": true,
+          "link": {
+            "name": "ecdlp.live",
+            "url": "https://ecdlp.live/"
+          },
+          "detail": [
+            "This is a pointer card. Nothing is claimed about the site's results; it was not opened."
+          ],
+          "sources": [
+            {"name": "ecdlp.live", "url": "https://ecdlp.live/"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50785772"}
+          ]
+        },
+        {
+          "id": "lean-resolution-of-singularities",
+          "title": "An anonymous Lean proof of the resolution of singularities was posted on a page at the Institute for Advanced Study.",
+          "summary": "It drew 218 Hacker News points; the page was not read, so the proof's status is not checked.",
+          "score": 47,
+          "heat": "HN 218 points/106 comments",
+          "tags": ["mathematics", "Lean", "formal proof"],
+          "unverified": true,
+          "link": {
+            "name": "Lean proof of resolution of singularities (IAS)",
+            "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+          },
+          "detail": [
+            "This is a pointer card from the Hacker News front page. Only the title and numbers were read."
+          ],
+          "sources": [
+            {"name": "IAS page", "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"},
+            {"name": "HN discussion", "url": "https://news.ycombinator.com/item?id=50790089"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "Geopolitics",
+      "blurb": "The US Army executes Nidal Hasan, a blast at Russia's main nuclear arms centre kills five, and Sheikh Hasina delays her return.",
+      "stories": [
+        {
+          "id": "nidal-hasan-executed",
+          "title": "The US Army executed Nidal Hasan by firing squad at Fort Hood on 5 December, the first US military execution since 1961.",
+          "summary": "Hasan, a former Army psychiatrist, killed 13 people in the 2009 Fort Hood shooting; the Supreme Court had denied his bid to halt the execution.",
+          "score": 84,
+          "heat": "CNBC, Military Times, Al Jazeera, NBC News, CBS; lead item of Ground News' daily briefing",
+          "tags": ["United States", "military", "death penalty"],
+          "unverified": false,
+          "detail": [
+            "Reports put the execution on Saturday 5 December, with the time given as 2 p.m. Eastern in one account and 1:17 p.m. Central in another. It was the first US military use of a firing squad since 1945. A military court had sentenced Hasan to death in 2013, and Trump approved the firing squad on 6 October after a recommendation from Defense Secretary Pete Hegseth.",
+            "The Army said 55 victims and family members witnessed it. It was not streamed live, though an Army official told CBS that closed-circuit video was set up for witnesses who wanted to be at Fort Hood but not at the site. Outlets differ on how many people Hasan wounded: 31 or 32."
+          ],
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"},
+            {"name": "Military Times", "url": "https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"}
+          ]
+        },
+        {
+          "id": "sarov-nuclear-centre-blast",
+          "title": "A blast at Russia's main nuclear arms research centre in Sarov killed five workers on 3 or 4 December; officials say no radiation leaked.",
+          "summary": "Rosatom said it happened during tests of a nuclear isotope power source; another account blames a powder charge at an ammunition site.",
+          "score": 72,
+          "heat": "NBC News, Washington Post, Yahoo, The New Daily; IAEA has asked Russia for information",
+          "tags": ["Russia", "nuclear", "accident"],
+          "unverified": true,
+          "about": "Sarov, about 400 km southeast of Moscow, hosts the Russian Federal Nuclear Centre, a closed city where the country's nuclear weapons research is done.",
+          "detail": [
+            "Officials said five employees died, radiation levels were normal, the fire was put out and the centre kept operating. The International Atomic Energy Agency said it was seeking further information from Russian authorities.",
+            "Accounts of the cause differ. One investigation reported by search summaries found a powder charge spontaneously detonated at a conventional ammunition facility; Rosatom's wording about a nuclear isotope power source led some to claim it involved a nuclear-powered cruise missile. Research at the site is highly secret, so no independent account exists."
+          ],
+          "sources": [
+            {"name": "NBC News", "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"},
+            {"name": "Washington Post", "url": "https://www.washingtonpost.com/world/2026/12/04/russia-nuclear-deaths/5f93b422-efc1-11f1-9a60-dca748881cec_story.html"},
+            {"name": "The New Daily", "url": "https://www.thenewdaily.com.au/news/world/europe-news/2026/12/05/russian-nuclear-facility-blast-kills-five"}
+          ]
+        },
+        {
+          "id": "hasina-defers-return",
+          "title": "Bangladesh's ousted prime minister Sheikh Hasina dropped plans to return on 16 December and now says she will come back by year end.",
+          "summary": "She says no flights were available; Bangladesh's government rejected her request for transport and says she can return only through extradition from India.",
+          "score": 55,
+          "heat": "Outlook, The Week, Anews, OnlineKhabar; Ground News India page carried a port-focused story about it",
+          "tags": ["Bangladesh", "India", "Hasina"],
+          "unverified": false,
+          "about": "Sheikh Hasina led Bangladesh until she was ousted in 2024 and has been in India since; a Bangladeshi tribunal sentenced her to death in absentia.",
+          "detail": [
+            "Hasina said she tried to buy a ticket for 16 December, Bangladesh's Victory Day, and found none. She had asked the government to arrange Biman Bangladesh Airlines transport from Delhi. The government of Prime Minister Tarique Rahman refused, and a senior aide warned she would be arrested on arrival.",
+            "The International Crimes Tribunal sentenced her to death in absentia in November last year over the crackdown on protesters; she denies the charges. Reports say her planned return has coincided with unrest, including crude bomb blasts, road blockades and arson attacks."
+          ],
+          "sources": [
+            {"name": "Outlook India", "url": "https://www.outlookindia.com/international/why-sheikh-hasina-postponed-december-16-return-bangladesh-no-flights-awami-league-crackdown-extradition-india-explained"},
+            {"name": "The Week", "url": "https://www.theweek.in/news/world/2026/12/03/sheikh-hasina-postpones-bangladesh-return.html"}
+          ]
+        },
+        {
+          "id": "lebanon-hezbollah-protests",
+          "title": "Hezbollah supporters protested in Beirut for days over the referral of 13 people accused of smuggling explosives, and President Aoun urged calm.",
+          "summary": "Soldiers and security personnel were injured in the protests; Israel continues strikes in southern Lebanon despite a US-brokered ceasefire.",
+          "score": 50,
+          "heat": "Al Jazeera, The New Arab; Lebanese press",
+          "tags": ["Lebanon", "Hezbollah", "protests"],
+          "unverified": false,
+          "detail": [
+            "The protests began after the government sent the case of 13 people accused of smuggling explosives for Hezbollah to the Judicial Council. President Joseph Aoun called for de-escalation, and Al Jazeera on 6 December described Beirut as on edge.",
+            "A US-brokered ceasefire has sharply reduced fighting between Israel and Hezbollah, but Israel keeps carrying out strikes and detonations in the south, according to the search summaries."
+          ],
+          "sources": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case"},
+            {"name": "The New Arab", "url": "https://www.newarab.com/news/lebanons-aoun-urges-de-escalation-after-days-protests"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "krieg",
+      "title": "Krieg",
+      "blurb": "A US F-16 near Hormuz was downed by friendly fire, Israel says it killed Hamas's armed wing chief, and Europe drafts a peace framework for Ukraine.",
+      "stories": [
+        {
+          "id": "f16-hormuz-friendly-fire",
+          "title": "CENTCOM says a US F-16 near the Strait of Hormuz went down on 4 December because another US aircraft targeted it by mistake; the pilot was rescued.",
+          "summary": "An unmanned surface vessel made the first pickup, and the pilot is in good condition, the military says.",
+          "score": 82,
+          "heat": "Axios, CBS News, ABC7, Fox News, The Hill, Al Jazeera; Trump commented",
+          "tags": ["Iran war", "United States", "Hormuz"],
+          "unverified": false,
+          "detail": [
+            "CENTCOM's preliminary review identified friendly fire: the pilot ejected after incorrect targeting by another US aircraft, during multiple threats from drones and missiles launched by the Revolutionary Guards. Iran had claimed it was friendly fire from another F-16.",
+            "Earlier reports, from Axios among others, said the military was checking whether an Iranian surface-to-air missile had hit the jet, which could have prompted US retaliation. CNN's sources said the pilot was in the water for less than an hour."
+          ],
+          "sources": [
+            {"name": "CBS News", "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"},
+            {"name": "Axios", "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"}
+          ]
+        },
+        {
+          "id": "hamas-armed-wing-chief-killed",
+          "title": "Israel says it killed the head of Hamas's armed wing in a strike on Gaza City overnight on 5 to 6 December.",
+          "summary": "Hamas had not confirmed the death in the reports read; Gazan health officials say more than 1,700 Palestinians have died since the October 2025 ceasefire.",
+          "score": 78,
+          "heat": "Al Arabiya, Times of Israel live blog",
+          "tags": ["Gaza", "Israel", "Hamas"],
+          "unverified": true,
+          "detail": [
+            "The claim is the Israeli military's own, as reported by Al Arabiya. Israel has carried out near-daily strikes on Gaza since agreeing a US-mediated ceasefire in October 2025.",
+            "The casualty figure since the ceasefire comes from Gazan health officials and was not independently checked."
+          ],
+          "sources": [
+            {"name": "Al Arabiya", "url": "https://english.alarabiya.net/News/middle-east/2026/12/06/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike"},
+            {"name": "Times of Israel live blog", "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"}
+          ]
+        },
+        {
+          "id": "senate-iran-war-funding-limits",
+          "title": "Senate Democrats are trying to attach limits on Iran war funding to a stopgap spending bill due by 11 December.",
+          "summary": "A draft by Senators Duckworth, Kaine and Merkley would bar Pentagon money for force against Iran without Congress's approval and would count the naval blockade as force.",
+          "score": 70,
+          "heat": "CNBC, Kyiv Post, Common Dreams; Ground News daily briefing item",
+          "tags": ["Iran war", "United States", "Congress"],
+          "unverified": false,
+          "detail": [
+            "Under one package being discussed, Democrats would back more Pentagon money, including to rebuild depleted munition stocks, and Republicans would end funding for offensive operations against Iran. Several Republican senators have signalled willingness to negotiate limits on offensive operations, but Senator Chris Coons said a clear, binding restriction would be very hard to get.",
+            "Funding for the naval blockade of Iranian ports is a major obstacle. No outcome was found in the reports read."
+          ],
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"},
+            {"name": "Kyiv Post", "url": "https://kyivpost.com/post/92193"}
+          ]
+        },
+        {
+          "id": "ukraine-dnipro-dam-strikes-eu-sanctions",
+          "title": "Russian missiles hit Kyiv and Kaniv, where a Dnipro dam stands, in attacks that killed 12 across Ukraine, and the EU announced new sanctions.",
+          "summary": "The EU Council said on 4 December that strikes on civilian infrastructure may qualify as war crimes and that embassies in Kyiv and Dnipro were damaged.",
+          "score": 74,
+          "heat": "Kyiv Independent, h.ua, Yahoo News; follows the 1 December barrage on Kyiv",
+          "tags": ["Ukraine", "Russia", "sanctions"],
+          "unverified": false,
+          "detail": [
+            "Ukrainian Prime Minister Sergii Koretskyi said the Kaniv hydroelectric power station was one of the main targets. The 12 deaths are the figure given in search summaries; the dates of each strike were not pinned down.",
+            "The EU Council also condemned the systematic attacks on civilians. The reports read did not include Russia's account of these strikes."
+          ],
+          "sources": [
+            {"name": "h.ua (EU Council statement)", "url": "https://en.h.ua/2026/12/05/eu-condemns-russian-attacks-ukraine-sanctions"},
+            {"name": "Kyiv Independent", "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"}
+          ]
+        },
+        {
+          "id": "europe-peace-framework-snapback",
+          "title": "European allies have drafted a framework for Russia peace talks that would lift sanctions in stages and let the EU restore them at once if Russia breaks a deal, Politico reports.",
+          "summary": "Russia has not agreed to a negotiating format that includes European representatives, according to the Kyiv Independent.",
+          "score": 60,
+          "heat": "Politico via Kyiv Independent; Zelensky said agreed meetings would go ahead",
+          "tags": ["Ukraine", "Russia", "peace talks"],
+          "unverified": true,
+          "detail": [
+            "The framework is a Politico report relayed by the Kyiv Independent on 6 December and rests on unnamed sources. Ukraine and its European allies said in a joint statement they were ready and urged Moscow to agree a date.",
+            "The sanctions snapback mechanism is still being developed."
+          ],
+          "sources": [
+            {"name": "Kyiv Independent", "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"}
+          ]
+        },
+        {
+          "id": "sudan-west-kordofan-abuses",
+          "title": "A Sudanese legal monitoring group says killings, ransom kidnappings and looting surged across four villages in West Kordofan.",
+          "summary": "The group says the violence followed a security vacuum left by shifting army and RSF front lines, and caused mass displacement.",
+          "score": 48,
+          "heat": "Sudan Tribune, The New Arab; Arab News on RSF defections",
+          "tags": ["Sudan", "RSF", "civilians"],
+          "unverified": true,
+          "detail": [
+            "The report is the monitoring group's claim, relayed by the Sudan Tribune on 6 December. A separate report said a drone strike killed 23 people in West Kordofan; the RSF-run administration blamed the army and put the toll at 30, and the date of that strike was not given in the results.",
+            "Arab News reported an RSF commander defecting to the army with 318 fighters and about 50 vehicles."
+          ],
+          "sources": [
+            {"name": "Sudan Tribune", "url": "https://sudantribune.com/article/322050"},
+            {"name": "The New Arab", "url": "https://www.newarab.com/news/drone-strike-kills-23-sudans-west-kordofan-rights-group"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "blurb": "The Rajya Sabha passes delimitation 177 to 65, Congress leads Ladakh's hill councils, and Gukesh trails Sindarov 6 to 4.",
+      "stories": [
+        {
+          "id": "rajya-sabha-passes-delimitation",
+          "title": "The Rajya Sabha passed the delimitation and women's reservation bills by 177 votes to 65 on 3 December, clearing the two-thirds mark.",
+          "summary": "The DMK, AIADMK, BRS and BJD voted yes; state legislatures such as Maharashtra's and Bihar's are now taking up the constitutional change.",
+          "score": 92,
+          "heat": "Onmanorama, The Quint, National Herald, Asian Age, DNP India; follows the Lok Sabha's 363 to 166 vote on 1 December",
+          "tags": ["Parliament", "delimitation", "women's reservation"],
+          "unverified": false,
+          "detail": [
+            "The House cleared the Constitution (132nd Amendment) Bill 2026, the Delimitation (Second) Bill 2026 and the Union Territories Laws (Amendment) Second Bill 2026. The package sets a 33 per cent women's reservation target in the Lok Sabha and assemblies ahead of the 2029 elections.",
+            "Opponents warn of a federal imbalance and gerrymandering, and Congress sought to cap Lok Sabha strength at 543. Reports differ on how many members were present. Search roundups for 7 December say the Maharashtra legislature plans to take up the bill on the first day of its Nagpur winter session, with Bihar and Arunachal special sessions scheduled; the constitutional change needs approval from at least half the state legislatures."
+          ],
+          "sources": [
+            {"name": "Onmanorama", "url": "https://www.onmanorama.com/news/india/2026/12/03/delimitation-bill-rajya-sabha-vote-live.html"},
+            {"name": "The Quint", "url": "https://www.thequint.com/news/breaking-news/rajya-sabha-delimitation-bill-passes-after-debate"},
+            {"name": "National Herald", "url": "https://www.nationalheraldindia.com/politics/parliament-passes-delimitation-bill-after-marathon-debate-177-vote-in-favour"}
+          ]
+        },
+        {
+          "id": "ladakh-hill-council-results",
+          "title": "Congress won 50 of the first 97 seats declared in Ladakh's hill council elections, the BJP 20 and independents 23.",
+          "summary": "The National Conference won four; turnout in the 4 December poll was about 72%, and the count was still partial.",
+          "score": 66,
+          "heat": "Nation Press, Newstrack, The Sunday Guardian, The Open Press; roundups list it among the day's top stories",
+          "tags": ["Ladakh", "elections", "Congress", "BJP"],
+          "unverified": false,
+          "detail": [
+            "The tally covers the eight hill councils of the Leh and Kargil bodies and is from 6 December. Earlier partial counts, such as seven of the first 12 seats going to Congress, are superseded.",
+            "Reports say the BJP's Jamyang Tsering Namgyal lost his seat. The totals are from news reports, not the election commission's final figures."
+          ],
+          "sources": [
+            {"name": "Nation Press", "url": "https://www.nationpress.com/national/congress-sweeps-ladakh-hill-council-polls"},
+            {"name": "Newstrack", "url": "https://english.newstrack.com/world-news/ladakh-election-result-2026-congress-sweeps-50-seats-as-bjp-falls-behind-independents-653197"}
+          ]
+        },
+        {
+          "id": "world-chess-gukesh-sindarov-game-10",
+          "title": "Javokhir Sindarov leads D Gukesh 6 to 4 in the World Chess Championship after a drawn game 10 in which Gukesh let a winning position slip.",
+          "summary": "Sindarov needs 1.5 points from the last four games of the 14-game match, which is being played in Cologny, Switzerland.",
+          "score": 70,
+          "heat": "Deccan Herald, ESPN, Chessworld; Indian school-assembly roundups cite it",
+          "tags": ["chess", "Gukesh", "sports"],
+          "unverified": false,
+          "about": "Gukesh won the title in 2024 against Ding Liren; Javokhir Sindarov is the Uzbek grandmaster who is challenging him in this match.",
+          "detail": [
+            "Deccan Herald says Gukesh squandered a winning position in game 10, and another outlet dates the draw to 7 December. ESPN had Sindarov ahead 3 to 2 after game 5, which has been superseded.",
+            "The Chessworld page has internal date inconsistencies, so check a live source for the latest game."
+          ],
+          "sources": [
+            {"name": "Deccan Herald", "url": "https://www.deccanherald.com/sports/other-sports/world-chess-championship-gukesh-lets-victory-slip-against-sindarov-4244562"},
+            {"name": "ESPN", "url": "https://www.espn.com/chess/story/_/id/50630903/gukesh-sindarov-live-fide-world-chess-championship-2026-game-5-latest-updates"}
+          ]
+        },
+        {
+          "id": "spicejet-flight-cancellations",
+          "title": "Delhi airport told passengers to check flight status after SpiceJet cancelled flights on 1 December amid unpaid dues and grounded aircraft.",
+          "summary": "SpiceJet had cancelled 31 of 42 scheduled flights on 19 November, got a DGCA show-cause notice and plans to raise Rs 5,500 crore.",
+          "score": 62,
+          "heat": "ETV Bharat, Swarajya, NewsBytes; 27 outlets on Ground News",
+          "tags": ["aviation", "SpiceJet", "DGCA"],
+          "unverified": false,
+          "detail": [
+            "Reports say the airline has unpaid dues to aircraft lessors, airport operators and fuel suppliers, and several aircraft are grounded for financial and maintenance reasons. The airport's advisory did not say how many flights or which routes were hit, and no SpiceJet statement with numbers was found."
+          ],
+          "sources": [
+            {"name": "ETV Bharat", "url": "https://www.etvbharat.com/en/bharat/spicejet-crisis-delhi-airport-issues-passenger-advisory-as-airline-cancels-flights-enn26120101630"},
+            {"name": "Swarajya", "url": "https://swarajyamag.com/news-brief/delhi-airport-issues-passenger-advisory-after-spicejet-cancels-flights-amid-operational-difficulties"}
+          ]
+        },
+        {
+          "id": "carney-modi-toronto-rally",
+          "title": "Canadian Prime Minister Mark Carney plans to attend a rally for Narendra Modi in Toronto, Reuters reports, citing sources.",
+          "summary": "Modi is due in Toronto on 11 December and Ottawa on 12 December, his first Canada visit since 2015; Sikhs for Justice plans protests from 11 December.",
+          "score": 58,
+          "heat": "Reuters via TBS News, Deccan Chronicle, Daily Jagran; 10 outlets on Ground News",
+          "tags": ["India", "Canada", "diplomacy"],
+          "unverified": true,
+          "detail": [
+            "Carney's attendance is not officially confirmed; the report rests on anonymous sources. Ties between the two countries have been strained, and Carney had earlier invited Modi to the G7 summit despite that."
+          ],
+          "sources": [
+            {"name": "TBS News (Reuters)", "url": "https://www.tbsnews.net/world/carney-plans-attend-modi-rally-toronto-sources-1625506"},
+            {"name": "Deccan Chronicle", "url": "https://www.deccanchronicle.com/world/carney-plans-to-attend-modi-rally-in-toronto-sources-say-2011489"}
+          ]
+        },
+        {
+          "id": "odisha-spurious-liquor-deaths",
+          "title": "Seven people have died after drinking spurious liquor in villages of Odisha's Baleshwar district, one headline reports.",
+          "summary": "Only a headline and a mention in a 7 December roundup were found; no details on the cause or arrests.",
+          "score": 45,
+          "heat": "Headline mentions in daily roundups; no wire report found",
+          "tags": ["Odisha", "public health"],
+          "unverified": true,
+          "detail": [
+            "No article was read, so the toll could change. Check a primary outlet such as PTI or The Hindu."
+          ],
+          "sources": [
+            {"name": "Dainik Jagran English roundup", "url": "https://english.dainikjagranmpcg.com/top-stories/december-7-top-news-2026-india-world-latest-updates/article-49388"}
+          ]
+        },
+        {
+          "id": "nipah-alert-southern-india",
+          "title": "Authorities in southern India issued a Nipah virus alert on 7 December after people fell ill from contaminated palm toddy, a report says.",
+          "summary": "The report centres on Telangana; a Kerala-specific alert for this week was not found, and WHO's last Kerala case was reported in June.",
+          "score": 50,
+          "heat": "Free Malaysia Today; Ground News India page lists it with one source",
+          "tags": ["Nipah", "health", "Telangana"],
+          "unverified": true,
+          "detail": [
+            "The alert is attributed to a government advisory. April to September is the usual Nipah high-alert period in Kerala, so a December alert would be unusual; the report was not read in full."
+          ],
+          "sources": [
+            {"name": "Free Malaysia Today", "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/authorities-issue-alert-for-nipah-virus-in-southern-india"}
+          ]
+        },
+        {
+          "id": "naga-ancestral-remains-returned",
+          "title": "Naga ancestral remains returned from a British museum were laid to rest in India, Ground News reports.",
+          "summary": "Ground News flags it as a Blindspot story: 19 sources, and only 13% of coverage from the right.",
+          "score": 42,
+          "heat": "Ground News India page, Blindspot; 19 sources",
+          "tags": ["Nagaland", "heritage", "repatriation"],
+          "unverified": true,
+          "detail": [
+            "Only the Ground News headline and counts were read; the linked articles were not. The museum and the date of the burial are not stated here."
+          ],
+          "sources": [
+            {"name": "Ground News India", "url": "https://ground.news/interest/india"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "title": "Cinema",
+      "blurb": "Salman Khan's Maatrubhumi opens weakly, The Hunger Games leads a quiet US weekend, and Prime Video dates Road House 2 and Vought Rising.",
+      "stories": [
+        {
+          "id": "maatrubhumi-weak-opening",
+          "title": "Salman Khan's Maatrubhumi opened weakly, with trade trackers putting its first weekend at roughly Rs 18 to 21.5 crore net in India.",
+          "summary": "On Sunday it earned about Rs 7.4 to 7.75 crore, behind Shraddha Kapoor's Eetha at an estimated Rs 13 crore net.",
+          "score": 76,
+          "heat": "Gulf News, Free Press Journal, India.com, Bollywood Hungama; trackers differ",
+          "tags": ["Bollywood", "box office", "Salman Khan"],
+          "unverified": false,
+          "detail": [
+            "Sacnilk-based reports give Rs 6.75 crore on Friday 4 December, Rs 7 crore on Saturday and Rs 7.75 crore on Sunday, a Rs 21.5 crore net weekend and Rs 34.8 crore worldwide. Bollywood Hungama's tracker shows Rs 6.4 crore, Rs 6.5 crore and Rs 7.4 crore, and other outlets give Rs 18.23 crore or Rs 20.25 crore for the weekend.",
+            "Reports call it underwhelming for a Galwan war drama. All figures are early trade estimates and may be revised."
+          ],
+          "sources": [
+            {"name": "Gulf News", "url": "https://gulfnews.com/entertainment/maatrubhumi-box-office-salman-khans-war-drama-inches-up-but-trails-eetha-and-ramayana-1.500773642"},
+            {"name": "Free Press Journal", "url": "https://www.freepressjournal.in/entertainment/maatrubhumi-box-office-collection-day-3-salman-khans-film-faces-tough-road-after-disappointing-weekend-collects-775-crore"},
+            {"name": "Bollywood Hungama", "url": "https://www.bollywoodhungama.com/movie/maatrubhumi/box-office/"}
+          ]
+        },
+        {
+          "id": "ramayana-fifth-sunday",
+          "title": "Ranbir Kapoor's Ramayana Part 1 earned Rs 8.55 crore on its fifth Sunday, more than Maatrubhumi made on its first Sunday, one outlet says.",
+          "summary": "Another tracker's early day-by-day numbers had Ramayana leading the daily India chart on 3 December.",
+          "score": 60,
+          "heat": "Track Tollywood, BoxOffice India 24, Gulf News",
+          "tags": ["Bollywood", "box office", "Ramayana"],
+          "unverified": false,
+          "detail": [
+            "The Rs 8.55 crore figure is from a trade estimate for Ramayana Part 1's day 32, as relayed in the Gulf News and Track Tollywood coverage. The comparison with Maatrubhumi depends on which tracker's Sunday figure is used."
+          ],
+          "sources": [
+            {"name": "Track Tollywood", "url": "https://tracktollywood.com/maatrubhumi-box-office-weekend-ramayana-5th-sunday"},
+            {"name": "BoxOffice India 24", "url": "https://www.boxofficeindia24.com/"}
+          ]
+        },
+        {
+          "id": "srk-rajamouli-talks",
+          "title": "Shah Rukh Khan is in early talks with SS Rajamouli on an action fantasy drama, Mid-day reports; nothing is signed.",
+          "summary": "Sources say a film would start shooting by 2028 at the earliest, and Rajamouli is busy with Varanasi until mid-2027.",
+          "score": 64,
+          "heat": "Mid-day, NewsBytes, AltBollywood, Great Andhra; on the Ground News India page",
+          "tags": ["Bollywood", "Shah Rukh Khan", "Rajamouli"],
+          "unverified": true,
+          "detail": [
+            "The reports are press gossip with no confirmation from either side. Khan's action thriller King is due on 24 December, which is the context for the talks."
+          ],
+          "sources": [
+            {"name": "NewsBytes", "url": "https://www.newsbytesapp.com/news/entertainment/shah-rukh-khan-s-potential-collaboration-with-ss-rajamouli/story"},
+            {"name": "AltBollywood", "url": "https://www.altbollywood.com/post/shah-rukh-khan-ss-rajamouli-sukumar-talks-action-fantasy-drama"}
+          ]
+        },
+        {
+          "id": "dhurandhar-revenge-year-top",
+          "title": "Dhurandhar: The Revenge is the top Hindi earner of 2026 at about Rs 1,149 crore India net, one tracker says.",
+          "summary": "The same tracker puts all Hindi films at over Rs 5,150 crore net across 77 releases as of 5 December.",
+          "score": 45,
+          "heat": "Sacnilk year table; single tracker",
+          "tags": ["Bollywood", "box office", "Dhurandhar"],
+          "unverified": true,
+          "detail": [
+            "These numbers come from one tracker's running table and were not cross-checked with another."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://sacnic.com/movie/bollywood-box-office-2026"}
+          ]
+        },
+        {
+          "id": "hunger-games-third-weekend",
+          "title": "The Hunger Games: Sunrise on the Reaping topped the US box office for a third weekend with $21.7 million, down 61%.",
+          "summary": "It has reached $502.3 million worldwide, according to Awards Radar's report of the weekend.",
+          "score": 72,
+          "heat": "Awards Radar, Wikipedia box office list; The Numbers had differing projections",
+          "tags": ["Hollywood", "box office", "Lionsgate"],
+          "unverified": false,
+          "detail": [
+            "It is the first film since Spider-Man: Brand New Day to top three weekends in a row. Focker In-Law (Universal) was second with $9.1 million, down 65%. Spider-Man: Brand New Day returned with an extended cut and rose 153% to about $5 million.",
+            "The Numbers' pages carried a mix of earlier projections, so the figures here follow Awards Radar, which cites final weekend data."
+          ],
+          "sources": [
+            {"name": "Awards Radar", "url": "https://awardsradar.com/2026/12/06/box-office-report-december-6/"},
+            {"name": "Wikipedia: 2026 US number-one films", "url": "https://en.wikipedia.org/wiki/List_of_2026_box_office_number-one_films_in_the_United_States"}
+          ]
+        },
+        {
+          "id": "violent-night-2-opening",
+          "title": "Violent Night 2 opened to about $7.5 million, below the original's $13.5 million, and holds 43% on Rotten Tomatoes.",
+          "summary": "Universal's sequel finished third at the US box office, behind The Hunger Games and Focker In-Law.",
+          "score": 52,
+          "heat": "Awards Radar weekend report",
+          "tags": ["Hollywood", "box office", "Universal"],
+          "unverified": false,
+          "detail": [
+            "The $7.5 million figure is the weekend estimate in Awards Radar's report; the original film's 2022 domestic opening was $13.5 million."
+          ],
+          "sources": [
+            {"name": "Awards Radar", "url": "https://awardsradar.com/2026/12/06/box-office-report-december-6/"}
+          ]
+        },
+        {
+          "id": "road-house-2-march-2027",
+          "title": "Road House 2 will stream on Prime Video on 31 March 2027, Jake Gyllenhaal announced at CCXP in Sao Paulo on 5 December.",
+          "summary": "Ilya Naishuller directs, taking over from Doug Liman; the teaser goes online on 7 December.",
+          "score": 55,
+          "heat": "CCXP schedule, Yahoo, TBreak, The Bay Area Brief",
+          "tags": ["Hollywood", "Prime Video", "CCXP"],
+          "unverified": false,
+          "detail": [
+            "Gyllenhaal showed the teaser and the first eight minutes at the Prime Video panel; that footage had not been released online when the reports were written."
+          ],
+          "sources": [
+            {"name": "TBreak", "url": "https://tbreak.com/road-house-2-prime-video-release-date/"},
+            {"name": "CCXP schedule", "url": "https://ccxp.com.br/en/schedule/qnq8ynzc06s3xe14jifkedap/"}
+          ]
+        },
+        {
+          "id": "vought-rising-march-3",
+          "title": "Vought Rising, the prequel series to The Boys, will premiere on Prime Video on 3 March 2027, and its first full trailer was shown at CCXP.",
+          "summary": "Jensen Ackles and Aya Cash appeared at the 5 December panel; the series is set in the 1950s and covers the origins of the Vought company.",
+          "score": 56,
+          "heat": "The Hollywood Reporter, The Hype Magazine, Radio Rock Brazil",
+          "tags": ["Hollywood", "TV", "The Boys", "Prime Video"],
+          "unverified": false,
+          "detail": [
+            "The Hollywood Reporter and others report the premiere date and trailer reveal. Samuel L. Jackson closed the Saturday programme at CCXP 2026."
+          ],
+          "sources": [
+            {"name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/"},
+            {"name": "The Hype Magazine", "url": "https://www.thehypemagazine.com/2026/12/06/vought-rising-sets-prime-video-premiere-march-3/"}
+          ]
+        }
+      ]
+    }
+  ]
+}
