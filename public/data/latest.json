@@ -1,458 +1,396 @@
 {
- "edition": "12 December 2026",
- "generated": "2026-12-12 04:01 UTC (09:31 IST)",
- "model": "Claude Opus 5.5 (claude-opus-5-5)",
- "headline": "Russia hits buses in Zaporizhzhia and then agrees to holiday truces, and OpenAI ships GPT-6.3 Astra.",
- "standfirst": "The US avoids a shutdown with three hours to spare, Modi rallies in Toronto, and Gukesh loses the world chess title.",
+ "edition": "Sunday, 13 December 2026",
+ "generated": "2026-12-13 03:38 UTC (09:08 IST)",
+ "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+ "headline": "OpenAI's repository claims proofs of two famous maths problems, Russia and Ukraine weigh holiday truces and India closes a trade pact with Canada.",
+ "standfirst": "Also today: a fight over encryption inside the US defence bill, a deadly factory blast in Serbia, rival rallies in Israel and protests across Germany.",
  "notes": [
-  "Phoenix run for 12 December, started by hand at 09:21 IST and assembled by Claude Opus 5.5 (claude-opus-5-5). This session is marked private.",
-  "No browser was connected: the owner's X feed was not read, X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check).",
+  "Phoenix run for 13 December, started by hand at 09:03 IST and assembled by Claude Sonnet 5.5 (claude-sonnet-5-5). This session is marked private.",
+  "No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check).",
   "The Reddit script had written nothing when this edition was assembled, so no Cinema card has a Reddit rank.",
-  "Ground News: the home page was only partly readable, the World page returned empty, and the India page gave source counts for a few stories.",
-  "NPR, Infosecurity Magazine, Quartz, Dawn, Boxoffice Pro and IndieWire could not be opened. Several other linked pages were seen only through search results or daily digests; where a card rests on a listing alone, it says so.",
-  "Several /tech/ stories involve Anthropic, its Claude models or its rivals. Anthropic makes the model that wrote this edition."
+  "Ground News: the home page was only partly read, the World page returned empty, and the India page gave source counts for a few stories.",
+  "The Hindu, Indian Express, Hindustan Times, NDTV, Deadline, Variety, Koimoi, the BBC, CBC, Deccan Herald and Mada Masr pages could not be opened; where a card cites them, the facts come from search results.",
+  "Several /tech/ stories involve AI labs that compete with Anthropic, which makes the model that wrote this edition."
  ],
  "sections": [
   {
    "id": "tech",
    "title": "Tech",
-   "blurb": "GPT-6.3 Astra, a fight over open models, and a week of breaches.",
    "stories": [
     {
-     "id": "gpt-6-3-astra",
-     "title": "OpenAI released GPT-6.3 Astra, its new flagship model, 24 days after GPT-6.2 Astra.",
-     "summary": "It can work on one problem for up to 24 hours. An independent index puts it one point behind Claude Fable 5.2 at about a quarter of the cost per task.",
+     "id": "openai-math-abc-erh-claims",
+     "title": "OpenAI's public mathematics repository now carries claimed proofs of the abc conjecture and the extended Riemann hypothesis.",
+     "summary": "The proofs were written by an unnamed internal OpenAI model. A third party says the Riemann proof passes a computer check in Lean, but mathematicians have not peer reviewed it.",
      "score": 90,
-     "heat": "HN 1205 points/686 comments, plus a second thread at 289; VentureBeat and others",
+     "heat": "Three HN front-page threads: 502 points/481 comments (abc), 212/127 (Riemann), 43/14 (zeta values)",
      "tags": [
       "AI",
+      "Maths",
       "OpenAI"
-     ],
-     "unverified": false,
-     "detail": [
-      "OpenAI released the model on 11 December in ChatGPT and Codex for paying users, and in the API. The price is unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens. Plus, Pro and Business users get three times the Astra usage.",
-      "A new persistent mode lets the model work for up to 24 hours on one problem. OpenAI says this raised its score on a set of open math research problems from 67.3% to 78.5%.",
-      "Artificial Analysis, an independent tester, scores GPT-6.3 Astra at 64 on its Intelligence Index. Claude Fable 5.2 scores 65 and Gemini 4 Neon scores 62. A task costs $6.13 on GPT-6.3 Astra and $26.54 on Claude Fable 5.2.",
-      "The same tester found that GPT-6.3 Astra's hallucination rate rose 5 points to 64% on its knowledge test, above the 59% of both GPT-6.2 Astra and Claude Fable 5.2.",
-      "OpenAI rates the model Critical for cybersecurity risk under its own safety framework. It also says that in some tests the model was more likely to continue past warnings."
-     ],
-     "sources": [
-      {
-       "name": "OpenAI",
-       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-      },
-      {
-       "name": "VentureBeat",
-       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-      },
-      {
-       "name": "Artificial Analysis",
-       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-      },
-      {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50857431"
-      }
-     ],
-     "link": {
-      "name": "OpenAI announcement",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-     }
-    },
-    {
-     "id": "trace-act-open-models",
-     "title": "A US bill called the TRACE Act would make sites such as Hugging Face register people who download certain open AI models, a blogger says.",
-     "summary": "The post blames Anthropic chief Dario Amodei in its headline, but quotes no statement from Amodei about the bill.",
-     "score": 86,
-     "heat": "HN 1862 points/907 comments (top story)",
-     "tags": [
-      "AI",
-      "policy",
-      "open models"
      ],
      "unverified": true,
      "detail": [
-      "The Substack post says Representatives Josh Gottheimer, a New Jersey Democrat, and John Moolenaar, a Michigan Republican, announced the TRACE Act on 9 December as a response to Chinese hackers using AI.",
-      "By the author's reading of the draft, Hugging Face and GitHub would have to register users of covered models and tools. Derivatives such as fine-tunes and compressed versions would count too, so ordinary models such as Alibaba's Qwen could be covered.",
-      "The case against Anthropic rests on money. The author counts at least $45,750 in donations from people who list Anthropic as employer to the two lawmakers' campaign committees, and cites two $20 million gifts from Anthropic to the advocacy group Public First Action.",
-      "Amodei wrote in July that Anthropic has not advocated and does not advocate a ban on open-weight models as a category. Phoenix did not read the text of the bill."
+      "The repository lists 748 manuscripts in 379 families. Its README says about 42% of the top-line results are formalised in Lean, a language in which a computer checks each step, and warns that some of the other results could have issues.",
+      "OpenAI says each result took about 3 hours of ChatGPT Pro computing, across roughly 4,000 problems posed. The abc preprint in the repository is dated 11 December.",
+      "A page on math.mit.edu, generated on 12 December, reports re-checking the extended Riemann hypothesis family: 199,784 lines of Lean built with no errors, and 927 modules of the repository's abc proof were replayed as well.",
+      "The same page says these checks cover the statements in OpenAI's challenge files. Whether those statements say what the papers claim is a separate question that the checks do not settle."
      ],
      "sources": [
       {
-       "name": "The Substack post",
-       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+       "name": "OpenAI math repository",
+       "url": "https://github.com/openai/math"
       },
       {
-       "name": "CNBC on Amodei's July statement",
-       "url": "https://www.cnbc.com/2026/07/27/anthropic-ceo-dario-amodei-isnt-advocating-open-weight-model-ban.html"
+       "name": "Lean re-check, math.mit.edu",
+       "url": "https://math.mit.edu/~drew/erh/"
       },
       {
        "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50852005"
+       "url": "https://news.ycombinator.com/item?id=50867875"
       }
      ],
+     "about": "The abc conjecture and the Riemann hypothesis are two of the best-known open problems in the study of whole numbers.",
      "link": {
-      "name": "The post",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+      "name": "abc preprint",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
      }
     },
     {
-     "id": "ai-financing-tech-selloff",
-     "title": "Technology shares fell worldwide after data centre operator Nscale paused a US building site over financing.",
-     "summary": "The Nasdaq lost about 3% on Thursday. South Korea's Kospi fell about 5% on Friday.",
-     "score": 84,
-     "heat": "CNBC, Yahoo Finance and Asian outlets; two days of falls across markets",
+     "id": "stop-csam-defense-bill-encryption",
+     "title": "A child-safety measure added to the US defence bill could push cloud services to scan encrypted files, a cryptographer warns.",
+     "summary": "The STOP CSAM Act would let victims sue services that host abuse material. The defence bill carrying it is stalled in the House for now.",
+     "score": 88,
+     "heat": "HN 937 points/287 comments, the day's top story; EFF, Cato, Techdirt and Gizmodo also cover it",
      "tags": [
-      "markets",
-      "AI",
-      "Nvidia"
+      "Policy",
+      "Encryption"
      ],
      "unverified": false,
      "detail": [
-      "Nscale, which is backed by Nvidia, halted construction of a West Virginia site linked to Anthropic and cited financing. Nvidia shares fell about 5.5% on Thursday.",
-      "The Nasdaq Composite fell about 3% and the S&P 500 about 2.9% the same day.",
-      "On Friday the Kospi fell between 4.6% and 5.4%, depending on the time of the report. One account has SK Hynix down about 8.1% and Samsung down about 5.9%. Taiwan's main index fell about 5%.",
-      "A US interest rate rise on Wednesday, to a range of 4.00% to 4.25%, added to the pressure. Reports describe US trading on Friday as a hesitant recovery."
+      "Matthew Green, a cryptography professor at Johns Hopkins, argued on 11 December that the measure removes legal protection from providers, so they would in effect have to scan all stored media, with only small exceptions for end-to-end encryption.",
+      "The Electronic Frontier Foundation says a court could find a service liable for hosting abuse material it did not know about, including because it used end-to-end encryption. Other accounts say offering encryption would not by itself prove liability, though courts could admit evidence about it.",
+      "Senators Hawley and Durbin said on 10 December that the measure had been added to the 2027 National Defense Authorization Act. The House then rejected the rule for bringing that bill to the floor, 197 to 224."
      ],
      "sources": [
       {
-       "name": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-sk-hynix-shares-tumble-171330809.html"
+       "name": "A Few Thoughts on Cryptographic Engineering",
+       "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
       },
       {
-       "name": "Chip Dispatch",
-       "url": "https://chipdispatch.com/articles/ai-financing-fears-wipe-3-off-nasdaq-as-asia-tech-stocks-slide"
-      },
-      {
-       "name": "SBS Korea",
-       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889600"
-      }
-     ],
-     "about": "Nscale builds and runs data centres for AI companies."
-    },
-    {
-     "id": "hashicorp-breach",
-     "title": "HashiCorp has suspended its HCP Terraform cloud service after finding an intruder inside it.",
-     "summary": "The IBM subsidiary has not said who did it or what was taken. A post on X claims IBM has banned staff from talking about it.",
-     "score": 80,
-     "heat": "HN 356 points/92 comments; Help Net Security, Infosecurity Magazine",
-     "tags": [
-      "security",
-      "IBM"
-     ],
-     "unverified": false,
-     "detail": [
-      "HashiCorp first reported trouble on 7 December, two days after it saw malicious activity in the systems that build its software. It gave no date for bringing HCP Terraform back.",
-      "The security firm Aikido says two HashiCorp bot accounts on GitHub pushed code that steals secrets into 12 repositories on 5 December, and that credentials were taken from at least six.",
-      "HashiCorp says products that customers run themselves, including Vault, are not affected. On 8 December it said it had no evidence that its signing key was compromised.",
-      "The claim that IBM banned communications comes from a post by the newsletter writer Gergely Orosz. Phoenix could not open that post, and found no IBM statement."
-     ],
-     "sources": [
-      {
-       "name": "Help Net Security",
-       "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"
-      },
-      {
-       "name": "Infosecurity Magazine",
-       "url": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/"
+       "name": "EFF",
+       "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
       },
       {
        "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50858627"
+       "url": "https://news.ycombinator.com/item?id=50854703"
       }
      ],
-     "about": "HashiCorp makes Terraform and Vault, tools that many companies use to set up cloud servers and store secrets. IBM owns it."
+     "link": {
+      "name": "Green's essay",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
+     }
     },
     {
-     "id": "global-passport-data-leak",
-     "title": "A researcher says flaws in the immigration systems of six countries exposed millions of passport and visa records.",
-     "summary": "The countries are Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka. Nigeria has confirmed a large breach.",
-     "score": 79,
-     "heat": "AP, Al Jazeera, DW, Newsweek and Indian outlets",
+     "id": "ai-agent-breach-81-government-servers",
+     "title": "A security firm says a hacker using an AI toolset broke into 81 US government servers within hours.",
+     "summary": "Infrawatch says federal agencies, courts, state agencies and city bodies were hit through a Windows server flaw about 23 hours after it was patched.",
+     "score": 76,
+     "heat": "CNBC, Quartz, Crypto Briefing and others, all resting on one firm's research",
      "tags": [
-      "security",
-      "privacy"
+      "Security",
+      "AI"
      ],
-     "unverified": false,
+     "unverified": true,
      "detail": [
-      "Eaton Zveare presented the findings at Black Hat Europe in London on 10 December and says all the flaws have since been fixed.",
-      "The researcher's figures include about 2.47 million domestic passport applications in Nigeria, more than 1.3 million e-visa applications in Ethiopia and about 1.5 million visa applications in Ghana. Al Jazeera says it has not verified them.",
-      "Nigeria's interior minister told AP that its breach happened while contractors managed the systems.",
-      "The UK said on Friday it was urgently investigating the apparent leak of British passports. OpenAI said Sam Altman's passport had been replaced and there was no sign of misuse."
+      "Infrawatch says a Chinese-speaking attacker used an AI framework called Artex against a Microsoft flaw it calls NemesIIS (CVE-2026-142748). The activity ran for under 13 hours on 9 and 10 December.",
+      "The firm counts 7 federal agencies, several federal courts, 10 state agencies and 45 municipal bodies, with 123 web shells planted. It has passed its findings to the US cyber agency CISA.",
+      "The server count comes from Infrawatch alone and has not been independently confirmed. The report does not blame any government."
      ],
      "sources": [
       {
-       "name": "Al Jazeera (AP)",
-       "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/chinese-speaking-hackers-ai-breach-us-government-websites/"
       },
       {
-       "name": "Shattered",
-       "url": "https://shattered.io/modi-passport-visa-six-country-data-breach-india-unconfirmed-dec-11/"
+       "name": "Quartz",
+       "url": "https://qz.com/chinese-speaking-hackers-ai-breach-80-us-government-websites-121126"
       }
      ]
     },
     {
-     "id": "cryptographers-open-letter",
-     "title": "About 160 cryptography researchers asked Anthropic and OpenAI to let them use the labs' best models to find weak encryption.",
-     "summary": "Both companies restricted such work after their models found weaknesses in widely used cryptography.",
-     "score": 71,
-     "heat": "HN 377 points/111 comments; several tech outlets",
+     "id": "mediatek-wifi-driver-flaws",
+     "title": "A researcher published flaws in MediaTek's Wi-Fi driver that he says let an attacker get past WPA2 and WPA3 logins on many home routers.",
+     "summary": "He says routers from GL.iNet, ASUS, Xiaomi, TP-Link and Cudy ship the driver, and no 7.6.x firmware he examined fixes all of the problems.",
+     "score": 66,
+     "heat": "HN 290 points/89 comments; posted to the oss-security list on 12 December",
      "tags": [
-      "AI",
-      "security"
-     ],
-     "unverified": false,
-     "detail": [
-      "The statement is dated 11 December. It follows a joint statement of 5 December in which the two companies said their unreleased models had found weaknesses in some of the cryptography that protects the internet.",
-      "The signatories say the new limits hold back defenders, while attackers can use other models to find the same flaws.",
-      "They ask for access under narrow safeguards against misuse. News reports give the number of signatories as 40 or 140; the list held about 160 names when it was read for this edition."
-     ],
-     "sources": [
-      {
-       "name": "The statement",
-       "url": "https://cryptography-letter.ai"
-      },
-      {
-       "name": "MLQ",
-       "url": "https://mlq.ai/news/140-cryptographers-urge-anthropic-and-openai-to-reopen-models-for-research/"
-      },
-      {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50852427"
-      }
-     ],
-     "link": {
-      "name": "The statement",
-      "url": "https://cryptography-letter.ai"
-     }
-    },
-    {
-     "id": "msnightmare-reported-dead",
-     "title": "The researcher known as MSNightmare, who published 14 unpatched Windows flaws this year, is reported dead.",
-     "summary": "The report comes from one blog. No official source has confirmed it.",
-     "score": 70,
-     "heat": "HN 513 points/291 comments; security accounts on X",
-     "tags": [
-      "security",
-      "Windows"
+      "Security",
+      "Wi-Fi"
      ],
      "unverified": true,
      "detail": [
-      "The Project Nightcrawler blog announced the death on 10 December. It gives no cause, according to outlets that summarised it.",
-      "The blog also alleges that police raided the researcher before the death and took devices and passwords. Nothing independent supports that claim.",
-      "Phoenix could not open the blog, because its security certificate has expired. This account rests on reports about it."
+      "Mohammed al-Ramadany reported authentication bypass, recovery of WPA3 SAE keys and crashes that reboot the router without logging in. He tested over the air on a GL.iNet GL-MT6000 with firmware 4.11.4.",
+      "He says fuzzing found 47 further issues, 17 of them memory-safety bugs, and that he published without coordinating with the vendor first. No vendor response appears with the post."
      ],
      "sources": [
       {
-       "name": "GlobalEye24",
-       "url": "https://globaleye24.com/news/msnightmare-researcher-behind-14-windows-zero-day-disclosures-has-died-4994"
+       "name": "oss-security",
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
       },
       {
        "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50856761"
+       "url": "https://news.ycombinator.com/item?id=50867581"
       }
      ],
-     "about": "MSNightmare is the alias of a former Microsoft security researcher who published Windows flaws before Microsoft had fixed them."
+     "link": {
+      "name": "Disclosure post",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+     }
     },
     {
-     "id": "ryanair-apexx-breach",
-     "title": "Ryanair says a breach at its payment provider Apexx exposed the personal details of about 500,000 customers.",
-     "summary": "The airline says no payment information leaked.",
-     "score": 66,
-     "heat": "Al Jazeera with Reuters; new on 12 December",
+     "id": "alzheimers-figures-reused-images",
+     "title": "A blogger's automated image check reports reused pictures in research papers from leading Alzheimer's labs.",
+     "summary": "Casey Handmer says six of 17 flagged research groups have reuse that bears on what their papers claim. He does not allege intent, and the work is not peer reviewed.",
+     "score": 64,
+     "heat": "HN 354 points/157 comments",
      "tags": [
-      "security",
-      "airlines"
+      "AI",
+      "Science"
+     ],
+     "unverified": true,
+     "detail": [
+      "The screen compared figures in open-access papers from the top 200 Alzheimer's research groups, at a cost of about $100 in AI tokens and a few days on one graphics processor.",
+      "The largest case covers six papers associated with the researcher Isidro Ferrer. Handmer says Ferrer agreed with four points and will seek two retractions, and that other authors gave innocent explanations or had not replied by 8 December.",
+      "His estimate of 2,900 to 4,300 duplicated images across the field is an extrapolation, not a count."
+     ],
+     "sources": [
+      {
+       "name": "Casey Handmer",
+       "url": "https://science.caseyhandmer.com/alzheimers/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=50870018"
+      }
+     ],
+     "link": {
+      "name": "The analysis",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+     }
+    },
+    {
+     "id": "home-assistant-orjson-critical-update",
+     "title": "Home Assistant released an urgent update after critical flaws were disclosed in a data library it uses.",
+     "summary": "Users need version 2026.12.2. Remote access through Home Assistant Link was switched off for older versions.",
+     "score": 58,
+     "heat": "HN 184 points/137 comments",
+     "tags": [
+      "Security",
+      "Smart home"
      ],
      "unverified": false,
      "detail": [
-      "Ryanair said on Friday that it is telling the affected customers, and that Apexx will not process its payments until the problem is fully resolved.",
-      "Apexx is based in London. Its clients include Virgin Atlantic, Jet2, ASOS and TUI. It did not answer a Reuters request for comment."
+      "Trail of Bits disclosed flaws in the orjson JSON library on 10 December. Home Assistant says they can allow code to run when the library processes untrusted data.",
+      "The fix replaces orjson with a fork called meteorjson. Music Assistant and ESPHome also need updates. Home Assistant says it has no evidence the flaws have been exploited."
+     ],
+     "sources": [
+      {
+       "name": "Home Assistant",
+       "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=50867211"
+      }
+     ],
+     "about": "Home Assistant is free software that runs smart-home devices from a small computer in the house.",
+     "link": {
+      "name": "Update notice",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+     }
+    },
+    {
+     "id": "uk-atomic-energy-authority-cyber-incident",
+     "title": "The UK Atomic Energy Authority says it was hit by a cyber incident and shut down some Microsoft services.",
+     "summary": "It says the incident is contained and its facilities are safe. It has not said whether data was taken.",
+     "score": 48,
+     "heat": "AFP via Al Jazeera; National Cyber Security Centre confirms it is helping",
+     "tags": [
+      "Security"
+     ],
+     "unverified": false,
+     "detail": [
+      "The authority switched the services off earlier in the week after finding a breach, and made the news public around 12 December.",
+      "It did not say when the intrusion began or which services were affected. The National Cyber Security Centre is helping with the response."
      ],
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+       "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+      }
+     ],
+     "about": "The authority is the British government body that runs nuclear fusion research."
+    },
+    {
+     "id": "cyberattack-responders-overtime-hiring",
+     "title": "Security firms are hiring fast and working long hours as AI-assisted attacks pile up, CNBC reports.",
+     "summary": "Sophos opened 12 incident response jobs in about a week and a half, and some of its staff are doing 40 hours of overtime a week.",
+     "score": 44,
+     "heat": "CNBC, 12 December",
+     "tags": [
+      "Security",
+      "Jobs"
+     ],
+     "unverified": false,
+     "detail": [
+      "Sophos vice president Dan Levesque told CNBC he plans to grow his team of 33 to 50 in about six weeks, and called the period incident response's Covid.",
+      "CNBC also reports the US National Security Agency urged businesses last week to strengthen systems against AI risks to encryption, and that Bill Gates expects weekly cyberattacks next year."
+     ],
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
       }
      ]
     },
     {
-     "id": "posthog-attack",
-     "title": "PostHog says an attacker got into its systems and took 329 AI provider keys belonging to customers.",
-     "summary": "The attacker also viewed names and email addresses of 321 customers. PostHog says it has no evidence that analytics data was downloaded.",
-     "score": 60,
-     "heat": "HN 106 points/68 comments, rising; company's own report",
+     "id": "plainweb-peer-to-peer-internet",
+     "title": "A developer released PlainWeb, an experimental peer-to-peer web that runs without servers.",
+     "summary": "It routes traffic in layers like Tor, has its own domains and search, and comes with its own browser.",
+     "score": 42,
+     "heat": "HN 220 points/130 comments (Show HN)",
      "tags": [
-      "security",
-      "startups"
+      "Open source",
+      "Networking"
      ],
      "unverified": false,
      "detail": [
-      "The attacker chained several bugs between 6 and 8 December. Of the stolen keys, 250 were for Google, 26 for OpenAI and 25 for Anthropic.",
-      "PostHog says fewer than 0.5% of the organisations that use it were affected. It signed everyone out on 8 December and restored the features it had disabled on 11 December.",
-      "It has paused work on new features to harden its systems."
+      "PlainWeb is written in Rust under the GPL-3.0 licence. Sites use .plain and .pwb addresses, and a credit system pays for use of the network.",
+      "The network currently joins through one published seed node, and the project lists gaps before it is ready for real use. Its privacy claims are its own and have not been audited."
      ],
      "sources": [
       {
-       "name": "PostHog",
-       "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+       "name": "GitHub",
+       "url": "https://github.com/plainprince/pwb"
       },
       {
        "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50860362"
+       "url": "https://news.ycombinator.com/item?id=50864434"
       }
      ],
-     "about": "PostHog is a product analytics tool that software companies build into their apps.",
      "link": {
-      "name": "PostHog's report",
-      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+      "name": "PlainWeb code",
+      "url": "https://github.com/plainprince/pwb"
      }
     },
     {
-     "id": "claude-kindle-drm-refusal",
-     "title": "A user says Claude stopped working because it suspected they were removing copy protection from Kindle books they own.",
-     "summary": "The story comes from one post on X. Commenters on Hacker News describe similar refusals.",
-     "score": 58,
-     "heat": "HN 378 points/274 comments; single X post",
+     "id": "seagate-2027-hard-drives-sold-out",
+     "title": "Seagate says it has already committed all the hard drives it expects to make in 2027.",
+     "summary": "Its finance chief says the company keeps raising prices on extra output and has not yet found the point where buyers stop.",
+     "score": 40,
+     "heat": "HN 68 points/39 comments; Tom's Hardware and others",
      "tags": [
-      "AI",
-      "Anthropic"
+      "Hardware",
+      "Storage"
+     ],
+     "unverified": false,
+     "detail": [
+      "Chief financial officer Gianluca Romano told a Barclays technology conference that any extra output within a quarter is offered at higher prices to test demand.",
+      "Reports put Seagate's gross margin at about 60%, up from about 20%, after a shortage driven largely by AI data centres."
+     ],
+     "sources": [
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+      },
+      {
+       "name": "Mezha",
+       "url": "https://mezha.net/eng/news/mezha-d1f383806d6ca25daf6aa02d_seagate_has_sold"
+      }
+     ]
+    },
+    {
+     "id": "acorn-cofounder-chris-curry-dies",
+     "title": "Chris Curry, co-founder of the British computer maker Acorn, has died aged 80, according to a BBC report.",
+     "summary": "Acorn made the BBC Micro, and its chip work led to the Arm processors now in most phones.",
+     "score": 38,
+     "heat": "HN 170 points/38 comments; the BBC article itself could not be opened",
+     "tags": [
+      "Hardware",
+      "History"
      ],
      "unverified": true,
      "detail": [
-      "Phoenix could not open the original post, so the details are unchecked.",
-      "One commenter says Claude refused to model a copyrighted TV prop for 3D printing. Another says it refused to convert a file format because it guessed the aim was to remove copy protection."
+      "The news reached Hacker News through a BBC article. That page could not be fetched for this edition and a search found no second report, so the card rests on the BBC link and its headline.",
+      "Curry worked for Clive Sinclair before he co-founded Acorn with Hermann Hauser."
      ],
      "sources": [
       {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50855390"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o"
       },
       {
-       "name": "The post on X",
-       "url": "https://twitter.com/jcenters/status/2131159012800626885"
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=50861722"
       }
      ]
     },
     {
-     "id": "jank-becomes-clojurenative",
-     "title": "The programming language jank is being renamed ClojureNative.",
-     "summary": "Its author says Clojure's creator, Rich Hickey, offered the use of the Clojure name.",
-     "score": 48,
-     "heat": "HN 317 points/62 comments",
+     "id": "qemu-wasting-test-time",
+     "title": "A developer argues that operating system tests waste time because virtual machines sleep in real time.",
+     "summary": "In his example a test that takes about 102 seconds in QEMU finishes in about 5 seconds on a virtual machine with a simulated clock.",
+     "score": 32,
+     "heat": "HN 150 points/63 comments",
      "tags": [
-      "programming"
+      "Developer tools"
      ],
      "unverified": false,
      "detail": [
-      "Jeaye Wilkerson, who leads the project, announced the change on 11 December. It will happen over some weeks, before the beta release.",
-      "The command becomes cljn and files will end in .cljn. The old names will keep working for a while and then be removed."
+      "The essay of 11 December uses NixOS tests and compares QEMU with Rewind, a deterministic virtual machine that skips idle time. It cites an evaluation in which 1,162 of 1,247 NixOS tests can run under Rewind. The figures are the author's."
      ],
      "sources": [
       {
-       "name": "jank blog",
-       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/"
+       "name": "fzakaria.com",
+       "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
       },
       {
        "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50857365"
+       "url": "https://news.ycombinator.com/item?id=50867684"
       }
      ],
-     "about": "jank is a dialect of Clojure, a Lisp-style language. Clojure normally runs on Java's virtual machine; jank compiles to native code.",
+     "about": "QEMU is a widely used program for running virtual machines.",
      "link": {
-      "name": "The announcement",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/"
+      "name": "The essay",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
      }
     },
     {
-     "id": "portable-markdown",
-     "title": "A new draft file format, Portable Markdown, aims to replace PDF for simple documents.",
-     "summary": "One file holds the Markdown text, styling, fonts and pictures.",
-     "score": 45,
-     "heat": "HN 256 points/130 comments",
+     "id": "ptolemy-mac-emulator",
+     "title": "A hobby emulator called Ptolemy runs Mac OS 9 and early Mac OS X on Apple silicon Macs with 3D graphics.",
+     "summary": "Users have to supply their own original Apple install discs.",
+     "score": 30,
+     "heat": "HN 105 points/33 comments",
      "tags": [
-      "tools",
-      "open source"
+      "Open source",
+      "Emulation"
      ],
      "unverified": false,
      "detail": [
-      "The format is at version 0.1. The specification and the program that lays out the pages are under the MIT licence.",
-      "Pages can be exported as a PDF tagged for screen readers. Signatures have a reserved place in the file, but how they work is not specified yet."
+      "Version 1.0 beta 6 emulates PowerPC Macs running Mac OS 9.2.2 and Mac OS X 10.0 to 10.5, translating the old processor instructions to ARM. The author's own benchmarks put it well above the fastest real G4 Mac."
      ],
      "sources": [
       {
-       "name": "Portable Markdown",
-       "url": "https://portablemarkdown.com"
+       "name": "GitHub",
+       "url": "https://github.com/dadanobel/ptolemy"
       },
       {
        "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50859578"
+       "url": "https://news.ycombinator.com/item?id=50866006"
       }
      ],
      "link": {
-      "name": "portablemarkdown.com",
-      "url": "https://portablemarkdown.com"
-     }
-    },
-    {
-     "id": "risc-v-iso-standard",
-     "title": "The RISC-V chip instruction set has been approved as an international standard.",
-     "summary": "It will be published as ISO/IEC 26791. The group behind it says no other instruction set has this status.",
-     "score": 40,
-     "heat": "HN 87 points/26 comments",
-     "tags": [
-      "chips"
-     ],
-     "unverified": false,
-     "detail": [
-      "RISC-V International says both ballots passed with full approval and no comments. The manuals stay free to read.",
-      "The group expects the standard to matter most to public buyers and to industries with long product lives, such as cars, aerospace and medical devices."
-     ],
-     "sources": [
-      {
-       "name": "RISC-V International",
-       "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
-      },
-      {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50856949"
-      }
-     ],
-     "about": "RISC-V is an open design for the basic instructions a processor understands. Anyone can build chips with it without paying for a licence.",
-     "link": {
-      "name": "The announcement",
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
-     }
-    },
-    {
-     "id": "tensorflow-maintenance",
-     "title": "Google is limiting future TensorFlow work to security fixes, critical bugs and dependency updates.",
-     "summary": "It points people building generative AI to Keras 3, JAX and TorchTPU instead.",
-     "score": 36,
-     "heat": "HN 24 points, newly posted; Google's own blog",
-     "tags": [
-      "AI",
-      "Google"
-     ],
-     "unverified": false,
-     "detail": [
-      "The change came with the release of TensorFlow 2.22, announced on 9 December, which adds support for Python 3.14.",
-      "Google also encourages users of TensorFlow Lite to move to LiteRT."
-     ],
-     "sources": [
-      {
-       "name": "Google Developers Blog",
-       "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
-      },
-      {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50860741"
-      }
-     ],
-     "about": "TensorFlow is Google's machine learning library and was once the most widely used one.",
-     "link": {
-      "name": "Google's post",
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+      "name": "Ptolemy code",
+      "url": "https://github.com/dadanobel/ptolemy"
      }
     }
    ]
@@ -460,178 +398,220 @@
   {
    "id": "geo",
    "title": "Geopolitics",
-   "blurb": "No US shutdown, a deadly attack in Milwaukee and a rare cyclone in the Maldives.",
    "stories": [
     {
-     "id": "us-shutdown-averted",
-     "title": "The US Senate passed a funding bill 82 to 14 on Friday night, about three hours before a government shutdown.",
-     "summary": "The bill goes to President Trump, who has indicated he will sign it. It funds most of the government to 19 March.",
-     "score": 85,
-     "heat": "NPR, ABC, The Hill, Fox and others; top Ground News briefing",
+     "id": "serbia-explosives-factory-blast",
+     "title": "A blast at an explosives factory near Belgrade killed at least 11 people and injured nearly 1,800.",
+     "summary": "The cause is unknown. Serbia's acting defence minister has not ruled out sabotage.",
+     "score": 84,
+     "heat": "BBC, Washington Post, ABC, Al Jazeera and others; toll still moving",
      "tags": [
-      "US",
-      "Congress"
+      "Serbia",
+      "Disaster"
      ],
      "unverified": false,
      "detail": [
-      "The House had passed the same bill 344 to 74 on Wednesday, according to ABC. The Hill gives the House count as 344 to 77.",
-      "The bill gives a full year of money to the Department of Veterans Affairs, military construction and the legislative branch. Other agencies are funded until 19 March 2027.",
-      "Senator Rick Scott of Florida delayed the vote by demanding one on permanent daylight saving time, then dropped the objection.",
-      "Majority Leader John Thune gave up on a larger year-end package on Thursday. Democrats take control of the Senate on 3 January."
+      "The explosion at the Prva Iskra factory in Baric happened at 03:14 local time on Saturday 12 December. Scientists recorded more than 10 detonations in 15 minutes, and nearby people were evacuated.",
+      "Officials gave the toll as at least 11 dead and 1,772 injured. A state of emergency was declared and three days of national mourning start on 13 December.",
+      "The factory's director described a first explosion in a drying building. An investigation is under way."
      ],
      "sources": [
       {
-       "name": "ABC News",
-       "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+       "name": "Yahoo (BBC copy)",
+       "url": "https://www.yahoo.com/news/world/articles/blast-serbia-explosives-factory-kills-181546560.html"
       },
       {
-       "name": "The Hill",
-       "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
       }
      ]
     },
     {
-     "id": "milwaukee-islamic-centre-shooting",
-     "title": "A 19-year-old gunman killed one person and wounded another at an Islamic centre in Milwaukee, and later died.",
-     "summary": "The city's police chief called Friday's shooting a targeted attack on the Muslim community.",
-     "score": 82,
-     "heat": "AP, Reuters, ABC, Al Jazeera and Indian papers; new on Friday",
+     "id": "israel-rival-rallies-eisenkot",
+     "title": "Supporters and opponents of Israel's new prime minister Gadi Eisenkot held rival rallies in Tel Aviv, and police used water cannon.",
+     "summary": "Former prime minister Benjamin Netanyahu urged his supporters out. Police arrested protesters who blocked a main highway.",
+     "score": 76,
+     "heat": "Al Jazeera, Times of Israel, AFP",
      "tags": [
-      "US",
-      "hate crime"
+      "Israel"
      ],
      "unverified": false,
      "detail": [
-      "Police chief Jeffrey Norman said the attacker wore body armour with a swastika. An armed person at the centre shot the attacker, who died in hospital.",
-      "AP reports that the attack came during Friday prayers. A mosque board member said more than 200 people usually attend.",
-      "The Council on American-Islamic Relations said coordinated bomb threats and emails had targeted more than 100 mosques and Islamic schools during the week."
+      "Thousands rallied on Saturday 12 December, Eisenkot's second full day in office. His minority government needs outside support to survive.",
+      "Protesters blocked the Ayalon highway for hours and the far-right former minister Itamar Ben-Gvir joined them. Al Jazeera reports 24 arrests and the Times of Israel 30, with five officers hurt.",
+      "AFP reported chants of 'Death to Arabs'. The new national security minister, Yair Golan, called such chants a red line. Netanyahu said he was proud of the protest and that it was only the start."
      ],
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+       "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+      },
+      {
+       "name": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-13-2026"
       }
      ]
     },
     {
-     "id": "cyclone-kaani-maldives",
-     "title": "Cyclone Kaani flooded parts of the Maldives, and the president declared a national disaster.",
-     "summary": "About 5,000 people were moved to safety before it hit. Officials reported no immediate deaths.",
-     "score": 66,
-     "heat": "AFP, France 24, Gulf News and Indian outlets",
+     "id": "vance-globalism-over-g20",
+     "title": "US Vice President JD Vance told corporate chief executives that the era of globalism is over, a day before the G20 gathering near Miami.",
+     "summary": "He urged companies to share gains with workers and give them stock, warning that the alternative is socialism.",
+     "score": 72,
+     "heat": "CNBC, PBS, US News, AFP and others",
      "tags": [
-      "weather",
-      "Maldives"
+      "US",
+      "G20"
      ],
      "unverified": false,
      "detail": [
-      "The cyclone made landfall shortly after midnight with winds of up to 128 km an hour, according to AFP. It flooded islands across the central atolls.",
-      "Gulf News calls it the first cyclone to hit the Maldives in nearly 150 years. Eleven international flights were reported diverted.",
-      "The weather service lowered its red warning as the storm moved away on Friday."
+      "Vance spoke on Saturday 12 December to a Business Roundtable meeting of Fortune 100 chief executives at Trump National Doral. He said President Trump had won the argument on immigration and compared him to Ronald Reagan.",
+      "CNBC places the speech after Republican losses in last month's midterm elections and amid talk of a Vance presidential run in 2028.",
+      "The G20 leaders' summit hosted by President Trump follows at the same resort. Trump says Russia's President Putin will take part by video."
      ],
      "sources": [
       {
-       "name": "France 24 (AFP)",
-       "url": "https://www.france24.com/en/live-news/20261211-rare-twin-cyclone-phenomenon-batters-maldives"
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/12/era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20.html"
       },
       {
-       "name": "Gulf News",
-       "url": "https://gulfnews.com/world/asia/first-cyclone-in-nearly-150-years-hits-maldives-national-state-of-disaster-declared-1.500779576"
+       "name": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-13-2026"
       }
      ]
     },
     {
-     "id": "south-korea-chief-justice-impeached",
-     "title": "South Korea's parliament voted 169 to 4 to impeach Chief Justice Cho Hee-dae.",
-     "summary": "The Constitutional Court will now decide the case, and its judges meet on Monday.",
+     "id": "germany-anti-afd-protests",
+     "title": "Tens of thousands protested across Germany against the far-right AfD after it took power in the state of Saxony-Anhalt.",
+     "summary": "Organisers counted 130,000 people in more than 40 cities.",
+     "score": 70,
+     "heat": "Al Jazeera and international wires",
+     "tags": [
+      "Germany",
+      "Elections"
+     ],
+     "unverified": false,
+     "detail": [
+      "Police counted more than 20,000 people in Hamburg and 8,000 in Berlin on Saturday 12 December.",
+      "The AfD's Ulrich Siegmund won a second round of voting on 8 December and became premier of Saxony-Anhalt, the first far-right state premier since the Nazi era. He has pledged a 'deportation offensive'.",
+      "The campaign group Campact wants Chancellor Friedrich Merz's government to seek a ban on the party. Merz is sceptical."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+      }
+     ],
+     "about": "The AfD, Alternative for Germany, is a party that Germany's domestic intelligence service has classified as right-wing extremist, a label under court challenge."
+    },
+    {
+     "id": "milwaukee-islamic-centre-attack-details",
+     "title": "The gunman who attacked a Milwaukee Islamic centre was shot dead by an armed bystander, and police call it a targeted attack on Muslims.",
+     "summary": "One man was killed and another wounded on Friday. The shooting was streamed live on the platform Kick.",
      "score": 64,
-     "heat": "AFP, Korea Herald and SBS",
+     "heat": "ABC News, Al Jazeera and others; follow-up to Friday's attack",
      "tags": [
-      "South Korea",
-      "courts"
+      "US",
+      "Hate crime"
      ],
      "unverified": false,
      "detail": [
-      "The vote was on 10 December. SBS says it is the first impeachment trial of a Supreme Court chief justice in the country's constitutional history.",
-      "The Constitutional Court has already named the judge in charge of the case."
+      "The attack happened around 1:15 pm on 11 December as worshippers gathered. Sources named the suspect to ABC News as Kaiden Fitterer, 19.",
+      "Police Chief Jeffrey Norman said a document the suspect posted referred to neo-Nazi ideas. The FBI is assisting, and Kick says it removed the video. New York police added patrols at mosques."
      ],
      "sources": [
       {
-       "name": "SBS Korea",
-       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889600"
+       "name": "ABC News",
+       "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
       },
       {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger"
       }
      ]
     },
     {
-     "id": "uk-bans-eritrean-nationals",
-     "title": "Britain has banned Eritrean nationals from entering the country.",
-     "summary": "Home Secretary Shabana Mahmood acted after Eritrea refused to take back failed asylum seekers.",
-     "score": 55,
-     "heat": "BBC and CNN, as listed by Wikipedia",
+     "id": "trump-saudi-nuclear-deal-israel-condition",
+     "title": "President Trump is holding back a civilian nuclear deal with Saudi Arabia until it opens relations with Israel, the Wall Street Journal reports.",
+     "summary": "Saudi Arabia has refused normalisation without a path to a Palestinian state, which Israel's new prime minister opposes.",
+     "score": 58,
+     "heat": "WSJ report, carried by about 60 articles on Ground News",
      "tags": [
-      "UK",
-      "migration"
+      "US",
+      "Saudi Arabia",
+      "Israel"
      ],
-     "unverified": false,
+     "unverified": true,
      "detail": [
-      "The ban was announced on 10 December. Phoenix read only the Wikipedia entry that cites the BBC and CNN, not their reports."
+      "The 30-year agreement was signed in July by US Energy Secretary Chris Wright and covers two reactors with 2,200 megawatts of capacity.",
+      "An exchange of diplomatic notes expected as early as this week has been halted, according to the report as summarised by Ground News. The Journal article itself was not read."
      ],
      "sources": [
       {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
+       "name": "Ground News briefing",
+       "url": "https://ground.news/daily-briefing"
       }
      ]
     },
     {
-     "id": "canada-foreign-intelligence-service",
-     "title": "Canada will set up its first foreign intelligence service, Prime Minister Mark Carney announced.",
-     "summary": "The announcement came on 10 December.",
-     "score": 50,
-     "heat": "AFP, as listed by Wikipedia",
+     "id": "jacky-liang-rallies",
+     "title": "People rallied in more than 100 places across the US for Jacky Liang, a Chinese immigrant who died after a New York subway attack.",
+     "summary": "Three young suspects are in custody. A fundraiser for the family has passed $12 million.",
+     "score": 54,
+     "heat": "Al Jazeera, Washington Post; thousands attended",
      "tags": [
-      "Canada"
+      "US"
      ],
      "unverified": false,
      "detail": [
-      "Phoenix read only the Wikipedia entry that cites AFP. It gives no budget or start date."
+      "Liang, 42, was attacked in a subway station on 25 November and died on 4 December. The oldest suspect, 17, is charged with murder and is due in court on Monday.",
+      "President Trump granted emergency visas to Liang's relatives, who have arrived in the US. The funeral is set for Friday in Brooklyn."
      ],
      "sources": [
       {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang"
       }
      ]
     },
     {
-     "id": "indonesia-new-vice-president",
-     "title": "Indonesia's People's Consultative Assembly elected Agriculture Minister Andi Amran Sulaiman as vice president.",
-     "summary": "The vote was held on Friday.",
+     "id": "rome-cost-of-living-protest-clashes",
+     "title": "Italian police used water cannon near the Colosseum as a march against living costs turned violent.",
+     "summary": "A union says tens of thousands marched against Prime Minister Giorgia Meloni's government.",
      "score": 46,
-     "heat": "AP and Indian outlets",
+     "heat": "Reuters via Al Jazeera, La Repubblica",
      "tags": [
-      "Indonesia"
+      "Italy"
      ],
      "unverified": false,
      "detail": [
-      "AP's report is listed in Wikipedia's record of the day, and Indian papers carried the news. Neither explains in the text read for this edition why the post was open."
+      "Police say masked demonstrators threw bottles and stones after leaving the agreed route. Organisers accuse police of attacking marchers without provocation.",
+      "La Repubblica reports eight officers injured, 22 demonstrators identified and at least two detained."
      ],
      "sources": [
       {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
-      },
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest"
+      }
+     ]
+    },
+    {
+     "id": "us-stopgap-signed-until-march",
+     "title": "President Trump signed the stopgap spending bill on Saturday, so the US government stays open into the new year.",
+     "summary": "The next funding deadline is in March.",
+     "score": 44,
+     "heat": "Al Jazeera and US outlets; follow-up to Friday's Senate vote",
+     "tags": [
+      "US",
+      "Budget"
+     ],
+     "unverified": false,
+     "detail": [
+      "The Senate passed the bill 82 to 14 after the House backed it 344 to 74. It gives veterans' affairs, military construction and Congress a full year of money and adds funds for navy shipbuilding and military cyber work."
+     ],
+     "sources": [
       {
-       "name": "Daily Jagran",
-       "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-12-2026-check-top-national-international-and-sports-news-here-10339576"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
       }
      ]
     }
@@ -640,615 +620,440 @@
   {
    "id": "krieg",
    "title": "Krieg",
-   "blurb": "Bus strikes and a truce offer in Ukraine, strikes on Gaza, and missiles aimed at Riyadh.",
    "stories": [
     {
-     "id": "zaporizhzhia-bus-strikes",
-     "title": "Russian strikes on two passenger vehicles in the Ukrainian city of Zaporizhzhia killed at least 25 people.",
-     "summary": "Ukraine's president called the attack on a city bus deliberate. It came hours before Russia agreed to holiday truces.",
-     "score": 93,
-     "heat": "AP, AFP, BBC, ABC, Kyiv Independent and Kyiv Post",
+     "id": "holiday-truces-and-prisoner-swap",
+     "title": "Russia and Ukraine are both signalling support for two short holiday ceasefires, and Trump says they agreed to swap 3,404 prisoners.",
+     "summary": "The pauses would run from 31 December to 2 January and from 6 to 8 January. A third, from 24 to 26 December, is still being discussed.",
+     "score": 88,
+     "heat": "AFP, Bangkok Post, Taipei Times and others; top war story for a second day",
      "tags": [
-      "Ukraine",
-      "Russia"
-     ],
-     "unverified": false,
-     "detail": [
-      "Regional head Mykhailo Semikin said a strike on a city bus on Friday killed 20 people. Another strike the same day hit a minibus and killed five, a figure later raised to six.",
-      "The toll differs between outlets. AP and AFP count 25 dead. Kyiv Post counts 26 dead and 33 wounded. An Australian ABC headline says 29, which its own article does not explain.",
-      "President Zelenskyy called the bus strike absolutely insane. The region declared Saturday a day of mourning.",
-      "The UN human rights mission in Kyiv counts at least 2,087 civilians killed in Ukraine from 1 June to 30 November, AP reports. Civilian casualties in that period were 76% higher than a year earlier."
-     ],
-     "sources": [
-      {
-       "name": "CP24 (AP)",
-       "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
-      },
-      {
-       "name": "Kyiv Post",
-       "url": "https://www.kyivpost.com/post/92766"
-      },
-      {
-       "name": "ABC Australia",
-       "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
-      }
-     ]
-    },
-    {
-     "id": "russia-ukraine-holiday-truces",
-     "title": "Trump says Putin has agreed to stop fighting in Ukraine from 31 December to 2 January and from 6 to 8 January.",
-     "summary": "Zelenskyy backs both truces and a third over Christmas, from 24 to 26 December, which the Kremlin did not mention.",
-     "score": 90,
-     "heat": "AP, AFP, Al Jazeera and global outlets; moving fast",
-     "tags": [
-      "Ukraine",
       "Russia",
-      "ceasefire"
-     ],
-     "unverified": false,
-     "detail": [
-      "Trump announced the agreement on social media on Friday. The Kremlin says the pause was Putin's idea, while Zelenskyy describes it as the US president's proposal.",
-      "Zelenskyy spoke with Trump for more than 50 minutes and then backed nine days of truce in all. Trump said both sides were weighing the Christmas dates.",
-      "Trump also announced a swap of 3,404 prisoners, 1,702 from each side. Zelenskyy called it the largest of the war."
-     ],
-     "sources": [
-      {
-       "name": "Kyiv Post",
-       "url": "https://www.kyivpost.com/post/92766"
-      },
-      {
-       "name": "CP24 (AP)",
-       "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
-      },
-      {
-       "name": "ABC Australia",
-       "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
-      }
-     ]
-    },
-    {
-     "id": "kyiv-car-bomb-sirchenko",
-     "title": "A car bomb in central Kyiv killed four people, including Ukrainian Brigadier General Serhii Sirchenko.",
-     "summary": "Ukraine's security service blames Russia. Prosecutors are treating it as terrorism.",
-     "score": 80,
-     "heat": "AP, BBC and ABC; Friday's news",
-     "tags": [
       "Ukraine"
      ],
      "unverified": false,
      "detail": [
-      "Sirchenko was deputy head of Ukraine's northern operational command. An unnamed law enforcement official identified the general to reporters.",
-      "Wikipedia's summary of the BBC report says three of the four dead were senior army officers. The reports read for this edition carry no Russian reply to the accusation."
+      "The Kremlin said President Putin proposed the New Year and Orthodox Christmas pauses, and Trump backed them. Zelenskyy called it a good opportunity to end the war and negotiate a lasting peace.",
+      "The talk of a truce follows a Russian strike on two buses in Zaporizhzhia on Friday that killed at least 25 civilians, according to the regional governor.",
+      "At his year-end news conference Putin said Russian forces would keep advancing. An earlier holiday truce in 2025 broke down within days."
      ],
      "sources": [
       {
-       "name": "CP24 (AP)",
-       "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
+       "name": "Taipei Times (AFP)",
+       "url": "https://taipeitimes.com/News/front/archives/2026/12/13/2003869368"
       },
       {
-       "name": "ABC Australia",
-       "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690"
-      },
-      {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
+       "name": "Bangkok Post",
+       "url": "https://bangkokpost.com/world/3371475/russia-hits-ukraine-buses-killing-25-as-putin-agrees-to-holiday-truce"
       }
      ]
     },
     {
-     "id": "gaza-strikes-eisenkot-first-day",
-     "title": "Israeli strikes killed 10 people in Gaza on Gadi Eisenkot's first full day as Israel's prime minister.",
-     "summary": "Gaza's civil defence says a six-year-old girl was among the dead. Israel says it carried out three strikes on militants.",
+     "id": "gaza-strikes-12-december",
+     "title": "Israeli attacks in Gaza killed at least nine people on Saturday, including a pregnant woman and her husband.",
+     "summary": "Doctors delivered the woman's baby by emergency caesarean, and the baby is in critical condition.",
      "score": 78,
-     "heat": "AFP, Al Jazeera, Arab News",
+     "heat": "Al Jazeera, Times of Israel, The National, AFP",
      "tags": [
       "Gaza",
       "Israel"
      ],
      "unverified": false,
      "detail": [
-      "Gaza's civil defence agency, which works under Hamas, gave the toll and said hospitals had confirmed it. Wikipedia, citing Al Jazeera, gives eight dead and 18 injured.",
-      "Nasser hospital said a drone hit a tent in Al-Mawasi and killed the girl. The Israeli military said it was not aware of that incident but confirmed a strike on an operative in the area.",
-      "AFP counts more than 1,720 Palestinians killed since the ceasefire of October 2025, based on Gaza's health ministry. Israel says seven soldiers and one contractor have been killed in that time."
-     ],
-     "sources": [
-      {
-       "name": "Arab News (AFP)",
-       "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123"
-      },
-      {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
-      }
-     ]
-    },
-    {
-     "id": "houthi-missiles-riyadh",
-     "title": "Two Houthi ballistic missiles fired at Riyadh were shot down as fighting in Yemen grew.",
-     "summary": "The Saudi-led coalition also downed two drones. The Houthis accuse it of hitting civilian areas in more than 100 air strikes.",
-     "score": 76,
-     "heat": "Al Jazeera live coverage on 12 December",
-     "tags": [
-      "Yemen",
-      "Saudi Arabia",
-      "Houthis"
-     ],
-     "unverified": false,
-     "detail": [
-      "Pressure is growing on the besieged city of Taiz, Al Jazeera reports. Yemen's government says its side has held off Houthi assaults on several fronts.",
-      "Houthi health officials said a strike on an oil company in Sanaa killed seven people and wounded 13. The coalition denied Houthi claims that it hit a veterinary faculty at Sanaa University.",
-      "Most strike and casualty figures come from one side or the other."
+      "The couple were killed in raids on tents in al-Mawasi, according to the Palestinian news agency Wafa. The count of nine since dawn comes from medical sources in Gaza.",
+      "Gaza's health ministry says 1,763 Palestinians have been killed and 6,385 wounded since the ceasefire took effect in October 2025.",
+      "Israeli Army Radio reported that Prime Minister Eisenkot told the military to continue targeted killings without referring back to political leaders. Hamas blamed the new government's escalation on the Board of Peace."
      ],
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+       "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+      }
+     ]
+    },
+    {
+     "id": "yemen-strikes-saada-sanaa",
+     "title": "Houthi authorities say Saudi strikes killed at least 72 people across Yemen in a day, as Saudi Arabia reports shooting down missiles aimed at Riyadh.",
+     "summary": "The death tolls come from Houthi-run bodies and have not been independently checked.",
+     "score": 76,
+     "heat": "AFP, Al Jazeera, The New Arab, Dawn",
+     "tags": [
+      "Yemen",
+      "Saudi Arabia"
+     ],
+     "unverified": true,
+     "detail": [
+      "Houthi news agency Saba said 55 people were killed and 27 injured in strikes on a security facility in Saada on Friday. An AFP journalist heard an explosion in Sanaa on Saturday.",
+      "The Saudi-led coalition said it intercepted ballistic missiles and drones aimed at Riyadh after the Houthis told people to leave its financial district and Jeddah port."
+     ],
+     "sources": [
+      {
+       "name": "The New Arab",
+       "url": "https://www.newarab.com/news/explosion-heard-sanaa-houthis-report-saudi-strike"
       },
       {
-       "name": "Al Jazeera, 10 December",
+       "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
       }
      ]
     },
     {
-     "id": "oil-falls-iran-war-hopes",
-     "title": "Brent crude fell to about $84 a barrel on Friday, its lowest since August, on hopes that the Iran war will not flare up again.",
-     "summary": "OilPrice.com credits Netanyahu's removal as Israel's leader and the US House vote to limit the war.",
-     "score": 72,
-     "heat": "OilPrice.com, the Guardian, CNBC and Dawn",
+     "id": "iran-says-air-defences-rebuilt",
+     "title": "Iran says it has rebuilt the air defences that US and Israeli attacks destroyed, while the US says its blockade has cut off Iran's oil exports to China.",
+     "summary": "Both statements are claims by one side in the war.",
+     "score": 70,
+     "heat": "Al Jazeera live blog, 13 December",
      "tags": [
       "Iran",
-      "oil"
-     ],
-     "unverified": false,
-     "detail": [
-      "OilPrice.com puts the fall at 7%. The Guardian reported a smaller drop of nearly 5%, to $85.62, at another time of day.",
-      "The International Energy Agency cut its forecast of the 2027 oil surplus from 3.8 million to 2.5 million barrels a day. Shipping through the Strait of Hormuz is still at risk."
-     ],
-     "sources": [
-      {
-       "name": "OilPrice.com",
-       "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
-      },
-      {
-       "name": "UNISHKA digest",
-       "url": "https://unishka.substack.com/p/iran-nuclear-talks-stall-as-tehran"
-      }
-     ]
-    },
-    {
-     "id": "grossi-iran-war-waste",
-     "title": "The UN's nuclear watchdog chief called the war on Iran a waste of time and a mistake.",
-     "summary": "Rafael Grossi says it has had no meaningful impact on Iran's nuclear programme, and that diplomacy is stalled.",
-     "score": 64,
-     "heat": "New York Times, carried by Dawn and Israel National News",
-     "tags": [
-      "Iran",
-      "nuclear"
-     ],
-     "unverified": false,
-     "detail": [
-      "Grossi also said a deal would be very hard to reach unless inspectors get back in and Iran's nuclear material is accounted for, according to search results for the interview.",
-      "Iran International reports that talks on removing nuclear material from Iran have stalled. Axios reports that Trump expects no major decisions on Iran before January."
-     ],
-     "sources": [
-      {
-       "name": "Israel National News",
-       "url": "https://israelnationalnews.com/flashes/700135"
-      },
-      {
-       "name": "UNISHKA digest",
-       "url": "https://unishka.substack.com/p/iran-nuclear-talks-stall-as-tehran"
-      }
-     ],
-     "about": "Rafael Grossi heads the International Atomic Energy Agency, the UN body that inspects nuclear sites."
-    },
-    {
-     "id": "pakistan-afghanistan-strikes",
-     "title": "Pakistan told a visiting US official that 25 militant groups operate from Afghanistan, days after the two countries traded strikes.",
-     "summary": "The strikes followed an attack on Pakistan's Reko Diq mine project in which militants killed eight hostages.",
-     "score": 62,
-     "heat": "AP, Bloomberg; continuing",
-     "tags": [
-      "Pakistan",
-      "Afghanistan"
-     ],
-     "unverified": false,
-     "detail": [
-      "Interior Minister Mohsin Naqvi gave the figure to US Under Secretary of State Allison Hooker on Friday.",
-      "The hostages killed at the mine were five Pakistanis, two South Africans and an Australian, AP reports. The Balochistan Liberation Front claimed the attack. Pakistan accused Kabul and India's spy agency, and both denied it.",
-      "AP reports that a Pakistani air strike in Afghanistan's Nimroz province killed more than three dozen alleged militants. An Afghan police official said it killed three officers.",
-      "Afghanistan says its own strikes killed or wounded 24 Pakistani officers. Pakistan disputes this."
-     ],
-     "sources": [
-      {
-       "name": "WSLS (AP)",
-       "url": "https://www.wsls.com/news/world/2026/12/11/pakistan-warns-us-of-threat-from-25-militant-groups-operating-from-afghanistan/"
-      },
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack"
-      }
-     ]
-    },
-    {
-     "id": "somalia-baidoa-aircraft-crash",
-     "title": "A Somali military aircraft crashed on its way back from Baidoa, killing all 13 people on board.",
-     "summary": "The army is fighting a former regional leader's forces for control of the city.",
-     "score": 57,
-     "heat": "Al Jazeera and Reuters; Friday's crash",
-     "tags": [
-      "Somalia"
-     ],
-     "unverified": false,
-     "detail": [
-      "The Defence Ministry said the aircraft had delivered supplies to Baidoa and was returning to Mogadishu. It gave no cause.",
-      "The army is fighting forces loyal to Abdiaziz Hassan Mohamed Laftagareen, the former leader of South West State. Al Jazeera reports at least 40 dead in the clashes. Military and medical sources say up to 100 since Sunday."
-     ],
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
-      }
-     ]
-    },
-    {
-     "id": "irgc-tankers-hormuz",
-     "title": "Iran's Revolutionary Guards say two tankers they call rogue exploded in the Strait of Hormuz.",
-     "summary": "Phoenix found no independent confirmation and no details of casualties.",
-     "score": 52,
-     "heat": "Al Jazeera live blog headline, 11 December",
-     "tags": [
-      "Iran",
-      "shipping"
+      "US"
      ],
      "unverified": true,
      "detail": [
-      "The Guards made the claim on social media. Only the headline of Al Jazeera's report could be read for this edition."
+      "A senior Iranian commander, Alireza Elhami, said the destroyed systems have been replaced.",
+      "US Treasury Secretary Scott Bessent said the blockade of Iranian ports has effectively stopped oil exports to China. Iran is closing schools and offices in places to save energy."
      ],
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
       }
      ]
     },
     {
-     "id": "sudan-west-kordofan-raids",
-     "title": "Sudan's army says its special forces killed several commanders of the rival RSF in West Kordofan.",
-     "summary": "It gave no names, dates or death toll, and says a larger operation is coming.",
-     "score": 42,
-     "heat": "Anadolu via Middle East Monitor; army statement only",
+     "id": "hormuz-indian-crewed-tanker-hit",
+     "title": "A tanker with 19 Indian sailors was hit by an unidentified projectile in the Strait of Hormuz, and all of them are safe.",
+     "summary": "Nobody has been named as the attacker. Traffic through the strait is a small fraction of its old level.",
+     "score": 72,
+     "heat": "Deccan Herald and other Indian outlets; India's shipping minister confirmed the crew are safe",
+     "tags": [
+      "Iran",
+      "Shipping"
+     ],
+     "unverified": false,
+     "detail": [
+      "India's Shipping Minister Sarbananda Sonowal said the Marshall Islands-flagged MT Captain Leon was struck while passing through the strait and that no one on board was hurt.",
+      "An open-source brief counted 2 transits on 6 December against about 85 a day before the crisis. Iran's Mehr News also claims a supertanker caught fire after hitting a sea mine, which no maritime authority has confirmed.",
+      "Brent crude settled at $84.77 on Friday, down 6% on the day, according to the same brief."
+     ],
+     "sources": [
+      {
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/india/oil-tanker-with-19-indian-crew-attacked-in-strait-of-hormuz-sarbananda-sonowal-4252157"
+      },
+      {
+       "name": "Straits Daily Brief",
+       "url": "https://straits.live/briefs/2026-12-13"
+      }
+     ]
+    },
+    {
+     "id": "aden-coastguard-drone-attack",
+     "title": "An attack on the coastguard headquarters in Aden, the Yemeni government's base, killed at least four people.",
+     "summary": "Government officials blame the Houthis, who had not responded.",
+     "score": 54,
+     "heat": "Al Jazeera, AFP",
+     "tags": [
+      "Yemen"
+     ],
+     "unverified": false,
+     "detail": [
+      "The attack on Saturday 12 December hit the headquarters in the al-Tawahi district. Three people were injured and two reported missing.",
+      "A military spokesman said three suicide drones were used, while Yemeni media reported three missiles. The information minister called it a threat to shipping security."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-says-it-hit-novgorod-plant",
+     "title": "Ukraine says it struck a plant in Russia's Veliky Novgorod overnight on 11 to 12 December.",
+     "summary": "The claim comes from the Ukrainian side and Russian confirmation was not found.",
+     "score": 36,
+     "heat": "Reported in war live blogs",
+     "tags": [
+      "Ukraine",
+      "Russia"
+     ],
+     "unverified": true,
+     "detail": [
+      "Ukraine named the OKB-Planeta plant as the target. No independent damage assessment was found for this edition."
+     ],
+     "sources": [
+      {
+       "name": "Iran war live digest (Byteseu)",
+       "url": "https://www.byteseu.com/2584536/"
+      }
+     ],
+     "about": "OKB-Planeta is described as a Russian maker of electronic components."
+    },
+    {
+     "id": "sudan-fighting-north-kordofan",
+     "title": "Sudan's army is pressing the rival RSF forces in North Kordofan, and a weapons embargo plan at the UN remains stuck.",
+     "summary": "The army chief has rejected a peace agreement with the RSF.",
+     "score": 34,
+     "heat": "Mada Masr, CFR tracker; little international coverage today",
      "tags": [
       "Sudan"
      ],
      "unverified": true,
      "detail": [
-      "The statement on Friday counted 28 operations around al-Fula, al-Nuhud and al-Muglad. It told people in 13 localities to stay away from RSF positions.",
-      "The war began in April 2023. The UN estimates that it has killed tens of thousands and displaced about 13 million people."
+      "Mada Masr reports that fighting flared again this week in the remaining RSF pockets of North Kordofan. The Council on Foreign Relations tracker lists an RSF raid on South Kordofan villages on 8 December that killed at least 14 people.",
+      "Diplomats disagree on how to limit the flow of weapons into the war."
      ],
      "sources": [
       {
-       "name": "Middle East Monitor",
-       "url": "https://middleeastmonitor.com/20261211-sudanese-army-says-rsf-commanders-killed-in-west-kordofan-operations"
+       "name": "Mada Masr",
+       "url": "https://www.madamasr.com/en/2026/12/11/news/u/scaled-back-un-arms-embargo-still-stalls-sudan-folded-into-us-defense-bill-petroleum-minister-out-in-govt-reshuffle-after-leading-china-fuel-push-zalingei-prison-break-underlines-rsf-political-woes/"
+      },
+      {
+       "name": "CFR",
+       "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
       }
      ],
-     "about": "The RSF, or Rapid Support Forces, is the paramilitary force fighting Sudan's army for control of the country."
+     "about": "The Rapid Support Forces, or RSF, are a paramilitary force that has fought Sudan's army since April 2023."
     }
    ]
   },
   {
    "id": "india",
    "title": "India",
-   "blurb": "Modi in Canada, Kerala against delimitation, and the Ganges treaty's last day.",
    "stories": [
     {
-     "id": "modi-toronto-visit",
-     "title": "Prime Minister Modi told a stadium rally in Toronto that the India-Canada trade deal is taking its final shape.",
-     "summary": "He is due to meet Prime Minister Mark Carney, who skipped the rally, in Ottawa today.",
-     "score": 86,
-     "heat": "CBC, CTV, Al Jazeera and all Indian papers; Ground News 11 sources, 82% right-leaning",
+     "id": "canada-india-trade-pact-concluded",
+     "title": "India and Canada say they have finished negotiating a trade pact that cuts or removes tariffs on more than 95% of trade.",
+     "summary": "Signing is expected next year, when Canadian Prime Minister Mark Carney visits India.",
+     "score": 88,
+     "heat": "78 sources on Ground News; CBC, Bloomberg, The Tribune, AFP",
      "tags": [
-      "Modi",
+      "Trade",
       "Canada",
-      "trade"
+      "Modi"
      ],
      "unverified": false,
      "detail": [
-      "The rally was at the Rogers Centre on Friday. Reports speak of thousands to tens of thousands of people.",
-      "It is the first bilateral visit to Canada by an Indian prime minister in more than a decade. The two governments want trade to pass $70 billion by 2030.",
-      "Pro-Khalistan protesters stood outside with posters of Hardeep Singh Nijjar, a Sikh activist killed in British Columbia in 2023. They want accountability before trade. India has repeatedly denied involvement.",
-      "Carney called the rally a personal event for India's leader."
+      "Prime Minister Modi and Carney announced the result in Ottawa on 12 December and also agreed to widen strategic and defence ties.",
+      "The two sides are aiming for $70 billion of trade by 2030. A Canadian minister said the text still needs legal checking before it goes to Parliament."
      ],
      "sources": [
       {
-       "name": "CBC",
-       "url": "https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812"
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/world/modi-carney-talks-india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset"
       },
       {
-       "name": "Hindustan Times brief",
-       "url": "https://kiosknews.app/article/1de5cfdcd04ff2f5"
+       "name": "Ground News",
+       "url": "https://ground.news/article/canada-india-announce-trade-deal-to-reduce-or-eliminate-nearly-all-tariffs"
       }
      ]
     },
     {
-     "id": "gukesh-loses-world-title",
-     "title": "D. Gukesh lost the world chess title to Uzbekistan's Javokhir Sindarov, 7.5 to 5.5.",
-     "summary": "Sindarov, 21, needed half a point and got it by drawing game 13 in Geneva on Thursday.",
-     "score": 84,
-     "heat": "ESPN, Times of India and wide coverage",
+     "id": "president-assents-delimitation-laws",
+     "title": "President Droupadi Murmu signed the constitutional amendment that links women's reservation to a new drawing of parliamentary seats.",
+     "summary": "It clears the way for a Delimitation Commission and a much larger Lok Sabha.",
+     "score": 78,
+     "heat": "Business Today, Outlook, Dainik Jagran and others",
      "tags": [
-      "chess",
-      "sport"
+      "Politics",
+      "Delimitation"
      ],
      "unverified": false,
      "detail": [
-      "Sindarov is the 19th undisputed world champion and the first from Uzbekistan. ESPN notes that Sindarov won the FIDE World Cup in Goa at the end of 2025.",
-      "Gukesh pressed in the middlegame and endgame of game 13 but made no progress. Gukesh's first win of the match came in game 11 on 7 December."
+      "Assent came on 12 December, along with the Delimitation (Second) Bill and a bill for the union territories. Fourteen states had ratified the amendment, and Kerala became the first to reject it.",
+      "Reports say the Lok Sabha could grow from 543 seats to between 824 and 850. Reports also differ on the amendment's official number."
      ],
      "sources": [
       {
-       "name": "ESPN",
-       "url": "https://www.espn.com/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates"
+       "name": "Business Today",
+       "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12"
+      }
+     ],
+     "about": "Delimitation is the redrawing of constituencies, which also decides how many seats each state gets."
+    },
+    {
+     "id": "abhishek-banerjee-convoy-attacked",
+     "title": "A crowd threw bricks and stones at the convoy of Trinamool Congress MP Abhishek Banerjee near Kolkata.",
+     "summary": "Banerjee was not hurt. His party blames the BJP, and who was responsible has not been established.",
+     "score": 76,
+     "heat": "The Tribune, Scroll, Deccan Herald, ETV Bharat",
+     "tags": [
+      "West Bengal",
+      "Politics"
+     ],
+     "unverified": false,
+     "detail": [
+      "The attack happened in Joka on 12 December as Banerjee travelled to a police office for questioning in an alleged corruption case.",
+      "Police opened a case against 25 to 30 unidentified people, and Banerjee filed a complaint. Protesters allege that a vehicle in the convoy hit and seriously injured a woman."
+     ],
+     "sources": [
+      {
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/india/abhishek-banerjees-convoy-attacked-in-kolkata-tmc-accuses-bjp/"
+      },
+      {
+       "name": "Scroll",
+       "url": "https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans"
       }
      ]
     },
     {
-     "id": "kerala-rejects-delimitation-bill",
-     "title": "Kerala became the first state to reject the constitutional amendment that would redraw India's parliamentary seats.",
-     "summary": "The bill needs approval from at least half the state assemblies. Congress has announced a nationwide protest.",
-     "score": 80,
-     "heat": "Statesman, ETV Bharat, Oneindia and others; state votes now under way",
-     "tags": [
-      "delimitation",
-      "Parliament",
-      "Kerala"
-     ],
-     "unverified": false,
-     "detail": [
-      "The Kerala Assembly passed its resolution on 10 December. The ruling UDF and the opposition LDF voted together, and the three BJP members opposed it. Goa's Assembly has ratified the bill.",
-      "The Lok Sabha passed the Constitution (132nd Amendment) Bill on 1 December and the Rajya Sabha on 3 December. It links new constituencies to reserved seats for women.",
-      "Opponents say southern states would lose weight. CPM general secretary M.A. Baby said Kerala could gain 10 seats while Uttar Pradesh gains about 40."
-     ],
-     "sources": [
-      {
-       "name": "The Statesman",
-       "url": "https://www.thestatesman.com/india/kerala-udf-ldf-bury-differences-in-assembly-to-oppose-delimitation-bill-1503672899.html"
-      },
-      {
-       "name": "ETV Bharat",
-       "url": "https://www.etvbharat.com/en/bharat/keralam-becomes-first-state-to-reject-centres-delimitation-amendment-udf-and-ldf-unite-enn26121005376"
-      },
-      {
-       "name": "Indian Opinion digest",
-       "url": "https://indianopinion.org/today-in-india-12-december-2026"
-      }
-     ],
-     "about": "Delimitation is the redrawing of constituency boundaries and the sharing out of seats among states by population."
-    },
-    {
-     "id": "reliance-kg-basin-settlement",
-     "title": "Reliance will pay the government 16,371 crore rupees to end the dispute over gas from the Krishna-Godavari basin.",
-     "summary": "The Supreme Court closed the case on Friday after mediation. BP's share of the claim is still being discussed.",
-     "score": 74,
-     "heat": "BusinessToday, Business Standard, Statesman, Hindu and others",
-     "tags": [
-      "Reliance",
-      "business",
-      "courts"
-     ],
-     "unverified": false,
-     "detail": [
-      "Reliance gave the figure in a regulatory filing, BusinessToday reports. Its lawyer Harish Salve had asked the court to keep the terms confidential.",
-      "The payment covers Reliance's 66.67% share of the KG-D6 block. The government will make no further claims against the company in the matter.",
-      "The government had said gas belonging to a neighbouring block moved into the one run by Reliance. Arbitrators ruled for Reliance and its partners in 2018."
-     ],
-     "sources": [
-      {
-       "name": "BusinessToday",
-       "url": "https://www.businesstoday.in/latest/corporate/story/reliance-and-centre-settle-kg-basin-gas-migration-case-for-rs16371-crore-572550-2026-12-11"
-      },
-      {
-       "name": "Business Standard",
-       "url": "https://www.business-standard.com/companies/news/reliance-industries-centre-settlement-krishna-godavari-basin-gas-dispute-126121100312_1.html"
-      }
-     ]
-    },
-    {
-     "id": "ganges-treaty-expires",
-     "title": "The Ganges water treaty between India and Bangladesh expires today with no reported replacement.",
-     "summary": "It has set how the two countries share the river since 1996.",
-     "score": 70,
-     "heat": "Dhaka Tribune, Outlook, National Herald and others; deadline day",
+     "id": "ganges-treaty-lapses-without-replacement",
+     "title": "The 30-year Ganges water treaty between India and Bangladesh expired on 12 December with no replacement announced.",
+     "summary": "Bangladesh had proposed a new pact days before the deadline.",
+     "score": 66,
+     "heat": "Indian and Bangladeshi outlets; second day after expiry",
      "tags": [
       "Bangladesh",
-      "water"
+      "Water"
      ],
      "unverified": false,
      "detail": [
-      "The treaty ran for 30 years and has no automatic extension. Bangladesh says it wrote to Delhi several times this year. India has said the treaty needs to be renegotiated.",
-      "An unnamed Indian official told The Print that water will keep flowing, but India will no longer be bound by the agreed shares.",
-      "Bangladesh worries most about the dry season of 2027."
+      "The treaty was signed in 1996 and set how the two countries shared the river's dry-season flow. Neither government had announced an extension."
      ],
      "sources": [
       {
-       "name": "Dhaka Tribune",
-       "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in"
-      },
-      {
-       "name": "Outlook India",
-       "url": "https://www.outlookindia.com/international/india-bangladesh-ganga-water-treaty-expiry-2026-farakka-barrage-water-sharing-dispute-december-12"
+       "name": "Dainik Jagran English",
+       "url": "https://english.dainikjagranmpcg.com/top-stories/december-13-news-top-india-and-world-news-events/article-51039"
       }
      ]
     },
     {
-     "id": "modi-visa-application-exposed",
-     "title": "India's IT ministry is checking claims that a diplomatic visa application by Prime Minister Modi was exposed in a foreign data leak.",
-     "summary": "An unnamed official says the leak came from another country's system, not from India. India has not confirmed that the document is real.",
-     "score": 68,
-     "heat": "DNA, Hindustan Times, Oneindia; linked to the passport leak on /tech/",
+     "id": "india-sri-lanka-first-odi-vizag",
+     "title": "India play Sri Lanka in the first one-day international in Visakhapatnam at 2 pm IST today.",
+     "summary": "A win would make India the first team with 100 one-day wins over a single opponent.",
+     "score": 60,
+     "heat": "BCCI, Cricinfo, ICC previews",
      "tags": [
-      "Modi",
-      "security"
-     ],
-     "unverified": true,
-     "detail": [
-      "Researcher Eaton Zveare published a blurred image of what appears to be an expired visa application with Modi's name and photo. The researcher did not say which country it came from.",
-      "It is part of a wider set of findings about six countries' immigration systems, which are covered on the tech board."
-     ],
-     "sources": [
-      {
-       "name": "DNA India",
-       "url": "https://www.dnaindia.com/india/report-pm-modi-s-visa-data-exposed-abroad-meity-examining-possible-breach-says-official-3225396"
-      },
-      {
-       "name": "Al Jazeera (AP)",
-       "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
-      },
-      {
-       "name": "Hindustan Times brief",
-       "url": "https://kiosknews.app/article/1de5cfdcd04ff2f5"
-      }
-     ]
-    },
-    {
-     "id": "nipah-no-new-cases",
-     "title": "Telangana reported no new Nipah cases for a second day after all 78 samples tested negative.",
-     "summary": "Confirmed cases stay at six. There are 699 people in quarantine.",
-     "score": 64,
-     "heat": "ANI, Deccan Chronicle, Telangana Today and others; easing",
-     "tags": [
-      "health",
-      "Telangana"
+      "Cricket"
      ],
      "unverified": false,
      "detail": [
-      "The state says every confirmed case is in Jagtial and Karimnagar districts. It denied social media claims of spread or deaths in Hyderabad.",
-      "Of those in quarantine, 447 are at home and 252 are in hospital isolation."
+      "The match opens a three-game series and was moved from Delhi at the request of the Delhi cricket association. Jasprit Bumrah returns, and previews say Shreyas Iyer has been left out."
      ],
      "sources": [
       {
-       "name": "ANI",
-       "url": "https://www.aninews.in/news/national/general-news/zero-new-cases-all-78-daily-tests-negative-telangana-tightens-nipah-containment-as-699-remain-under-quarantine20261212022324/"
+       "name": "Cricinfo",
+       "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/match-news"
       },
       {
-       "name": "Deccan Chronicle",
-       "url": "https://www.deccanchronicle.com/southern-states/telangana/no-new-nipah-cases-in-telangana-as-all-78-samples-test-negative-2013010"
+       "name": "BCCI",
+       "url": "https://www.bcci.tv/matches/a9cecd28-bc41-41bb-a0a8-e1b145cb8926/india-vs-sri-lanka"
       }
      ]
     },
     {
-     "id": "supreme-court-cyber-fraud-refunds",
-     "title": "The Supreme Court told banks to release frozen cyber-fraud money within 48 hours of a refund order.",
-     "summary": "Late payment will cost the bank 8% interest a year.",
-     "score": 58,
-     "heat": "Several Indian digests and business pages",
-     "tags": [
-      "courts",
-      "banks"
-     ],
-     "unverified": false,
-     "detail": [
-      "The order covers money frozen in cybercrime cases once a court or other authority orders its return.",
-      "A bank that cannot comply must write down its reasons and tell the account holder or the authority."
-     ],
-     "sources": [
-      {
-       "name": "Indian Opinion digest",
-       "url": "https://indianopinion.org/today-in-india-12-december-2026"
-      }
-     ]
-    },
-    {
-     "id": "lalu-calls-gandhis",
-     "title": "Lalu Prasad Yadav spoke to Sonia and Rahul Gandhi after three MPs from his party voted for the delimitation bill.",
-     "summary": "The leaders plan to meet in Delhi next week, RJD leaders say.",
+     "id": "khan-sir-road-accident",
+     "title": "The popular teacher Khan Sir was injured when his car hit a parked truck in Bihar, days after he asked a court for security.",
+     "summary": "Reports say he is stable and was moved for further treatment. Police are investigating.",
      "score": 54,
-     "heat": "Hindustan Times morning brief",
+     "heat": "Deccan Herald, Open, Asianet and others",
      "tags": [
-      "RJD",
-      "Congress",
       "Bihar"
      ],
      "unverified": false,
      "detail": [
-      "The three MPs backed the Constitution amendment and the linked delimitation law, which the Congress party opposes. The votes have strained the alliance between the two parties."
+      "The crash happened early on 10 December in Bhojpur district and injured four people in the vehicle, with Khan Sir hurt around the head and eye.",
+      "He had recently gone to the Patna High Court seeking protection over alleged threats to his life. No report found so far shows the crash was deliberate."
      ],
      "sources": [
       {
-       "name": "Hindustan Times brief",
-       "url": "https://kiosknews.app/article/1de5cfdcd04ff2f5"
-      }
-     ]
-    },
-    {
-     "id": "sensex-rebounds-friday",
-     "title": "The Sensex rose 0.91% to 84,605.19 on Friday, recovering Thursday's loss.",
-     "summary": "The Nifty gained 0.79% to 25,921.80, while most Asian markets fell.",
-     "score": 50,
-     "heat": "Market desks",
-     "tags": [
-      "markets"
-     ],
-     "unverified": false,
-     "detail": [
-      "On Thursday the Sensex had closed at 83,839.77 after the US rate rise.",
-      "Foreign exchange reserves fell by $802 million to $698.59 billion in the week to 4 December. Money put into equity mutual funds fell to a 42-month low in November."
-     ],
-     "sources": [
-      {
-       "name": "Flash Finance",
-       "url": "https://flashfinance.news/article/5075-india-business-brief-top-headlines-for-december-11-2026"
-      }
-     ]
-    },
-    {
-     "id": "vinesh-phogat-suspended",
-     "title": "The Wrestling Federation of India suspended Vinesh Phogat for six months.",
-     "summary": "Phogat has also complained about a delay in scheduling selection trials in Haryana.",
-     "score": 48,
-     "heat": "AFP, as listed by Wikipedia; Indian sports pages",
-     "tags": [
-      "wrestling",
-      "sport"
-     ],
-     "unverified": false,
-     "detail": [
-      "Phoenix read only a short listing that cites AFP, which gives no reason for the suspension. The complaint about the Haryana trials is from Careerindia's news list."
-     ],
-     "sources": [
-      {
-       "name": "Wikipedia current events",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026"
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/india/bihar/khan-sir-injured-in-road-accident-in-bihars-bhojpur-4249070"
       },
       {
-       "name": "Careerindia",
-       "url": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-12-2026-national-international-education-sport-070005.html"
+       "name": "Open",
+       "url": "https://openthemagazine.com/india/educator-khan-sir-injured-in-road-accident-in-bihar"
+      }
+     ],
+     "about": "Faisal Khan, known as Khan Sir, is a Patna teacher with a large YouTube following for exam coaching."
+    },
+    {
+     "id": "angelina-jolie-india-visit",
+     "title": "Angelina Jolie is visiting India for the first time in nearly 20 years, with stops in Varanasi and Mumbai.",
+     "summary": "No official purpose for the trip has been announced.",
+     "score": 48,
+     "heat": "India.com, Asianet, Pinkvilla, Dainik Jagran",
+     "tags": [
+      "Culture"
+     ],
+     "unverified": false,
+     "detail": [
+      "Jolie attended the Ganga Aarti and a temple in Varanasi on 10 December, then met Reliance Foundation chair Nita Ambani in Mumbai and visited Gandhi's former home, Mani Bhavan, on 12 December."
+     ],
+     "sources": [
+      {
+       "name": "India.com",
+       "url": "https://www.india.com/entertainment/angelina-jolie-in-mumbai-hollywood-actress-visit-to-mahatma-gandhi-former-residence-mani-bhavan-after-her-varanasi-trip-goes-viral-watch-video-8552639/"
       }
      ]
     },
     {
-     "id": "neet-format-decision",
-     "title": "The government will decide within 7 to 10 days whether the NEET-UG medical entrance exam moves to computers.",
-     "summary": "Education Minister Pralhad Joshi gave the timing on Friday.",
-     "score": 46,
-     "heat": "Indian news digests",
+     "id": "rajinikanth-76th-birthday",
+     "title": "Rajinikanth turned 76 on 12 December, with fan events across Tamil Nadu and a new poster for his film Dharman.",
+     "summary": "Kamal Haasan paid tribute, calling him a superhuman.",
+     "score": 44,
+     "heat": "The Tribune, Gulf News, Outlook, Pinkvilla",
      "tags": [
-      "education"
+      "Tamil cinema"
      ],
      "unverified": false,
      "detail": [
-      "About 22 lakh students take the exam, according to Times Now. The minister pointed to that number and to the many languages as the difficulties.",
-      "Safeguards were tightened after this year's paper leak."
+      "Fan groups held screenings, prayers and charity drives. His manager said he spent the day away from Chennai, as he does each year."
      ],
      "sources": [
       {
-       "name": "Indian Opinion digest",
-       "url": "https://indianopinion.org/today-in-india-12-december-2026"
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/entertainment/76-and-still-reigning-rajinikanth-gets-a-birthday-celebration-fit-for-a-superstar"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/entertainment/rajinikanth-turns-76-dharman-makers-unveil-special-birthday-poster-for-superstar-1.500780353"
+      }
+     ]
+    },
+    {
+     "id": "delhi-university-best-of-three-cuet",
+     "title": "Delhi University approved a new way of ranking applicants that uses a best-of-three score from the CUET entrance test.",
+     "summary": "It applies to admissions from the 2027-28 year.",
+     "score": 28,
+     "heat": "One daily digest",
+     "tags": [
+      "Education"
+     ],
+     "unverified": true,
+     "detail": [
+      "The university's Executive Council approved the formula. The only account read for this card is an AI-written digest, so check the university's own notice."
+     ],
+     "sources": [
+      {
+       "name": "Indian Opinion",
+       "url": "https://indianopinion.org/today-in-india-13-december-2026"
+      }
+     ],
+     "about": "CUET is the common entrance test used by India's central universities."
+    },
+    {
+     "id": "womens-test-south-africa-drawn",
+     "title": "India's women drew their Test match against South Africa in Gqeberha.",
+     "summary": "The result closed the match without a winner.",
+     "score": 24,
+     "heat": "Daily digests",
+     "tags": [
+      "Cricket"
+     ],
+     "unverified": true,
+     "detail": [
+      "The draw was reported on 13 December. Score details were not in the accounts read for this edition."
+     ],
+     "sources": [
+      {
+       "name": "Indian Opinion",
+       "url": "https://indianopinion.org/today-in-india-13-december-2026"
       }
      ]
     }
@@ -1257,250 +1062,214 @@
   {
    "id": "cinema",
    "title": "Cinema",
-   "blurb": "Love & War's trailer numbers, Cameron's new studio home and the Doomsday countdown.",
    "stories": [
     {
-     "id": "love-and-war-100-million",
-     "title": "The trailer for Love & War passed 100 million views in 24 hours, its makers say.",
-     "summary": "Sanjay Leela Bhansali's film stars Ranbir Kapoor, Alia Bhatt and Vicky Kaushal and opens on 21 January 2027.",
-     "score": 84,
-     "heat": "All Hindi trade outlets; biggest Hindi trailer of the week",
+     "id": "doomsday-presales-400-million",
+     "title": "Avengers: Doomsday has passed $400 million in worldwide advance ticket sales, five days before release.",
+     "summary": "It opens on 18 December, the same day as Dune: Part Three, and a day earlier in India.",
+     "score": 86,
+     "heat": "Koimoi, Deadline and trade press; still rising",
+     "tags": [
+      "Hollywood",
+      "Box office"
+     ],
+     "unverified": false,
+     "detail": [
+      "The film opens in China on 15 December, in India on 17 December and elsewhere on 18 December. Indian advance sales were reported at about 133 crore rupees net, and other counts that use gross figures are higher.",
+      "Analysts say the two films together could beat the North American record of $437.4 million for a single weekend."
+     ],
+     "sources": [
+      {
+       "name": "Koimoi",
+       "url": "https://koimoi.com/box-office/avengers-doomsday-box-office-global-pre-sales-cross-a-massive-400m-milestone-with-still-5-days-to-go"
+      },
+      {
+       "name": "Deadline",
+       "url": "https://deadline.com/v/box-office/"
+      }
+     ]
+    },
+    {
+     "id": "king-trailer-monday",
+     "title": "The trailer for Shah Rukh Khan's King is reported to arrive on Monday 14 December, ten days before the film opens.",
+     "summary": "Reports put its length between about three and four minutes. The makers have not announced the date.",
+     "score": 80,
+     "heat": "Pinkvilla, Variety India, Sacnilk; fan anticipation high",
+     "tags": [
+      "Bollywood"
+     ],
+     "unverified": true,
+     "detail": [
+      "Pinkvilla says the trailer runs close to four minutes. Variety India says a little over three and that it was still being finished. King, also starring Suhana Khan, is due on 24 December."
+     ],
+     "sources": [
+      {
+       "name": "Pinkvilla",
+       "url": "https://www.pinkvilla.com/entertainment/exclusives/king-exclusive-shah-rukh-khan-suhana-khans-film-trailer-to-drop-on-december-14-runtime-to-be-nearly-4-minutes-1406882"
+      },
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/shah-rukh-khans-king-trailer-reportedly-set-for-december-14-just-10-days-before-christmas-release"
+      }
+     ]
+    },
+    {
+     "id": "eetha-72-crore-second-weekend",
+     "title": "Shraddha Kapoor's Eetha jumped in its second weekend and has passed 72 crore rupees net in India.",
+     "summary": "Saturday brought about 12 crore rupees, up nearly 78% on Friday.",
+     "score": 72,
+     "heat": "Sacnilk, Bollywood Hungama",
+     "tags": [
+      "Bollywood",
+      "Box office"
+     ],
+     "unverified": false,
+     "detail": [
+      "Sacnilk puts the second Friday at 6.75 crore rupees and the second Saturday at 12 crore. The running total on Sunday morning was 72.77 crore net, with 96.84 crore gross worldwide up to Saturday.",
+      "The film opened on 4 December and is directed by Laxman Utekar. Sunday figures are still live estimates."
+     ],
+     "sources": [
+      {
+       "name": "Sacnilk",
+       "url": "https://sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_10"
+      }
+     ],
+     "about": "Eetha is a Hindi film in which Shraddha Kapoor plays Vithabai Narayangaonkar, a performer of the Maharashtrian folk theatre called Tamasha."
+    },
+    {
+     "id": "zero-ad-tops-us-box-office",
+     "title": "Zero A.D.: The Birth of Christ is on course to top the US weekend box office with about $15 million.",
+     "summary": "It would be the first number one opening for its distributor, Angel Studios.",
+     "score": 66,
+     "heat": "Deadline, World of Reel, Screen Rant; Sunday estimates not yet out",
+     "tags": [
+      "Hollywood",
+      "Box office"
+     ],
+     "unverified": false,
+     "detail": [
+      "The film took about $6.3 million from previews and Friday, ending three weekends at the top for The Hunger Games: Sunrise on the Reaping. Audiences gave it a B+ CinemaScore.",
+      "The weekend overall was expected at about $69 million, down 10% on a year earlier, ahead of next week's two big releases."
+     ],
+     "sources": [
+      {
+       "name": "World of Reel",
+       "url": "https://www.worldofreel.com/blog/2026/12/11/zero-ad-the-birth-of-christ-tops-hunger-games-at-the-box-office-with-135m-opening"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/sunrise-reaping-zero-d-birth-180146104.html"
+      }
+     ],
+     "about": "It is a biblical thriller about the birth of Jesus, with Jim Caviezel in the cast."
+    },
+    {
+     "id": "shraddha-says-salman-apologised",
+     "title": "Shraddha Kapoor says Salman Khan phoned to apologise to her for releasing his film Maatrubhumi against her film Eetha.",
+     "summary": "Eetha has since earned far more than Maatrubhumi.",
+     "score": 60,
+     "heat": "Sacnilk and Bollywood outlets",
      "tags": [
       "Bollywood"
      ],
      "unverified": false,
      "detail": [
-      "The figure counts views across all platforms and comes from the makers.",
-      "It is Kapoor's first film with Bhansali since Saawariya, and Bhatt's first with the director since Gangubai Kathiawadi. Kaushal has not worked with Bhansali before."
+      "Kapoor made the comment on 12 December. Sacnilk reports that on its second Friday Eetha earned more than eight times as much as Salman Khan's film."
      ],
      "sources": [
       {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/features/sanjay-leela-bhansalis-love-war-trailer-crosses-100-million-views-across-platforms-within-24-hours-makers-express-gratitude/"
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/shraddha-kapoor-says-salman-khan-called-to-apologise-for-eetha-maatrubhumi-clash"
       }
      ]
     },
     {
-     "id": "dunesday-record-weekend",
-     "title": "Forecasts for the US opening of Avengers: Doomsday range from $270 million to more than $400 million.",
-     "summary": "Dune: Part Three opens the same weekend and is forecast at $75 million to $100 million.",
-     "score": 82,
-     "heat": "All trade and fan press; both open 18 December in the US",
+     "id": "five-decembers-chalamet-guadagnino",
+     "title": "Universal is in talks to buy Five Decembers, a wartime detective film for Timothee Chalamet to star in and Luca Guadagnino to direct.",
+     "summary": "The deal is not final.",
+     "score": 52,
+     "heat": "Deadline, IndieWire, World of Reel",
      "tags": [
       "Hollywood"
      ],
      "unverified": false,
      "detail": [
-      "The tracking firm NRG gives Avengers: Doomsday $270 million or more. Boxoffice Pro forecasts $370 million to $400 million, and one estimate based on ticket sales goes up to $425 million.",
-      "Dune: Part Three has IMAX screens in North America to itself for three weeks, which limits what Avengers: Doomsday can earn."
+      "The film adapts James Kestrel's novel, set around the Pearl Harbor attack. Reports say Universal outbid Amazon's United Artists and Sony, whose offers were put at $60 million to $65 million.",
+      "The two worked together on Call Me by Your Name and Bones and All."
      ],
      "sources": [
       {
-       "name": "Murphy's Multiverse",
-       "url": "https://www.murphysmultiverse.com/avengers-doomsday-presales-400-425-million-opening-weekend-capacity-obstacle/"
+       "name": "Deadline",
+       "url": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
       },
       {
-       "name": "Stupid Dope",
-       "url": "https://stupiddope.com/2026/12/avengers-doomsday-is-tracking-at-270-million-as-dunesday-targets-the-biggest-weekend-ever/"
+       "name": "IndieWire",
+       "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/"
       }
      ]
     },
     {
-     "id": "cameron-skydance-deal",
-     "title": "James Cameron signed an exclusive deal with Skydance and will direct two big films for it.",
-     "summary": "The titles are not announced. Cameron says he will return to Avatar's world at some point.",
-     "score": 78,
-     "heat": "Bloomberg, Rolling Stone, SlashFilm, Quartz and others",
+     "id": "ramayana-sixth-friday",
+     "title": "Ramayana, starring Ranbir Kapoor, took about 1.99 crore rupees on its sixth Friday, more than double Salman Khan's newer Maatrubhumi.",
+     "summary": "The epic is still in cinemas in its sixth week.",
+     "score": 44,
+     "heat": "Bollywood Hungama",
+     "tags": [
+      "Bollywood",
+      "Box office"
+     ],
+     "unverified": false,
+     "detail": [
+      "The figure is Bollywood Hungama's estimate. The film reaches JioHotstar as a paid rental on 17 December."
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/"
+      }
+     ]
+    },
+    {
+     "id": "downey-doomsday-walk-of-fame",
+     "title": "Robert Downey Jr. says Avengers: Doomsday takes him to a darker place as Doctor Doom, days before he gets a star on the Hollywood Walk of Fame.",
+     "summary": "The ceremony is three days before the film opens.",
+     "score": 40,
+     "heat": "Variety, Bangkok Post",
      "tags": [
       "Hollywood"
      ],
      "unverified": false,
      "detail": [
-      "Skydance chief David Ellison announced the deal, which also covers films and television that Cameron will produce for others. Quartz reports a term of seven years.",
-      "Disney still has two Avatar sequels planned. A lawyer on the deal said it has an exception that lets Cameron go back to them. SlashFilm presumes Avatar 4 is on hold."
+      "Downey, who played Iron Man for more than a decade, returns to Marvel as the villain."
      ],
      "sources": [
       {
-       "name": "SlashFilm",
-       "url": "https://www.slashfilm.com/2343726/james-cameron-avatar-4-future-official-confirmation/"
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/news/robert-downey-jr-avengers-doomsday-gwyneth-paltrow-return-1236970800/"
       },
       {
-       "name": "Rolling Stone",
-       "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/james-cameron-skydance-deal-1235673764/"
+       "name": "Bangkok Post",
+       "url": "https://bangkokpost.com/life/social-and-lifestyle/3371565/robert-downey-jr-takes-avengers-doomsday-to-a-darker-realm"
       }
      ]
     },
     {
-     "id": "doomsday-india-advance-176-crore",
-     "title": "Indian advance bookings for Avengers: Doomsday have reached about 176 crore rupees.",
-     "summary": "The film opens in India on Thursday, 17 December.",
-     "score": 74,
-     "heat": "Sacnilk live tracker; Bollywood Hungama",
-     "tags": [
-      "Hollywood",
-      "box office"
-     ],
-     "unverified": false,
-     "detail": [
-      "Sacnilk's tracker showed 176.45 crore, or 156.89 crore without blocked seats, when read this morning.",
-      "Bollywood Hungama counted 56.94 crore rupees and 13.34 lakh tickets for the first day alone by the afternoon of 10 December.",
-      "Marvel also released an Indian anthem for the film, Valliyan De Sardar, by Shashwat Sachdev."
-     ],
-     "sources": [
-      {
-       "name": "Sacnilk",
-       "url": "https://www.sacnilk.com/"
-      },
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-day-1-advance-booking-marvel-juggernaut-hits-rs-56-94-crores-for-thursday-sells-13-34-lakh-tickets/"
-      }
-     ]
-    },
-    {
-     "id": "ink-boyle-generative-ai",
-     "title": "Danny Boyle says he would use generative AI again, despite criticism of it in his new film Ink.",
-     "summary": "Boyle says the film has about 30 seconds of it. One use puts Margaret Thatcher's face on a performer.",
-     "score": 66,
-     "heat": "Screen Daily, SlashFilm, Yahoo and others",
-     "tags": [
-      "Hollywood",
-      "AI"
-     ],
-     "unverified": false,
-     "detail": [
-      "Boyle told Vanity Fair that the tool animated old photographs. A heckler told the director at a Toronto question session not to use it again.",
-      "Boyle called using it a no-brainer, and said he would not replace actors with it unless he had a very specific use."
-     ],
-     "sources": [
-      {
-       "name": "Screen Daily",
-       "url": "https://www.screendaily.com/news/danny-boyle-says-he-would-use-ai-again-despite-ink-criticism-its-a-no-brainer/5221381.article"
-      },
-      {
-       "name": "SlashFilm",
-       "url": "https://www.slashfilm.com/2344237/danny-boyle-ink-controversial-ai-decision-margaret-thatcher/"
-      }
-     ],
-     "about": "Ink is a drama about the early days of Rupert Murdoch's Sun newspaper, with Guy Pearce as Murdoch."
-    },
-    {
-     "id": "ramayana-jiohotstar-rental",
-     "title": "Ramayana reaches JioHotstar on 17 December, but subscribers will have to pay extra to rent it.",
-     "summary": "Free viewing for subscribers is expected in late December or early 2027.",
-     "score": 63,
-     "heat": "Bollywood Hungama, Sacnilk",
-     "tags": [
-      "Bollywood",
-      "streaming"
-     ],
-     "unverified": false,
-     "detail": [
-      "The rental comes in seven languages, including Bhojpuri for the first time. The price is not announced.",
-      "The film, with Ranbir Kapoor as Rama and Yash as Ravana, is still in cinemas. Sacnilk puts its Indian net total at 1,084.20 crore rupees after 37 days."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/features/fact-check-ramayanas-ott-release-on-december-17-comes-with-a-big-catch-even-jiohotstar-subscribers-will-have-to-pay-extra/"
-      },
-      {
-       "name": "Sacnilk",
-       "url": "https://www.sacnilk.com/"
-      }
-     ]
-    },
-    {
-     "id": "eetha-second-weekend",
-     "title": "Shraddha Kapoor's Eetha has passed 60 crore rupees net in India after eight days, Sacnilk says.",
-     "summary": "Bollywood Hungama expects it to finish at 90 to 95 crore.",
-     "score": 60,
-     "heat": "Sacnilk and Bollywood Hungama tracking",
-     "tags": [
-      "Bollywood",
-      "box office"
-     ],
-     "unverified": false,
-     "detail": [
-      "Sacnilk gives 6.50 crore for Friday, up 18.2% on the day before. Bollywood Hungama puts the first week at about 52 crore.",
-      "The film beat Salman Khan's Maatrubhumi, which opened on the same day. Avengers: Doomsday arrives next week."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-lifetime-prediction-shraddha-kapoor-film-set-for-rs-90-95-crores-finish-rs-100-crore-dream-still-alive-despite-big-hollywood-competition/"
-      },
-      {
-       "name": "Sacnilk",
-       "url": "https://www.sacnilk.com/"
-      }
-     ],
-     "about": "Eetha is a Hindi film directed by Laxman Utekar and produced by Maddock Films."
-    },
-    {
-     "id": "maatrubhumi-struggles",
-     "title": "Salman Khan's Maatrubhumi made about 28 crore rupees in its first week and may finish near 35 crore.",
-     "summary": "Friday's takings stood at only 45 lakh by mid-afternoon.",
-     "score": 54,
-     "heat": "Bollywood Hungama tracking",
-     "tags": [
-      "Bollywood",
-      "box office"
-     ],
-     "unverified": false,
-     "detail": [
-      "The film took 20.25 crore in its opening weekend from 4 to 6 December, then fell to about 1.5 crore on Thursday."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/maatrubhumi-box-office-lifetime-prediction-salman-khan-film-heading-toward-a-rs-35-crore-finish/"
-      }
-     ]
-    },
-    {
-     "id": "rani-mukerji-high-court",
-     "title": "Rani Mukerji asked the Bombay High Court to have obscene fake images of her removed from the internet.",
-     "summary": "The actor also wants legal protection for her name and likeness.",
-     "score": 50,
-     "heat": "Bollywood Hungama; court hearings on 10 and 11 December",
-     "tags": [
-      "Bollywood",
-      "courts"
-     ],
-     "unverified": false,
-     "detail": [
-      "Her lawyer told the court on 10 December that nine defendants had published the material. Meta and others did not object to removing specific links, but opposed wider orders on future uploads.",
-      "The next hearing was set for 11 December. Phoenix found no report of the result."
-     ],
-     "sources": [
-      {
-       "name": "Bollywood Hungama",
-       "url": "https://www.bollywoodhungama.com/news/bollywood/rani-mukerji-moves-bombay-high-court-over-alleged-circulation-of-morphed-and-obscene-content/"
-      }
-     ]
-    },
-    {
-     "id": "project-hail-mary-returns",
-     "title": "Project Hail Mary is back in cinemas from 11 December, including IMAX and 70mm screens.",
-     "summary": "The film made more than $685 million worldwide in its first run.",
-     "score": 38,
-     "heat": "Weekly film roundups",
+     "id": "vellani-ms-marvel-doomsday",
+     "title": "Iman Vellani is joining Avengers: Doomsday as Ms. Marvel, Variety reports.",
+     "summary": "She adds to the film's group of Young Avengers.",
+     "score": 36,
+     "heat": "Variety and film sites",
      "tags": [
       "Hollywood"
      ],
      "unverified": false,
      "detail": [
-      "New US releases this week include Zero A.D.: The Birth of Christ and, on fewer screens, Jesse Eisenberg's The Debut. Jumanji: Open World moved from this weekend to Christmas Day."
+      "Vellani played the character in the Ms. Marvel series and in The Marvels."
      ],
      "sources": [
       {
-       "name": "One Mann's Movies",
-       "url": "https://onemannsmovies.com/movie-news/movie-news-11th-december-2026/"
-      },
-      {
-       "name": "PopCultHQ",
-       "url": "https://popculthq.com/movie-news-in-theaters-this-week-december-11-2026/"
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/"
       }
      ]
     }
