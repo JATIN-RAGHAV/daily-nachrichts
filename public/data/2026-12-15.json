@@ -1,0 +1,813 @@
+{
+  "edition": "Tuesday, 15 December 2026",
+  "generated": "2026-12-15 17:17 UTC (22:47 IST)",
+  "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "headline": "Iran says eight tankers hit mines in Hormuz, Trump calls the India and Vietnam trade deals signed, and OpenAI launches Skydive.",
+  "standfirst": "Also today: Russia and Ukraine begin a large prisoner exchange, Oracle posts 80% cloud growth, and Avengers: Doomsday opens in India on Thursday.",
+  "notes": [
+    "Phoenix run for 15 December, started by hand at 22:47 IST and assembled by Claude Sonnet 5.5 (claude-sonnet-5-5). This session is marked private.",
+    "No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check).",
+    "The Reddit film feeds had returned nothing when this edition was written, so no Cinema card has a Reddit rank.",
+    "Ground News: the home page returned one teaser, the World page was empty, and the India page gave headlines and source counts only.",
+    "The Al Jazeera live blog returned only its headline and two bullets. Techmeme, the Gemini page and Sacnilk were read in part. Where a card cites an outlet whose page was not opened (FT, Reuters, Bloomberg, CNBC, Axios, Electrek), the facts come from Techmeme headlines and blurbs.",
+    "Indian Opinion, which supplied several India items, says on its own page that it is an AI-written digest; its facts belong to the linked outlets.",
+    "Several /tech/ stories involve AI labs that compete with or include Anthropic, which makes the model that wrote this edition."
+  ],
+  "sections": [
+    {
+      "id": "tech",
+      "title": "Tech",
+      "stories": [
+        {
+          "id": "openai-skydive",
+          "title": "OpenAI launches Skydive, a ChatGPT desktop mode on macOS that acts on your screen from voice or typed commands.",
+          "summary": "OpenAI says it responds 17 times faster than the current ChatGPT computer use on the Default tier. It is rolling out to Pro users outside the EEA, UK and Switzerland.",
+          "score": 92,
+          "heat": "Top of Hacker News with 1,612 points and 1,380 comments; also covered by Anadolu",
+          "tags": ["AI", "OpenAI", "Agents"],
+          "about": "ChatGPT is OpenAI's chatbot; computer use means the model clicks and types in apps for you.",
+          "detail": [
+            "OpenAI's launch post, dated 14 December, describes Skydive as an interface in the ChatGPT desktop app for macOS. The user speaks or types and it acts on the screen in real time.",
+            "OpenAI says Skydive is 17 times faster than existing ChatGPT computer use on its Default tier and 26 times faster on its Fastest tier, measured against GPT-6.1 Terra on the Fast tier. On the OSWorld 2.1 benchmark OpenAI says accuracy was similar, with tasks taking about 2 minutes instead of 11.",
+            "It rolls out to all Pro users outside the EEA, UK and Switzerland and to all Business Premium users worldwide. Windows and the excluded regions are listed as coming soon. Weekly allowances run from 5 hours on Business Premium to 25 hours on Pro 500 (Default).",
+            "All speed and accuracy figures are OpenAI's own."
+          ],
+          "sources": [
+            {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive/"},
+            {"name": "Hacker News", "url": "https://news.ycombinator.com/item?id=50895017"}
+          ],
+          "link": {"name": "Meet Skydive (OpenAI)", "url": "https://openai.com/index/meet-skydive/"}
+        },
+        {
+          "id": "trump-g20-ai-openai-agency",
+          "title": "Trump tells the G20 the US rejects a 'globalist' regime for AI, while OpenAI pitches Washington on a federal AI agency.",
+          "summary": "Reuters says Trump will discuss AI guardrails with Xi Jinping. Axios reports Sam Altman and Greg Brockman are in Washington on Tuesday to pitch a US agency and an international body.",
+          "score": 74,
+          "heat": "Techmeme headlines from Reuters, Bloomberg and Axios; AI executives were at the Mar-a-Lago G20 dinner",
+          "tags": ["AI policy", "G20", "OpenAI"],
+          "detail": [
+            "Reuters reports that Trump told G20 leaders the US rejects over-regulation of AI. Bloomberg reports that the draft G20 statement uses the term 'Super Intelligence', with a footnote saying the wording was adopted 'out of respect for the US presidency'. Social media users claimed Brazil would not sign; that is not confirmed.",
+            "Axios, in an exclusive, says OpenAI's Altman and Brockman would be in Washington on 15 December to pitch Congress and the Trump administration on an AI-focused federal agency plus a companion international body. One post quoted on Techmeme says the agency could cap the capability of the most powerful models and inspect labs; that is a third party's description, not OpenAI's.",
+            "Democracy Now reports that Altman, Elon Musk, Alex Karp, Sundar Pichai and Tim Cook attended Trump's Mar-a-Lago dinner on Monday. Finland's president Alexander Stubb said AI tools would trigger a 'catastrophe' within six months. The New York Times says Nvidia's Jensen Huang was invited but did not attend."
+          ],
+          "sources": [
+            {"name": "Axios", "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"},
+            {"name": "Reuters", "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"},
+            {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"},
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"}
+          ]
+        },
+        {
+          "id": "gpt-6-3-astra",
+          "title": "Simon Willison says GPT-6.3 Astra, out for about 48 hours, built a 30-second animated video from scratch.",
+          "summary": "Zvi Mowshowitz reports broad praise from users, along with more sycophancy.",
+          "score": 72,
+          "heat": "831 points and 394 comments on Hacker News; Techmeme carries the user reaction",
+          "tags": ["AI", "OpenAI"],
+          "detail": [
+            "Willison's post of 13 December says he used GPT-6.3 Astra Ultra in the ChatGPT iOS app to make a 30-second kitten animation. Astra built it from six generated images and a custom C++ animation engine of 1,635 lines, plus 660 lines of Python and 158 of JavaScript.",
+            "He also notes that ChatGPT's memory feature injected unrelated pelican-on-bicycle notes into the chat.",
+            "Zvi Mowshowitz's roundup, quoted on Techmeme, reports praise for Astra's conversation, coding, 3D, music and persistent mode, and reports of more sycophancy. SemiAnalysis estimates ChatGPT Pro's usage limit is now worth $10,474 a month at API prices, up from $3,538 on GPT-6.2 Astra. That is an estimate, not an OpenAI figure."
+          ],
+          "sources": [
+            {"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"},
+            {"name": "Zvi Mowshowitz", "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63"}
+          ],
+          "link": {"name": "Astra is a beast at video creation and 3D modeling", "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"}
+        },
+        {
+          "id": "hashicorp-hcp-terraform",
+          "title": "HashiCorp says HCP Terraform is restored after a long outage and it found no sign its release-signing keys were stolen.",
+          "summary": "Customers must switch auto-apply back on themselves. HashiCorp rotated credentials and rebuilt its hosting and deployment systems.",
+          "score": 70,
+          "heat": "704 points and 430 comments on Hacker News; the outage ran past the weekend",
+          "tags": ["Infrastructure", "Security", "HashiCorp"],
+          "about": "HCP Terraform is HashiCorp's hosted service that applies infrastructure-as-code changes for companies.",
+          "detail": [
+            "The status page, read on 15 December, shows the incident in Monitoring and says service is fully restored. Auto-apply is off on all runs and workspaces, and customers must re-enable it.",
+            "HashiCorp says it found no evidence that its signing keys were compromised or taken, and that release-signing activity from 4 to 12 December showed no unauthorized successful signing. It says no published release was compromised.",
+            "It says it rotated cloud, service, source-control and cryptographic credentials, rebuilt hosting and deployment infrastructure, and removed all bots from its GitHub organization. Audit-log retention is extended back to 26 November for Standard and Premium customers until 28 December.",
+            "The page does not say what caused the incident. These are HashiCorp's own findings."
+          ],
+          "sources": [
+            {"name": "HashiCorp status", "url": "https://status.hashicorp.com"},
+            {"name": "Hacker News", "url": "https://news.ycombinator.com/item?id=50889233"}
+          ],
+          "link": {"name": "HashiCorp status page", "url": "https://status.hashicorp.com"}
+        },
+        {
+          "id": "ios-sandbox-escape-zero-day",
+          "title": "A researcher published an iOS sandbox-escape exploit on GitHub, saying Apple has not answered a July report.",
+          "summary": "The author claims it works on iOS 15.0 to 27.3 RC. Nobody independent has confirmed it.",
+          "score": 68,
+          "heat": "424 points and 143 comments on Hacker News; the repo has about 830 stars",
+          "tags": ["Security", "Apple", "iOS"],
+          "unverified": true,
+          "detail": [
+            "The README says the bug chains a missing authorization check in a Siri Shortcuts XPC method with a path-traversal flaw in a Photos file provider. It says this gives read and write access to files under the mobile user's containers, media and library, but not the Keychain, TCC or live Health data.",
+            "The author says they reported it to Apple on 24 July 2026, received no fix or reply, and that at least two other people also have it. These are the author's claims.",
+            "This card does not describe how the exploit works. Apple has not commented in anything read for this edition."
+          ],
+          "sources": [
+            {"name": "GitHub: lostfnm/hotd0g", "url": "https://github.com/lostfnm/hotd0g"},
+            {"name": "Hacker News", "url": "https://news.ycombinator.com/item?id=50906571"}
+          ],
+          "link": {"name": "lostfnm/hotd0g", "url": "https://github.com/lostfnm/hotd0g"}
+        },
+        {
+          "id": "keytremor-macbook-keystrokes",
+          "title": "A proof of concept reads what you type on a MacBook from its built-in motion sensors, with no permission prompt.",
+          "summary": "The README reports 87.9% of characters recovered when keyboard timing is supplied. It was tested with one typist.",
+          "score": 66,
+          "heat": "437 points and 141 comments on Hacker News",
+          "tags": ["Security", "Apple", "Research"],
+          "detail": [
+            "The keytremor README says any app can read the accelerometer and gyroscope at 800 Hz on macOS 26 and 27 without a prompt, and that it re-checked this on macOS 27.3 on 15 December.",
+            "On held-out data, 87.9% of characters were recovered when timing came from the keyboard. The right key was the first guess 67.9% of the time using both sensors, against 38.4% with the accelerometer alone. The data is 17,458 labelled keystrokes over 12 sessions from one typist on a MacBook Air M5.",
+            "The author says the timing result has not been measured end to end, lists the limits, and ships defence tools. The work is credited to a paper called BRUTUS."
+          ],
+          "sources": [
+            {"name": "GitHub: ds-kimi/keytremor", "url": "https://github.com/ds-kimi/keytremor"},
+            {"name": "Hacker News", "url": "https://news.ycombinator.com/item?id=50896804"}
+          ],
+          "link": {"name": "ds-kimi/keytremor", "url": "https://github.com/ds-kimi/keytremor"}
+        },
+        {
+          "id": "nvidia-china-halt-payment-terms",
+          "title": "Nvidia has told Chinese customers it is halting shipments of four export-compliant chips, Reuters sources say.",
+          "summary": "Separately, the FT reports Nvidia gave Amazon up to 364 days to pay for chips.",
+          "score": 64,
+          "heat": "Reuters, FT and Bloomberg headlines on Techmeme; the Dow fell about 500 points on Monday with Nvidia at a new yearly low (CNBC)",
+          "tags": ["Chips", "Nvidia", "China"],
+          "detail": [
+            "Per Reuters sources, Nvidia told Chinese customers it is halting shipments of the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D, chips designed to comply with US export rules. Tom's Hardware reports Nvidia also cancelled planned RTX Pro 5500 servers. The Reuters story was not opened for this edition.",
+            "The FT, citing sources, says a contract signed earlier in 2026 gives Amazon up to 364 days to pay for chip deliveries and Meta 90 days, both well above standard terms, and that Nvidia is trying to shore up its dominance. Bloomberg reported the same terms.",
+            "Both reports rest on unnamed sources and Nvidia's comment was not seen."
+          ],
+          "sources": [
+            {"name": "Reuters", "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"},
+            {"name": "Financial Times", "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d"},
+            {"name": "Techmeme", "url": "https://www.techmeme.com/"}
+          ],
+          "unverified": true
+        },
+        {
+          "id": "oracle-q2-results",
+          "title": "Oracle reports 38% revenue growth and 80% cloud growth, and says it resold Microsoft's dropped GPU cluster within hours.",
+          "summary": "The stock rose more than 5%. One analyst post puts free cash flow at minus $24 billion for the quarter.",
+          "score": 60,
+          "heat": "CNBC, TechCrunch and FT headlines on Techmeme",
+          "tags": ["Cloud", "Oracle", "Earnings"],
+          "detail": [
+            "CNBC reports Oracle's results for the quarter, announced 14 December: revenue up 38% to $22.1 billion against $21.32 billion expected, and cloud revenue up 80% to $14.3 billion. Oracle guided to third-quarter revenue above estimates.",
+            "TechCrunch's headline says Oracle confirmed Microsoft wound down a large cloud contract and Oracle resold the GPU cluster to another customer within hours, at a 12% premium.",
+            "The FT's headline says Oracle finished the OpenAI data center in Abilene, Texas ahead of schedule while projects in New Mexico and Wisconsin are 'severely delayed'. Crusoe says Abilene has eight buildings and 832 MW of IT capacity; Ed Zitron argues it was about six months late against a mid-2026 target. The free-cash-flow figure comes from a post by @fiscal_ai, not from Oracle's release."
+          ],
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"},
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"},
+            {"name": "Financial Times", "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d"}
+          ]
+        },
+        {
+          "id": "gemini-agent-page",
+          "title": "Google's Gemini Agent page, now on Hacker News, pitches a hand-off agent that works across email, documents and business apps.",
+          "summary": "The India version lists plans from Rs 399 a month. The page is marketing copy with no dates or test results.",
+          "score": 56,
+          "heat": "606 points and 301 comments on Hacker News",
+          "tags": ["AI", "Google", "Agents"],
+          "detail": [
+            "The page, in Hindi for India, names Gemini 4 Neon as the newest model, with Nano Banana 3 for images and Gemini Omni for video. It says Gemini Spark is now called Tasks.",
+            "India prices on the page: AI Plus Rs 399 a month, AI Pro Rs 1,950, AI Ultra from Rs 6,500. Team Standard is $20 per seat a month on annual billing and Team Premium $100. A footnote says the agent and Antigravity are on Team plans only when bought online.",
+            "Only the first part of the page was read in full."
+          ],
+          "sources": [
+            {"name": "Google Gemini", "url": "https://gemini.google/overview/agent/"},
+            {"name": "Hacker News", "url": "https://news.ycombinator.com/item?id=50893169"}
+          ],
+          "link": {"name": "Gemini Agent", "url": "https://gemini.google/overview/agent/"}
+        },
+        {
+          "id": "nemesiis-dotnet-iis-flaw",
+          "title": "Hackers used a Microsoft .NET flaw called NemesIIS against more than 80 US government agencies, Politico reports.",
+          "summary": "Microsoft patched it last week. SOCRadar counts 532 IIS servers hit in 56 countries.",
+          "score": 55,
+          "heat": "Politico and SOCRadar reports on Techmeme; Drop Site also carried it",
+          "tags": ["Security", "Microsoft"],
+          "detail": [
+            "Politico says Chinese-language hackers exploited the flaw to target federal, state and municipal agencies, including NASA, the Department of Energy and the Patent and Trademark Office. The USPTO said a 11 December attack on it was unsuccessful.",
+            "SOCRadar reports a wider campaign against 532 IIS web servers in 56 countries. The attribution to Chinese-language actors comes from Politico's reporting; no government has been quoted attributing it."
+          ],
+          "sources": [
+            {"name": "Politico", "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"},
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
+          ]
+        },
+        {
+          "id": "meta-regulators-france-uk",
+          "title": "France fines Meta 275 million euros over ad verification and the UK orders it to let rival AI agents onto WhatsApp for now.",
+          "summary": "Florida's attorney general also subpoenaed Meta over its AI agent Muse.",
+          "score": 52,
+          "heat": "Bloomberg, Anadolu and Reuters headlines the same day",
+          "tags": ["Regulation", "Meta", "Antitrust"],
+          "detail": [
+            "Bloomberg reports French regulators fined Meta 275 million euros (about $295 million) for abusing a dominant position in French social-media advertising, after a 2022 complaint.",
+            "Anadolu says the UK Competition and Markets Authority imposed interim measures requiring Meta to let rival AI agents run on WhatsApp on pre-investigation terms. The CMA said Meta may be abusing its dominant position to keep third-party agents out.",
+            "Reuters reports Florida attorney general James Uthmeier sent Meta a subpoena asking whether its AI agent Muse improperly accessed users' personal data."
+          ],
+          "sources": [
+            {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "Just Security (Reuters)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
+          ]
+        },
+        {
+          "id": "tesla-eu-assisted-driving",
+          "title": "EU member states vote to let Tesla roll out its assisted driving system across the bloc.",
+          "summary": "Tesla says the rollout starts once the European Commission publishes the approval. Electrek separately reports a fatal crash with the system engaged.",
+          "score": 48,
+          "heat": "Bloomberg headline; Tesla shares rose",
+          "tags": ["Autonomy", "Tesla", "EU"],
+          "detail": [
+            "Bloomberg reports EU member states backed a proposal clearing Tesla to launch assisted driving across the 27 countries, following a provisional approval from a Dutch regulator in April.",
+            "Tesla says rollout begins once the Commission publishes the approval. Elon Musk thanked the member states in a post.",
+            "Electrek separately reports that Tesla says Autopilot or FSD was engaged in a crash in De Leon Springs, Florida, that killed a 12-year-old. That report was not opened for this edition."
+          ],
+          "sources": [
+            {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu"},
+            {"name": "Electrek", "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"}
+          ]
+        },
+        {
+          "id": "anthropic-internal-agents",
+          "title": "Anthropic says it ran about 43,000 internal agents in October, against about 5,300 staff.",
+          "summary": "Tom's Hardware reads this as agents outnumbering employees 8 to 1. Anthropic makes the model that wrote this edition.",
+          "score": 40,
+          "heat": "Techmeme blurb only; no Hacker News thread",
+          "tags": ["AI", "Anthropic", "Agents"],
+          "detail": [
+            "Per Techmeme's summary of Anthropic's post, 72% of the agents work in teams of 10 or more. Only the summary was read, not the post.",
+            "Disclosure: Anthropic is the maker of the model that wrote this card."
+          ],
+          "sources": [
+            {"name": "Anthropic", "url": "https://www.anthropic.com/institute/scaling-agents"},
+            {"name": "Techmeme", "url": "https://www.techmeme.com/"}
+          ],
+          "unverified": true
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "Geopolitics",
+      "stories": [
+        {
+          "id": "g20-miami-trade-deals",
+          "title": "At the Miami G20, Trump says trade deals with India and Vietnam are signed, and the US will let Turkey buy F-35s.",
+          "summary": "Reports disagree on whether the deals are signed or preliminary. Trump hosted leaders and tech executives at Mar-a-Lago on Monday.",
+          "score": 85,
+          "heat": "Democracy Now, Anadolu, the New York Times and CNBC all led with it",
+          "tags": ["G20", "Trade", "US"],
+          "detail": [
+            "Anadolu says Trump called the US-India deal 'at least $500 billion' and said the two countries signed it on the summit sidelines. The New York Times, per Just Security, calls the India and Vietnam deals preliminary; Democracy Now says Trump 'signed bilateral trade deals' with both.",
+            "On Turkey, Anadolu says Trump said Turkey wants 'a large number' of F-35s and that the sides are negotiating, and that Erdogan welcomed 'positive progress'. Democracy Now says the US announced it would allow Turkey to acquire the jets. Anadolu also reports, citing Bloomberg, that Saudi Arabia and the US agreed terms for up to 48 F-35s.",
+            "The G20 meets at the Trump National Doral resort. The watchdog group CREW says this almost certainly violates the Emoluments Clause, and Democracy Now reports at least a third of foreign leaders declined to stay at Trump properties. CNBC says the summit will test the US-China relationship, with a Trump and Xi meeting expected."
+          ],
+          "sources": [
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"},
+            {"name": "Just Security (NYT)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"}
+          ]
+        },
+        {
+          "id": "gansu-quake-toll-62",
+          "title": "The earthquake in China's Gansu province has killed at least 62 people, Democracy Now reports.",
+          "summary": "More than 150 are injured, and thousands of survivors face freezing temperatures.",
+          "score": 76,
+          "heat": "Followed from yesterday's edition; one outlet in this run's sources",
+          "tags": ["Disaster", "China"],
+          "detail": [
+            "Democracy Now describes a massive earthquake in rural northwestern Gansu on Monday that killed at least 62 and injured over 150. No second outlet was read for this edition, so the toll may change."
+          ],
+          "sources": [
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"}
+          ]
+        },
+        {
+          "id": "supreme-court-ten-commandments",
+          "title": "The US Supreme Court declines to hear challenges to Texas and Louisiana laws requiring the Ten Commandments in classrooms.",
+          "summary": "The order, issued without explanation, leaves lower-court rulings in place. Texas's incoming Democratic attorney general says he will not defend the law.",
+          "score": 62,
+          "heat": "New York Times, Drop Site and Democracy Now",
+          "tags": ["US", "Courts"],
+          "detail": [
+            "Just Security, citing the New York Times, says the Court acted in a routine order list with no explanation. Drop Site says this leaves Fifth Circuit rulings standing, in tension with the Court's 1980 decision striking down a similar Kentucky law.",
+            "Democracy Now says Texas's incoming Democratic attorney general, Nathan Johnson, will not defend the law once in office, and quotes the ACLU of Texas calling the decision 'deeply disappointing'."
+          ],
+          "sources": [
+            {"name": "Just Security (NYT)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"}
+          ]
+        },
+        {
+          "id": "comey-leak-case-dismissed",
+          "title": "A judge dismisses the criminal case accusing James Comey of approving a leak to a New York Times reporter.",
+          "summary": "Judge Trevor McFadden ruled the Justice Department missed a 10-year deadline. A second case over an Instagram post is still pending.",
+          "score": 58,
+          "heat": "Democracy Now and the New York Times",
+          "tags": ["US", "Courts"],
+          "detail": [
+            "Democracy Now says McFadden dismissed the case because prosecutors waited too long, and did not rule out a new indictment.",
+            "Comey's lawyer Patrick Fitzgerald called the prosecution 'frivolous', per the New York Times via Just Security."
+          ],
+          "sources": [
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"},
+            {"name": "Just Security (NYT)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
+          ]
+        },
+        {
+          "id": "israel-eisenkot-europe-ties",
+          "title": "Israel's new government moves to repair ties with Europe, and Morocco names an ambassador to Israel.",
+          "summary": "EU foreign policy chief Kaja Kallas visited Israel on Tuesday. Israel says it will reopen its embassy in Dublin.",
+          "score": 55,
+          "heat": "Drop Site and Anadolu",
+          "tags": ["Israel", "EU", "Diplomacy"],
+          "detail": [
+            "Drop Site says Kallas welcomed a shift from the 'extremist policies' of the previous government, and that foreign minister Yair Lapid said Israel will reopen its Dublin embassy and return its ambassador to Madrid.",
+            "Morocco said it will appoint an ambassador to Israel for the first time since normalisation in 2020; Anadolu names her as Zineb Bentahila. Hamas condemned the move."
+          ],
+          "sources": [
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"}
+          ]
+        },
+        {
+          "id": "colombia-yarumales-cuba-nicaragua",
+          "title": "Colombia's president says 13 people were killed in an armed attack on a village, and cuts ties with Cuba and Nicaragua.",
+          "summary": "Abelardo de la Espriella gave Cuban and Nicaraguan diplomats 24 hours to leave, citing human-rights abuses.",
+          "score": 50,
+          "heat": "BBC and WSJ via Just Security; Drop Site",
+          "tags": ["Colombia", "Latin America"],
+          "detail": [
+            "Per the BBC via Just Security, the president said at least 13 were killed in Yarumales when armed men arrived in two pickup trucks and opened fire at a meeting.",
+            "Drop Site says authorities plan to extradite at least four suspects to the US over a failed drone attack on the president's helicopter in Nariño that killed two people in a nearby house."
+          ],
+          "sources": [
+            {"name": "Just Security (BBC)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
+          ]
+        },
+        {
+          "id": "venezuela-pardons-tunisia-ghannouchi",
+          "title": "Venezuela's acting president pardons more than 1,000 people, and a Tunisian court upholds Rached Ghannouchi's life sentence.",
+          "summary": "Rubio commended the Venezuelan step. Ghannouchi's lawyer calls the Tunisian rulings politically motivated.",
+          "score": 42,
+          "heat": "Drop Site, citing Al Jazeera",
+          "tags": ["Venezuela", "Tunisia"],
+          "detail": [
+            "Drop Site, citing Al Jazeera, says Delcy Rodriguez pardoned more than 1,000 people convicted or prosecuted for violence or 'political destabilization'; more than 300 were in state custody.",
+            "On Tuesday a Tunisian appeals court upheld Ghannouchi's life sentence on terrorism charges and added 30 years, and raised former prime minister Ali Laarayedh's sentence from 42 to 47 years."
+          ],
+          "sources": [
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "krieg",
+      "title": "Krieg",
+      "stories": [
+        {
+          "id": "hormuz-tankers-lng-carrier",
+          "title": "Iran says eight tankers hit mines in the Strait of Hormuz, and a Qatari LNG carrier was struck by an 'unidentified object'.",
+          "summary": "Nakilat says no crew were hurt on the Al Kharsaah. The US disputed an earlier Iranian claim about five tankers.",
+          "score": 90,
+          "heat": "Al Jazeera, Anadolu, Democracy Now, Drop Site and CNBC",
+          "tags": ["Iran", "Hormuz", "Shipping"],
+          "unverified": true,
+          "detail": [
+            "Al Jazeera says Iran's armed forces claim eight tankers hit naval mines over the past day. Democracy Now and Anadolu repeat the eight figure; Drop Site, citing the IRGC, cites two tankers that caught fire north of Khasab, Oman.",
+            "Nakilat (Qatar Gas Transport Company) said its jointly owned LNG carrier Al Kharsaah was hit by an unidentified object in Hormuz on Monday, damaging the vessel with no injuries. The UK Maritime Trade Operations centre, per Drop Site, said an outbound LNG tanker was struck about 11 nautical miles west of Khasab at 9 p.m. local time, causing an engine-room fire, and another tanker was hit seven minutes later with no major damage.",
+            "The IRGC accuses the US of pushing ship owners onto 'unauthorized routes'. CNBC reported on 13 December that the US disputed an Iranian claim that five tankers hit mines. No independent count of mine strikes was found, so the eight is Iran's claim."
+          ],
+          "sources": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"}
+          ]
+        },
+        {
+          "id": "rezaei-threat-seven-conditions",
+          "title": "Iran's Mohsen Rezaei says any base used to attack Iran will be struck, and Hormuz stays shut until the US meets seven conditions.",
+          "summary": "The US says its Kuwait base was not hurt in Sunday's Iranian drone attack. Trump said on Sunday the US could go on the 'offensive'.",
+          "score": 82,
+          "heat": "Democracy Now, Drop Site and CNBC",
+          "tags": ["Iran", "US", "Kuwait"],
+          "unverified": true,
+          "detail": [
+            "Democracy Now says Rezaei told an interviewer on Monday that Tehran is prepared to hit any US or Israeli site used to launch attacks, and that Iran 'will cross geographical borders' if the US starts the next war. The seven conditions include lifting sanctions, ending the US naval blockade, releasing frozen assets and compensation. Drop Site describes Rezaei as secretary of Iran's Supreme National Security Council.",
+            "Drop Site says Iran attacked Ali Al-Salem Air Base in Kuwait on Sunday and that the IRGC claims it destroyed a US drone control center there, in response to an attempted US strike on Iran's Hengam Island. A US official told Fox News all attempted Iranian drone attacks were intercepted and the damage reports were 'false'.",
+            "CNBC's 14 December headline reports Trump saying the US could go on the 'offensive' against Iran. Both sides' accounts of the Kuwait attack are unconfirmed."
+          ],
+          "sources": [
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"},
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"}
+          ]
+        },
+        {
+          "id": "putin-g20-holiday-ceasefires",
+          "title": "Putin tells the G20 by video that he denies an 'invasion', and Trump says Russia agreed to holiday ceasefires.",
+          "summary": "Dates reported are 24 to 26 December and, per the Kremlin, 6 to 8 January. Zelenskyy says Kyiv is ready for a full holiday halt.",
+          "score": 78,
+          "heat": "Just Security, Democracy Now, Anadolu, CNBC",
+          "tags": ["Ukraine", "Russia", "G20"],
+          "detail": [
+            "Just Security, citing The Hill and Reuters, says Putin declined to attend and defended the invasion by video, blaming European sanctions for 'deindustrialization'. Democracy Now says he denied Russia's actions amount to an 'invasion', and that UK prime minister Andy Burnham and Italy's Giorgia Meloni confronted him. Drop Site, citing Reuters, says he is ready to settle only after Kyiv's leadership 'confirms its legitimacy'.",
+            "Axios, per Just Security, reports Trump said Putin agreed to extend a holiday ceasefire to 24 to 26 December at Trump's and Zelenskyy's request; Jared Kushner confirmed the dates and Russia's defence ministry said it covers front lines and long-range strikes. Democracy Now, citing the Kremlin, adds New Year and Orthodox Christmas truces on 6 to 8 January.",
+            "Trump also said 'it takes two to tango' and that Zelenskyy has to work on it as well. Earlier truces have been broken, so these are announcements, not yet a record of calm."
+          ],
+          "sources": [
+            {"name": "Just Security", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"}
+          ]
+        },
+        {
+          "id": "russia-ukraine-pow-exchange",
+          "title": "Russia and Ukraine begin what is described as their largest prisoner exchange of the war, brokered through Belarus.",
+          "summary": "Each side is to release more than 1,700 prisoners of war over two days.",
+          "score": 66,
+          "heat": "Democracy Now and Political.org",
+          "tags": ["Ukraine", "Russia", "Prisoners"],
+          "detail": [
+            "Democracy Now says officials in Belarus said they brokered the deal and that the exchange is the largest since the full-scale invasion. Political.org says it began Tuesday in Belarus.",
+            "A search summary put the total at more than 3,400 prisoners, which matches two sides of 1,700. Only the Belarusian officials' account was seen; neither Kyiv nor Moscow was quoted."
+          ],
+          "sources": [
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"},
+            {"name": "Political.org", "url": "https://political.org/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-rapid-support-forces-camp-near-nyala-in-darfur/"}
+          ],
+          "unverified": true
+        },
+        {
+          "id": "sudan-nyala-rsf-camp-strike",
+          "title": "Sudan's army says drone strikes on an RSF camp near Nyala killed at least 160 fighters; the toll is disputed.",
+          "summary": "Officials spoke anonymously and some regional reports give more than 50 dead at a different site. Sudan also asked the AU and UN to press Ethiopia over a border buildup.",
+          "score": 68,
+          "heat": "Political.org, Drop Site and Anadolu",
+          "tags": ["Sudan", "RSF", "Darfur"],
+          "unverified": true,
+          "detail": [
+            "Political.org says two anonymous officials, a Sudanese military commander and a government official allied with the RSF, put the toll at at least 160 killed and about 200 wounded in a weekend strike on a training camp outside Nyala. The RSF-allied official said some nearby civilians also died. Drop Site, citing an army source, says at least 150 and places the strike late Monday.",
+            "Political.org notes some regional reports named the Moraya Jangi camp north of Nyala and gave more than 50 dead. None of the figures is independently verified.",
+            "Anadolu says Sudan on Monday asked the African Union and the UN to press Ethiopia to halt a military buildup along their border. Seven countries including Egypt, Saudi Arabia and Turkiye voiced 'grave concern' over an RSF buildup on Sudan's eastern borders."
+          ],
+          "sources": [
+            {"name": "Political.org", "url": "https://political.org/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-rapid-support-forces-camp-near-nyala-in-darfur/"},
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"}
+          ]
+        },
+        {
+          "id": "houthi-riyadh-missile-taiz-strike",
+          "title": "Saudi Arabia says it shot down a Houthi missile aimed at Riyadh, and the Houthi-run health ministry says a Taiz airstrike killed four.",
+          "summary": "The ministry blames Saudi Arabia for the Taiz strike, which it says wounded nine. The coalition reported no casualties from the intercepted launches.",
+          "score": 64,
+          "heat": "AP via Just Security, Anadolu, Drop Site, Al Jazeera",
+          "tags": ["Yemen", "Saudi Arabia", "Houthis"],
+          "unverified": true,
+          "detail": [
+            "AP, via Just Security, says Houthi health ministry spokesman Anees al-Asbahi reported an early-morning airstrike in Sabir al-Mawadim district of Taiz that killed three children and a man. Drop Site says the ministry reports nine wounded and blames Saudi Arabia.",
+            "Drop Site says coalition spokesman Maj. Gen. Turki al-Maliki reported one ballistic missile and six drones intercepted with no casualties. Each side's account rests on its own statements."
+          ],
+          "sources": [
+            {"name": "Just Security (AP)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
+          ]
+        },
+        {
+          "id": "israel-strikes-bekaa-lebanon",
+          "title": "Israel strikes the Bekaa Valley in Lebanon, the first attacks there by its new government, despite the 26 June ceasefire.",
+          "summary": "The Israeli army says it hit underground weapons storage and admits one site was in a civilian area. Hezbollah supporters protest in Beirut.",
+          "score": 60,
+          "heat": "Reuters via Just Security, Anadolu, Democracy Now, Drop Site",
+          "tags": ["Lebanon", "Israel", "Hezbollah"],
+          "detail": [
+            "Reuters, via Just Security, says the Israeli military struck underground Hezbollah infrastructure in the Bekaa on Monday, with no evacuation warning and no immediate casualty report. Anadolu says the army described the sites as underground weapons stores and acknowledged one was in a civilian area.",
+            "Democracy Now says these were the first attacks on Lebanon by the new government led by Gadi Eisenkot, and that Israel occupies more than 5% of southern Lebanon. Drop Site, citing Lebanon's state news agency, says strikes also hit Nabatieh and Baalbek, and Hezbollah supporters rallied for a 15th day outside Beirut's Palace of Justice over the explosives case referral."
+          ],
+          "sources": [
+            {"name": "Just Security (Reuters)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/15/headlines"}
+          ]
+        },
+        {
+          "id": "gaza-strikes-west-bank-arrests",
+          "title": "Gaza's health ministry reports two Palestinians killed in 24 hours; Palestinian prisoner groups report 450 West Bank arrests in a week.",
+          "summary": "Anadolu's count is at least three killed. Gaza's cumulative toll is 74,903, per the ministry.",
+          "score": 48,
+          "heat": "Drop Site and Anadolu",
+          "tags": ["Gaza", "West Bank"],
+          "unverified": true,
+          "detail": [
+            "Drop Site, citing Gaza's Ministry of Health, says two were killed and 11 wounded in 24 hours, bringing the total since 7 October 2023 to 74,903 killed and 176,588 injured. Anadolu, citing medical sources, counts at least three killed, including a girl.",
+            "Drop Site, citing the Palestinian Prisoner's Society, says Israeli forces made 450 arrests in the West Bank, including East Jerusalem, in a week, and arrested five journalists in 48 hours. It also says a detainee affairs commission reports Abdul Karim Saqqa, 41, died hours after soldiers arrested and beat him in Balata camp. These are Palestinian bodies' figures; Israel's response was not seen."
+          ],
+          "sources": [
+            {"name": "Drop Site News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"},
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "stories": [
+        {
+          "id": "india-us-trade-deal-signed",
+          "title": "Trump says the US-India trade deal is signed and worth 'at least $500 billion'; Congress calls it opaque and one-sided.",
+          "summary": "The New York Times calls the India deal preliminary. Indian shares ended muted.",
+          "score": 85,
+          "heat": "Ground News: 14 sources on the market story and 6 on the Congress criticism, a Blindspot for the left",
+          "tags": ["Trade", "US", "Economy"],
+          "detail": [
+            "Anadolu says Trump said the two countries signed the deal on the G20 sidelines in Miami after the summit's first session. Just Security, citing the New York Times, says the announced India and Vietnam deals are preliminary.",
+            "Ground News headlines show Indian shares ending muted as investors assess the deal, and Congress criticising it as opaque and favouring the US. An earlier search result put the tariff on eligible Indian goods at 17%, with legal and domestic approvals still needed; that was not confirmed in a second source.",
+            "Ground News also lists a headline that Trump says he will endorse PM Modi if he contests the 2029 election. Only the headline was seen, not the article, so that claim is unverified."
+          ],
+          "sources": [
+            {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"},
+            {"name": "Just Security (NYT)", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
+            {"name": "Ground News India", "url": "https://ground.news/interest/india"}
+          ]
+        },
+        {
+          "id": "chinakuri-rescue-50-trapped",
+          "title": "About 36 hours after a methane explosion in a West Bengal coal mine, rescuers are still trying to reach at least 50 miners.",
+          "summary": "Two of five workers already pulled out have died, per Al Jazeera.",
+          "score": 80,
+          "heat": "Followed from yesterday's edition; Drop Site citing Al Jazeera",
+          "tags": ["Disaster", "West Bengal", "Mining"],
+          "detail": [
+            "Drop Site, citing Al Jazeera, reports at least 50 miners still trapped. No second outlet was read for this edition, so the number may differ in other reports."
+          ],
+          "sources": [
+            {"name": "Drop Site News (citing Al Jazeera)", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
+          ]
+        },
+        {
+          "id": "ipl-2027-mini-auction-goa",
+          "title": "The IPL 2027 mini-auction starts in Goa on 16 December: 282 players for 66 slots.",
+          "summary": "The ten franchises hold a combined purse of Rs 302.60 crore. Lucknow Super Giants have the most, Rs 47.45 crore.",
+          "score": 70,
+          "heat": "Indian Opinion digest; cricket is the national conversation",
+          "tags": ["Cricket", "IPL"],
+          "detail": [
+            "Indian Opinion says bidding starts at 11 a.m. on 16 December. Gujarat Titans have the smallest purse, reported as Rs 8.75 crore or Rs 9.05 crore in different reports.",
+            "The same digest says bowling coach Morne Morkel said Mohammed Siraj is in contention for the second ODI against Sri Lanka in Bengaluru on 16 December, and that the team needs a left-arm seamer and a tall bowler."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/today-in-india-15-december-2026"}
+          ]
+        },
+        {
+          "id": "cbi-arrests-three-ed-officers",
+          "title": "The CBI arrests three Enforcement Directorate officers in Visakhapatnam over an alleged Rs 90 lakh bribe demand.",
+          "summary": "They are accused of seeking money from a Delhi businessman. These are allegations.",
+          "score": 62,
+          "heat": "Indian Opinion digest; one outlet in this run",
+          "tags": ["Governance", "Corruption"],
+          "unverified": true,
+          "detail": [
+            "Indian Opinion names the officers as Deepanshu Gupta, Anand Mohan Singh and Saurabh, and says reports describe the demand from businessman Pawan Kumar Ralli being negotiated from Rs 1 crore down to Rs 90 lakh.",
+            "Separately, the Karnataka High Court on 15 December paused an ED show-cause notice against Myntra and Sachin Bansal over alleged FEMA violations on foreign investment received from 2010 to 2015. The next hearing is 21 January 2027."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/today-in-india-15-december-2026"}
+          ]
+        },
+        {
+          "id": "sc-madras-hc-remarks-expunge",
+          "title": "The Supreme Court signals it may expunge Madras High Court remarks on Christianity and Abrahamic religions.",
+          "summary": "A bench led by CJI Surya Kant indicated it may use Article 142. The case concerns a trust's FCRA registration.",
+          "score": 58,
+          "heat": "Indian Opinion digest",
+          "tags": ["Courts", "Religion"],
+          "detail": [
+            "The remarks come from the High Court's 6 October ruling. Only a digest was read, not the court order."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/today-in-india-15-december-2026"}
+          ]
+        },
+        {
+          "id": "balaji-telefilms-gunfire",
+          "title": "Gunshots were reported outside Balaji Telefilms' Andheri West office in Mumbai; police say nobody was hurt.",
+          "summary": "Police are investigating a social media claim of responsibility. Accounts differ on whether two or nine rounds were fired.",
+          "score": 56,
+          "heat": "Indian Opinion digest; one outlet",
+          "tags": ["Mumbai", "Crime"],
+          "unverified": true,
+          "detail": [
+            "The digest says the incident was reported on Tuesday, 15 December. It did not name who made the online claim."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/gunfire-reported-outside-balaji-telefilms-office-in-mumbai/"}
+          ]
+        },
+        {
+          "id": "spicejet-suspension-december-31",
+          "title": "SpiceJet extends its suspension of scheduled flights to 31 December.",
+          "summary": "It first suspended services for 5 to 10 December, then extended to 17 December.",
+          "score": 54,
+          "heat": "Orissa Post and ABP Live via Indian Opinion",
+          "tags": ["Aviation", "Business"],
+          "detail": [
+            "The extension is as reported by Orissa Post and ABP Live; the digest gave no reason for the suspension."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/today-in-india-15-december-2026"}
+          ]
+        },
+        {
+          "id": "hal-lh-ladakh-trials",
+          "title": "HAL's Light Utility Helicopter lands with a payload at helipads up to 19,600 feet in Ladakh trials.",
+          "summary": "HAL says the helicopter also showed autorotation and restarted after 24 hours in freezing conditions.",
+          "score": 38,
+          "heat": "Indian Opinion digest",
+          "tags": ["Defence", "Aviation"],
+          "detail": [
+            "These are HAL's own claims about its second series of high-altitude trials from Leh."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/today-in-india-15-december-2026"}
+          ]
+        },
+        {
+          "id": "vande-bharat-jammu-srinagar-third",
+          "title": "A third Vande Bharat pair is expected on the Jammu to Srinagar route from 17 December.",
+          "summary": "Ashwini Vaishnaw is expected to flag off trains 26407 and 26408 at Srinagar.",
+          "score": 34,
+          "heat": "Indian Opinion digest",
+          "tags": ["Railways"],
+          "detail": [
+            "Northern Railway has not been quoted directly. The two existing pairs had their coaches increased from 16 to 20 after high occupancy."
+          ],
+          "sources": [
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/today-in-india-15-december-2026"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "title": "Cinema",
+      "stories": [
+        {
+          "id": "doomsday-india-presales",
+          "title": "Avengers: Doomsday opens in India on Thursday 17 December, and its advance bookings are near Rs 236 crore.",
+          "summary": "Sacnilk says it eyes a Rs 150 crore opening, which would threaten Baahubali 2's benchmark.",
+          "score": 90,
+          "heat": "Sacnilk and Bollywood Hungama lead with it; the biggest release of the week",
+          "tags": ["Hollywood", "Marvel", "Box office"],
+          "detail": [
+            "Sacnilk's front page shows total pre-sales of Rs 235.75 crore, or Rs 212.68 crore without block seats, for the Hindi, English, Telugu and Tamil releases. These are trade-site advance figures, not collections.",
+            "Bollywood Hungama's tally for the extended opening weekend is Rs 188.82 crore from 48,76,052 tickets across 58,539 shows. Bengaluru leads cities with Rs 4 crore for Sunday, then Mumbai and Delhi.",
+            "Sacnilk's headline also says global pre-sales have passed $500 million. The 150 crore opening is Sacnilk's projection."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"},
+            {"name": "Bollywood Hungama", "url": "https://www.bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-day-4-advance-booking-sunday-crosses-rs-32-crores-as-four-day-tally-nears-rs-190-crores/"}
+          ]
+        },
+        {
+          "id": "doomsday-dune-dunesday-us",
+          "title": "Cinemas brace for 'Dunesday' as Avengers: Doomsday and Dune: Part Three open on the same weekend.",
+          "summary": "Deadline projects about $1.07 billion combined worldwide. AMC will run showtimes 24 hours at over 60 locations.",
+          "score": 84,
+          "heat": "CBC, Collider and Deadline coverage",
+          "tags": ["Hollywood", "Box office"],
+          "detail": [
+            "Collider reports Doomsday set a record for domestic opening-weekend pre-sales, with an estimated $160 million in advance sales according to the tracker Global Box Office. CBC says AMC will run 24-hour showtimes from Thursday 17 to Sunday 20 December.",
+            "Deadline's projection of $1.07 billion combined is a forecast. Last weekend's box office was won by Angel Studios' Zero A.D. with $14 million, as major studios stayed away."
+          ],
+          "sources": [
+            {"name": "CBC News", "url": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292"},
+            {"name": "Collider", "url": "https://collider.com/avengers-doomsday-biggest-opening-weekend-pre-sales-domestic-box-office-record"},
+            {"name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/"}
+          ]
+        },
+        {
+          "id": "dune-part-three-india-imax",
+          "title": "Dune: Part Three's IMAX pre-sales in India alone beat Part Two's two-day India gross.",
+          "summary": "Sacnilk shows Rs 13.77 crore in total pre-sales for the 18 December release.",
+          "score": 66,
+          "heat": "Sacnilk headline",
+          "tags": ["Hollywood", "Dune", "IMAX"],
+          "detail": [
+            "Only Sacnilk's headline and its pre-sale figure were read; the article was not opened. The comparison to Part Two is Sacnilk's."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"}
+          ]
+        },
+        {
+          "id": "zero-ad-weekend-win",
+          "title": "Zero A.D.: The Birth of Christ won the US box office weekend with $14 million, helped by studios skipping the frame.",
+          "summary": "Disney's Ebenezer fell only 15% to $3.6 million.",
+          "score": 40,
+          "heat": "The Hollywood Reporter",
+          "tags": ["Hollywood", "Box office"],
+          "detail": [
+            "The Hollywood Reporter's search listing frames the win as ahead of Dunesday. The weekend's combined domestic gross was about $67 million, per a search summary."
+          ],
+          "sources": [
+            {"name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/"}
+          ]
+        },
+        {
+          "id": "eetha-day-12",
+          "title": "Shraddha Kapoor's Eetha earns Rs 6.25 crore on its second Tuesday, taking it to about Rs 97.75 crore India net.",
+          "summary": "Sacnilk shows the day up 19.0%.",
+          "score": 68,
+          "heat": "Sacnilk; earlier search results gave conflicting totals",
+          "tags": ["Bollywood", "Box office"],
+          "detail": [
+            "Sacnilk's front page lists Day 12 at Rs 6.25 crore India net and a total of Rs 97.75 crore. Other pages in the search results gave different totals without saying whether they were net or gross, so treat the total as provisional."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"}
+          ]
+        },
+        {
+          "id": "ramayana-part-1-day-41",
+          "title": "Ramayana Part 1 passes Rs 1,096 crore India net on Day 41, Sacnilk reports.",
+          "summary": "Sacnilk's own page shows two different Day 41 figures, Rs 1.42 crore and Rs 1.30 crore.",
+          "score": 52,
+          "heat": "Sacnilk",
+          "tags": ["Bollywood", "Box office"],
+          "unverified": true,
+          "detail": [
+            "The page header gives Rs 1.42 crore for Day 41 and a total of Rs 1,096.47 crore; the 'In cinemas now' panel gives Rs 1.30 crore, down 7.1%. The conflict is on Sacnilk's own page."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"}
+          ]
+        },
+        {
+          "id": "king-trailer-meta-outage",
+          "title": "Shah Rukh Khan's King trailer launch was disrupted by a Meta outage, and its bookings window is his longest since 2023.",
+          "summary": "Both points are Sacnilk headlines; the articles were not opened.",
+          "score": 62,
+          "heat": "Sacnilk headlines",
+          "tags": ["Bollywood", "Shah Rukh Khan"],
+          "unverified": true,
+          "detail": [
+            "Sacnilk's headline says King eyes SRK's longest advance booking window since his 2023 comeback. A second headline reports the trailer launch was disrupted by a Meta outage. Details were not read."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"}
+          ]
+        },
+        {
+          "id": "salman-monster-eid-2027-clash",
+          "title": "Salman Khan's Monster is postponed to Eid 2027, where it would clash with Aneet Padda's Shakti Shalini.",
+          "summary": "Sacnilk reports the first major festive clash of 2027 as locked. Akshay Kumar's family film is also in the frame.",
+          "score": 46,
+          "heat": "Sacnilk summary",
+          "tags": ["Bollywood", "Release dates"],
+          "unverified": true,
+          "detail": [
+            "This comes from a summarised read of Sacnilk's page and a search result that mentions the Akshay Kumar film clashing with Shakti Shalini. Which clash applies to which date was not made clear, so the card keeps to the Monster postponement."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"}
+          ]
+        },
+        {
+          "id": "jailer-2-overseas-280-crore",
+          "title": "Jailer 2 closes overseas at Rs 280 crore, becoming the third-highest-grossing South Indian film abroad.",
+          "summary": "Sacnilk says it passed Pushpa 2 and Kalki 2898 AD.",
+          "score": 44,
+          "heat": "Sacnilk headline",
+          "tags": ["South cinema", "Box office"],
+          "detail": [
+            "Only Sacnilk's headline was read. Separately, a promo for Chiranjeevi's Netflix talk show Megaverse has Nagarjuna asked about rumours linking him to Tabu, and he replies 'Yes, I did buy her a house'. The promo gives no further detail, and Tabu has said she built her home on land she owned (Indian Opinion)."
+          ],
+          "sources": [
+            {"name": "Sacnilk", "url": "https://www.sacnilk.com/"},
+            {"name": "Indian Opinion", "url": "https://indianopinion.org/chiranjeevi-asks-nagarjuna-about-tabu-rumours-in-megaverse-promo/"}
+          ]
+        }
+      ]
+    }
+  ]
+}
