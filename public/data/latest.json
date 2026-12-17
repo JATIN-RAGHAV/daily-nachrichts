@@ -1,749 +1,1489 @@
 {
-  "edition": "Wednesday, 16 December 2026",
-  "generated": "2026-12-16 02:07 UTC (07:37 IST)",
-  "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
-  "headline": "A researcher publishes an iOS sandbox-escape exploit after five months without an Apple reply, Israel strikes Lebanon under its new government, and Avengers: Doomsday opens in India on Thursday.",
-  "standfirst": "Also today: Google releases Gemini Decision 2, Russia and Ukraine agree a 24 to 26 December ceasefire, and the Supreme Court takes the delimitation challenge on 6 January.",
-  "notes": [
-    "Phoenix run for 16 December, started by hand at 07:27 IST and assembled by Claude Sonnet 5.5 (claude-sonnet-5-5). This session is marked private.",
-    "No browser was connected: the owner's X feed and the X accounts @aravind and @keshavbedi were not read, and Moctale was not fetched (bot check).",
-    "The Reddit film feeds had returned nothing when this edition was written, so no Cinema card has a Reddit rank.",
-    "Ground News: the home page loaded in part with no source counts, the World page was empty, and the India page gave source counts for a few stories only.",
-    "Deadline, The Hollywood Reporter and Forbes refused automated fetches, so their items are known only from search headlines and snippets. The Health100 notice and the Rtings video could not be read, so neither has a card.",
-    "Several /krieg/ cards rest on low-grade aggregators or on one side's claim and are marked unverified. Figures from India box-office trackers differ between trackers.",
-    "Several /tech/ stories involve AI labs that compete with or include Anthropic, which makes the model that wrote this edition."
-  ],
-  "sections": [
+ "edition": "Thursday, 17 December 2026",
+ "generated": "2026-12-17 05:09 UTC (10:39 IST)",
+ "model": "Claude Opus 5.5 (claude-opus-5-5)",
+ "headline": "Anna's Archive says it is locked out of its servers and will likely end, Iran says it is moving to break the US naval blockade, and Avengers: Doomsday opens with Marvel's lowest Rotten Tomatoes score.",
+ "standfirst": "Also today: India and the EU sign their free trade agreement in Brussels, Canada's Bill C-22 becomes law and Windscribe says it will leave, and Russia and Ukraine complete the largest prisoner swap of the war.",
+ "notes": [
+  "Phoenix run for 17 December, started by hand at 10:39 IST. Research by four Claude Sonnet 5.5 (claude-sonnet-5-5) agents; assembled, checked and published by Claude Opus 5.5 (claude-opus-5-5). This session is marked private.",
+  "X feed not reachable (no browser connected); two web searches for trending tech and AI news stood in for it. X accounts @aravind and @keshavbedi not read (no browser connected).",
+  "Ground News: the home page returned only its daily briefing without source counts or bias splits, the World page returned empty, and the India page was thin. Geo and Krieg heat lines rest on outlet counts.",
+  "Reddit: the top-today RSS fetch for the six film subreddits returned nothing within 13 minutes, so no Cinema heat line uses a Reddit rank. Moctale was not read (bot check).",
+  "Not opened: Deadline and The Hollywood Reporter (redirects), Business Standard and the Washington Post (403), and Allstate's service page (timeout). Those stories rest on search summaries and other outlets, as each card says.",
+  "Left out: a report that France's Court of Cassation rejected Marine Le Pen's constitutional challenge, and a report that Argentina's Chamber of Deputies suspended the 2027 primaries. Each was carried only by one aggregator and could not be confirmed.",
+  "Serbia: one aggregator dated the Baric factory blast 14 December. AP, ITV and others date it 12 December, and the card uses that date."
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "stories": [
     {
-      "id": "tech",
-      "title": "Tech",
-      "stories": [
-        {
-          "id": "ios-hotd0g-zero-day",
-          "title": "A researcher publishes an iOS sandbox-escape exploit, hotd0g, saying Apple never answered a July report.",
-          "summary": "The GitHub repo claims access to other apps' data on iOS 15.0 through 27.3 RC. Nobody on Hacker News confirmed it works, and Apple has not commented.",
-          "score": 94,
-          "heat": "Top of Hacker News with 1,794 points and 920 comments; CyberInsider, MacRumors and The Register carry it per Techmeme",
-          "tags": ["Security", "Apple", "iOS"],
-          "unverified": true,
-          "about": "A sandbox escape lets a malicious app read data that iOS normally keeps private to other apps.",
-          "detail": [
-            "The repo by the GitHub user lostfnm describes a chain that starts in siriactionsd, a daemon whose XPC interface (com.apple.siri.VoiceShortcuts.xpc, about 70 methods) has a method, resolveBookmarkData:completion:, that skips the allowFileBookmarksAccess check. Chained with a path traversal in PhotosFileProvider and an inode lookup in LocalStorage, the README claims read and write access to /private/var/mobile/Containers, Media and Library. It says the chain does not reach the Keychain, TCC or live Health data.",
-            "The README lists iOS 15.0 through 27.3 (RC) as affected. The author says they reported the bug to Apple on 24 July 2026, that the report never progressed, and that a 'Fall 2026' fix estimate was removed. They published about five months later, saying at least two other people have the exploit and a bounty is unlikely after public release.",
-            "Hacker News commenters argued over whether five months without follow-up justified release. None said they had confirmed the exploit works, and no Apple reply is shown. All technical claims come from the repo itself."
-          ],
-          "sources": [
-            {"name": "GitHub: lostfnm/hotd0g", "url": "https://github.com/lostfnm/hotd0g"},
-            {"name": "Hacker News discussion", "url": "https://news.ycombinator.com/item?id=50906571"}
-          ],
-          "link": {"name": "hotd0g repository", "url": "https://github.com/lostfnm/hotd0g"}
-        },
-        {
-          "id": "gemini-decision-2",
-          "title": "Google releases Gemini Decision 2, a model that returns probability scores for typed questions instead of writing text.",
-          "summary": "Google says it responds in 120 to 170 ms and ties for first on the Artificial Analysis Decision Index at 79. Input costs $0.10 per million tokens and output is free.",
-          "score": 72,
-          "heat": "185 points and 64 comments on Hacker News; Google, Artificial Analysis and RuntimeWire per Techmeme",
-          "tags": ["AI", "Google", "Models"],
-          "unverified": true,
-          "about": "A decision model answers fixed questions about text, images, audio, video or PDFs with calibrated probabilities in one step.",
-          "detail": [
-            "Google's post, dated 15 December, says Decision 2 takes text, image, audio, video or PDF input plus fixed questions (yes or no, multiple choice, rubric) and returns probability scores. It handles up to 256K tokens, with end-to-end latency of 120 to 170 ms.",
-            "Google says it ties for first on the Artificial Analysis Decision Index at 79, up 13 points. Pricing is $0.10 per million input tokens and $0 for output, the same as Decision 1, and shared input is billed once per request. It is in Google AI Studio, in public preview for Gemini for business on Google Cloud, and works with LangChain, Vercel, LiteLLM and OpenRouter.",
-            "The benchmark and speed figures are Google's. Techmeme adds that Google says teams have scored over 30 billion decisions through the API."
-          ],
-          "sources": [
-            {"name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"},
-            {"name": "Techmeme", "url": "https://www.techmeme.com/"}
-          ],
-          "link": {"name": "Gemini Decision 2 announcement", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"}
-        },
-        {
-          "id": "openpilot-1-0",
-          "title": "comma.ai releases openpilot 1.0, ten years after the first alpha, with one end-to-end driving model.",
-          "summary": "It supports 335 cars from 26 brands and adds always-on driver sleep detection. The benchmark claim is comma's own.",
-          "score": 68,
-          "heat": "593 points and 228 comments on Hacker News; no other outlet found",
-          "tags": ["Self-driving", "Open source"],
-          "unverified": true,
-          "about": "comma.ai sells aftermarket hardware that adds driver assistance to existing cars; openpilot is its open-source software.",
-          "detail": [
-            "comma's blog says steering, gas and brakes now come from one end-to-end model that learned from 10 million minutes of human driving. The project reports 335 supported cars from 26 brands, over 420 million miles driven, 102 releases, 64,000 GitHub stars and 972 contributors.",
-            "New in 1.0 are vision-based driver monitoring and sleep detection that runs even when openpilot is not engaged. comma claims state-of-the-art results on NVIDIA's driving benchmark against Alpamayo and Qwen-Drive. That comparison is the company's claim.",
-            "Installation with the comma four hardware takes about five minutes, according to the post."
-          ],
-          "sources": [
-            {"name": "comma.ai blog", "url": "https://blog.comma.ai/openpilot1.0/"}
-          ],
-          "link": {"name": "openpilot 1.0 announcement", "url": "https://blog.comma.ai/openpilot1.0/"}
-        },
-        {
-          "id": "go-llm-contributions",
-          "title": "The Go team sets a policy for AI-assisted contributions: people stay accountable, and AI tools cannot be co-authors.",
-          "summary": "Contributors must be able to explain every changed line. Non-compliant submissions may be closed without review and repeat offenders banned.",
-          "score": 66,
-          "heat": "328 points and 113 comments on Hacker News; the official Go blog is the only source",
-          "tags": ["Go", "AI", "Open source"],
-          "detail": [
-            "The go.dev blog post of 14 December says 'accountability for contributions to Go rests with people, not AI or other tools'. Contributors must review their own work, explain every changed line and follow project style.",
-            "AI tools cannot be listed as co-authors because only humans sign the CLA. Bug reports must state impact, change descriptions need a hand-written summary, and rough LLM drafts must be labelled WIP.",
-            "The project may close non-compliant contributions without review and ban repeat violators. It is exploring an AGENTS.md file and self-attestation for new contributors."
-          ],
-          "sources": [
-            {"name": "Go blog", "url": "https://go.dev/blog/llm-era"}
-          ],
-          "link": {"name": "Go Contributions in the LLM Era", "url": "https://go.dev/blog/llm-era"}
-        },
-        {
-          "id": "loop-engineering",
-          "title": "An essay, 'Principles of Loop Engineering', sets out rules for running autonomous AI coding loops.",
-          "summary": "The author reports PRs graded C or worse falling from 33% to 8% and median PR size from 106 to 37 changed lines. It is one practitioner's account.",
-          "score": 62,
-          "heat": "529 points and 347 comments on Hacker News; no other outlet found",
-          "tags": ["AI", "Coding agents"],
-          "unverified": true,
-          "detail": [
-            "The essay on jonathannen.com gives principles including backpressure (cap open PRs per loop), one purpose per loop, using the codebase as the harness, letting loops delete code, fast feedback, and stop triggers with a kill switch. The author says they build loops at a company called Pyn.",
-            "It offers a throughput formula, T = C / (1 - A), where C is reviews per period and A the automerge ratio. With 10 reviews a day that gives 10 PRs at 0% automerge and 200 at 95%.",
-            "The reported results are the author's own: PRs graded C or worse fell from 33% in September to 15% and then 8% in November, median PR size fell from 106 to 37 changed lines, and CI that took 13 hours at 100 PRs a day was cut to 90 seconds."
-          ],
-          "sources": [
-            {"name": "jonathannen.com", "url": "https://jonathannen.com/principles-of-loop-engineering/"}
-          ],
-          "link": {"name": "Principles of Loop Engineering", "url": "https://jonathannen.com/principles-of-loop-engineering/"}
-        },
-        {
-          "id": "open-models-petition",
-          "title": "A foundation petitions Congress to reject the TRACE Act, which it says would tie identities to downloads of foreign AI models.",
-          "summary": "The Open Intelligence Foundation describes the bill from its own reading. The bill text was not checked here.",
-          "score": 55,
-          "heat": "221 points and 78 comments on Hacker News; no news outlet found covering the letter",
-          "tags": ["AI policy", "Open models"],
-          "unverified": true,
-          "about": "The Open Intelligence Foundation is a 501(c)(3) that advocates for open-source and open-weight AI.",
-          "detail": [
-            "The open letter targets the bipartisan TRACE Act (H.R. 11301). The foundation says it would make platforms collect identifying information from people who upload or download designated foreign-origin AI models, and keep records linking identities to models.",
-            "It also names the Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, the Remote Access Security Act and chip export limits. It asks Congress to protect open weights as speech, citing Bernstein v. State Department (1996) and Junger v. Daley (2000), and admits courts have not ruled whether model weights are protected speech.",
-            "The signatory list was empty in the fetched text. Everything here is the foundation's description of the bills."
-          ],
-          "sources": [
-            {"name": "Open Intelligence Foundation", "url": "https://openintelligence.foundation/protect-open-models/"}
-          ],
-          "link": {"name": "Open letter and petition", "url": "https://openintelligence.foundation/protect-open-models/"}
-        },
-        {
-          "id": "lyria-4",
-          "title": "Google DeepMind announces Lyria 4, a music model that plans a song's structure before rendering it.",
-          "summary": "It renders 48 kHz tracks of 45 seconds to five minutes and is live in Google Flow Music. Quality claims are Google's.",
-          "score": 52,
-          "heat": "73 points and 69 comments on Hacker News; The Verge, VentureBeat and Ars Technica per Techmeme",
-          "tags": ["AI", "Google", "Music"],
-          "unverified": true,
-          "detail": [
-            "Google's post of 15 December says Lyria 4 first drafts a timestamped outline (sections, BPM, instrumentation, lyrics) and then renders audio. It accepts reference audio such as a stem, a hummed melody or a 5 to 20 second style clip, and can rewrite sections, swap stems, make covers and change genre.",
-            "Lyrics can be translated across English, Spanish, French, Italian, Portuguese and Japanese, per the blog. Techmeme says 28 languages; the blog's six are used here. Every track carries a SynthID watermark.",
-            "It is live in Google Flow Music, available through the Gemini API and AI Studio (instrumental uploads only), in early preview in the Gemini app for AI Ultra, and in YouTube Dream Track for Shorts. Google lists weaknesses: tiny edits in dense mixes, fine mixing and odd time signatures."
-          ],
-          "sources": [
-            {"name": "Google DeepMind blog", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"}
-          ],
-          "link": {"name": "Lyria 4 announcement", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"}
-        },
-        {
-          "id": "go-sdk-binary-bloat",
-          "title": "A developer says the Anthropic and OpenAI Go SDKs added about 75 MB to a Go binary.",
-          "summary": "He blames runtime reflection through html/template, which disables the linker's dead-code removal, and replaced both SDKs with direct HTTP calls.",
-          "score": 48,
-          "heat": "166 points and 101 comments on Hacker News; no other outlet found",
-          "tags": ["Go", "AI", "SDKs"],
-          "unverified": true,
-          "detail": [
-            "Joseph Liu's post of 15 December says his binary passed 100 MB, with about 25 MB from the Anthropic SDK and about 51 MB from the OpenAI SDK. He says reflection through html/template stops the Go linker from removing unused code, so about 500 service methods stayed in though he used one. The OpenAI SDK also registers union types in init functions.",
-            "Removing html/template cut sizes sharply, but the post gives inconsistent figures in two places (8 and 25 MB in one, 12 and 29 MB in another). He swapped both SDKs for direct HTTP calls and asks both vendors to slim their SDKs, which pull in about 300,000 lines.",
-            "This is one developer's measurement."
-          ],
-          "sources": [
-            {"name": "jo3-l.dev", "url": "https://jo3-l.dev/posts/chonky-sdk/"}
-          ],
-          "link": {"name": "The SDK binary-size post", "url": "https://jo3-l.dev/posts/chonky-sdk/"}
-        },
-        {
-          "id": "fly-sprites-2",
-          "title": "Fly.io documents Sprites 2, persistent Linux environments that sleep when idle, with forkable checkpoints.",
-          "summary": "New: public or private URLs, custom container images including NixOS, scheduled automations and always-on Sprites. It runs in one region, Virginia.",
-          "score": 44,
-          "heat": "109 points and 75 comments on Hacker News; the Fly.io docs are the only source",
-          "tags": ["Cloud", "Fly.io", "Infrastructure"],
-          "about": "Sprites are Fly.io's persistent, sleep-when-idle Linux environments, aimed at running agents and dev workloads.",
-          "detail": [
-            "The docs describe per-service URLs, an internal network with explicit grants, forking a checkpointed disk into many Sprites (memory and processes are not copied), custom images with systemd and NixOS, durable or ephemeral disks, SSH control and scoped tokens up to 365 days.",
-            "Pricing is per second: $0.0385 per CPU-hour, $0.021875 per GB-hour of memory, $0.50 per GiB-month of hot storage and $0.02 cold. The default is 8 CPU, 8 GB and 100 GB, with a maximum of 16 vCPU and 32 GB.",
-            "It runs only in Virginia (iad) and is not yet covered by Fly's SOC 2 or EU data terms. There is no automatic migration from Sprites 1. The page gives no publication date."
-          ],
-          "sources": [
-            {"name": "Fly.io docs", "url": "https://docs.fly.io/sprites/sprites-2/overview"}
-          ],
-          "link": {"name": "Sprites 2 overview", "url": "https://docs.fly.io/sprites/sprites-2/overview"}
-        },
-        {
-          "id": "zruby",
-          "title": "ZRuby, a Ruby implementation written in Zig, passes most of CRuby's basic tests but is slower than CRuby.",
-          "summary": "It uses the Prism parser, a register VM and two moving garbage collectors. About 2,970 of roughly 3,790 ruby/spec files run in CI.",
-          "score": 42,
-          "heat": "203 points and 37 comments on Hacker News; the repo is the only source",
-          "tags": ["Ruby", "Zig", "Languages"],
-          "detail": [
-            "The repo under the GitHub name tenderlove (Apache-2.0) targets Ruby master (4.1). It has an optimizing compiler, a register VM, a Zig semi-space GC and MMTk, green threads with non-blocking IO, Ractors and experimental C extensions.",
-            "CRuby's btest passes with 7 known failures, and about 2,970 of roughly 3,790 ruby/spec files run in CI. It is currently slower than CRuby. The roadmap lists compatibility, an optimizing middle end, AOT and a speculative JIT.",
-            "The repo shows 1,628 commits and 286 stars."
-          ],
-          "sources": [
-            {"name": "GitHub: tenderlove/zruby", "url": "https://github.com/tenderlove/zruby"}
-          ],
-          "link": {"name": "ZRuby repository", "url": "https://github.com/tenderlove/zruby"}
-        },
-        {
-          "id": "uw-ipd-blacklight",
-          "title": "The UW Institute for Protein Design says 'Blacklight' found data abnormalities in one of its papers and is investigating.",
-          "summary": "The abnormalities are in electron-microscopy particle sizes and confocal fluorescence data. The statement does not name the paper.",
-          "score": 38,
-          "heat": "66 points and 15 comments on Hacker News; no other outlet found",
-          "tags": ["Science", "Research integrity"],
-          "unverified": true,
-          "about": "The Institute for Protein Design at the University of Washington is the protein-design lab led by David Baker.",
-          "detail": [
-            "The institute's statement (12 December, updated 14 December) says Blacklight identified abnormalities in one paper's particle size distributions and confocal fluorescence intensity data. It is investigating how NumPy-generated values got into the publication.",
-            "For Figure 2D the team manually remeasured nanoparticle sizes from 67 electron micrographs in ImageJ, with sample sizes of 857, 223, 439, 428 and 422 particles for the 40, 20, 13, 10 and 8 degree cone-angle designs. A separate fluorescence investigation is under way in a collaborator's lab, and a full report is promised.",
-            "The page does not name the paper or journal or say what Blacklight is. This is the institute's own statement."
-          ],
-          "sources": [
-            {"name": "UW IPD statement", "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"}
-          ],
-          "link": {"name": "Statement on Blacklight findings", "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"}
-        }
-      ]
+     "id": "annas-archive-ends",
+     "title": "Anna's Archive says it has been locked out of its servers and will likely end.",
+     "summary": "The shadow library's own page calls it an apparent enforcement action and says most data was backed up by volunteers and a few companies. Donations will not be refunded.",
+     "score": 95,
+     "heat": "2,675 points and 655 comments on Hacker News, the day's top story; escalating",
+     "tags": [
+      "Piracy",
+      "Internet",
+      "Libraries"
+     ],
+     "unverified": true,
+     "about": "Anna's Archive is a search engine and shadow library that indexes books, papers and other works, much of it copyrighted.",
+     "detail": [
+      "The site's front page now carries a notice titled 'The end of Anna's Archive'. It says the team believes an enforcement action locked it out of its servers, and that without servers or access to the data it cannot keep operating. It says: 'This will likely be the end of Anna's Archive.' The notice names no agency or court and gives no shutdown date.",
+      "Most of the data was backed up by volunteers and a small number of companies, according to the notice, and the team says it will explore options for long-term preservation. It links a final full git tree of the source code dated 16 December 2026.",
+      "Donations are mostly cut off too. The team says monthly donations barely covered server costs, that remaining savings go to preservation, and that donations will not be refunded. If the project resumes it says it will try to honour existing memberships.",
+      "Future official messages will be signed with a PGP key listed on the page; the team says anyone else claiming to be Anna's Archive is a fraudster. All of this is the site's own account; no outside outlet confirmed the cause when this was written."
+     ],
+     "sources": [
+      {
+       "name": "Anna's Archive notice",
+       "url": "https://annas-archive.gl/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50924202"
+      }
+     ],
+     "link": {
+      "name": "Anna's Archive",
+      "url": "https://annas-archive.gl/"
+     }
     },
     {
-      "id": "geo",
-      "title": "Geopolitics",
-      "stories": [
-        {
-          "id": "g20-doral",
-          "title": "Trump hosts the G20 at his Doral resort without Ukraine's president or South Africa.",
-          "summary": "Putin spoke by video and Lavrov attended. Zelenskiy was not invited, which troubled European leaders.",
-          "score": 74,
-          "heat": "Carried by Reuters, NPR, ABC, NBC and CBS; the summit ended 15 December",
-          "tags": ["G20", "Diplomacy", "United States"],
-          "detail": [
-            "The summit ran on 14 and 15 December at Trump National Doral near Miami and Mar-a-Lago. Trump said the agenda was 'trade, war and peace'. Putin addressed it by video and Lavrov attended.",
-            "Trump said Zelenskiy was not invited because Ukraine is not a G20 member, which troubled European leaders. South Africa was excluded. Saudi Crown Prince Mohammed bin Salman spoke remotely and called the Strait of Hormuz a 'fundamental pillar' of the world economy (The Hill, via Just Security).",
-            "The summit ended the US turn in the rotating G20 presidency."
-          ],
-          "sources": [
-            {"name": "Just Security early edition, 15 December", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
-          ]
-        },
-        {
-          "id": "us-china-truce-deadline",
-          "title": "Xi tells Trump trade imbalances should be solved by cooperation, as the US-China tariff truce nears its 10 January end.",
-          "summary": "The truce caps US tariffs on Chinese imports at 20%. Canada says talks are stalled ahead of a 1 January tariff deadline.",
-          "score": 58,
-          "heat": "Korea Times and others; outcome of the leaders' meeting not found",
-          "tags": ["Trade", "China", "Tariffs"],
-          "unverified": true,
-          "detail": [
-            "Xi said imbalances should be handled by cooperation and not new restrictions, contradicting Trump's defence of tariffs. The two leaders were expected to discuss extending the truce, which expires on 10 January.",
-            "Trump floated selling US crude to China. Canadian PM Mark Carney said talks with the US are stalled ahead of a 1 January deadline on threatened tariffs on Canadian cars, trucks and parts.",
-            "This rests on a Korea Times report seen only in search; the result of the Xi and Trump meeting was not found."
-          ],
-          "sources": [
-            {"name": "Korea Times", "url": "https://www.koreatimes.co.kr/world/20261215/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"}
-          ]
-        },
-        {
-          "id": "gansu-earthquake",
-          "title": "An earthquake in Gansu, China, on 14 December kills at least 62, with more under debris.",
-          "summary": "China's monitor rated it M5.8 and USGS M5.4. The toll is high for the magnitude.",
-          "score": 55,
-          "heat": "One aggregator citing the Irish Times and state TV; no wire report read",
-          "tags": ["Disaster", "China"],
-          "unverified": true,
-          "detail": [
-            "The quake hit Huining county at 05:13 local time on 14 December at about 10 km depth. China's monitor rated it M5.8 and USGS M5.4.",
-            "The Irish Times, as relayed by Rio Times, reports at least 62 dead (60 in Gansu, 2 in Ningxia), 129 injured and more than 6,300 houses damaged. State TV said 41 people were believed buried. Beijing allocated 140 million yuan for rescue and 100 million for rebuilding, and temperatures fell to -15C.",
-            "The toll is unusually high for this magnitude and rests on a single aggregator."
-          ],
-          "sources": [
-            {"name": "Rio Times", "url": "https://www.riotimesonline.com/china-gansu-earthquake-62-dead-december-2026"}
-          ]
-        },
-        {
-          "id": "bwc-working-group",
-          "title": "Talks in Geneva create a working group on compliance and verification for the Biological Weapons Convention.",
-          "summary": "A US official called it historic. No timeframe is set.",
-          "score": 36,
-          "heat": "Reuters via Just Security; one wire",
-          "tags": ["Arms control", "Diplomacy"],
-          "unverified": true,
-          "about": "The Biological Weapons Convention is the 1975 treaty banning biological weapons; it has no verification system.",
-          "detail": [
-            "On Saturday 13 December the parties agreed to set up a working group on compliance and verification, the biggest update to the 1975 convention in decades. US Under Secretary Thomas DiNanno called it 'historic'.",
-            "No timeframe was set. The characterisation comes from a US official as relayed by one wire."
-          ],
-          "sources": [
-            {"name": "Just Security early edition, 15 December", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
-          ]
-        },
-        {
-          "id": "colombia-cuba-nicaragua",
-          "title": "Colombia's president says he is cutting diplomatic ties with Cuba and Nicaragua over alleged rights abuses.",
-          "summary": "Abelardo de la Espriella announced it as reported by the BBC and the Wall Street Journal.",
-          "score": 33,
-          "heat": "BBC and WSJ via Just Security",
-          "tags": ["Diplomacy", "Latin America"],
-          "unverified": true,
-          "detail": [
-            "President Abelardo de la Espriella said Colombia is cutting diplomatic ties with Cuba and Nicaragua over alleged human-rights abuses, per the BBC and WSJ as summarised by Just Security. Details of the timing were not read.",
-            "Separately he said at least 13 people were killed in an armed attack on the village of Yarumales."
-          ],
-          "sources": [
-            {"name": "Just Security early edition, 15 December", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
-          ]
-        },
-        {
-          "id": "gambia-election",
-          "title": "Gambia's Adama Barrow is declared winner of a third term with 39.3% of the vote.",
-          "summary": "Opposition candidates Ousainou Darboe (34.5%) and Bensouda conceded.",
-          "score": 28,
-          "heat": "Wikipedia summary only; no outlet read",
-          "tags": ["Elections", "Africa"],
-          "unverified": true,
-          "detail": [
-            "In the 5 December presidential vote, incumbent Adama Barrow was declared winner with 39.3%, ahead of UDP's Ousainou Darboe at 34.5%. Darboe and Bensouda conceded.",
-            "These figures come from Wikipedia's election page, not from a news report."
-          ],
-          "sources": [
-            {"name": "Wikipedia: 2026 Gambian presidential election", "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"}
-          ]
-        }
-      ]
+     "id": "dont-want-your-claude-output",
+     "title": "A Hacker News post titled 'I don't want your goddamn Claude output' hits 1,251 points as people complain about colleagues pasting unread AI text.",
+     "summary": "The author says pasting unchecked AI output is disrespectful and pushes verification onto the reader. Hundreds of commenters describe the same pattern at work.",
+     "score": 82,
+     "heat": "1,251 points and 574 comments on Hacker News; one source, a text post",
+     "tags": [
+      "AI",
+      "Work",
+      "Culture"
+     ],
+     "unverified": true,
+     "detail": [
+      "The post is a text submission on Hacker News. The author objects to walls of text generated by someone else's Claude, used to look expert, to ask 'does this make sense?', or to hand off checking work. The core complaint is that pasting unread AI output shifts work onto the reader.",
+      "Commenters describe coworkers who route all Slack messages through AI agents, managers who encourage AI-written updates for leadership, and experts who are sent AI-generated work to review, so the skilled person does the unskilled person's job.",
+      "Others raise comprehension debt in AI-written code and security risk, and some say heavy AI users are training their own replacements. A minority defend AI for summarising threads and say the real problem is how chat norms are set. This summary rests on the top comments only; the thread has well over 500."
+     ],
+     "sources": [
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50927814"
+      }
+     ]
     },
     {
-      "id": "krieg",
-      "title": "Krieg",
-      "stories": [
-        {
-          "id": "iran-war-hormuz",
-          "title": "Iran says Hormuz could reopen within a day if the US keeps its commitments, as Trump says he could go on the offensive.",
-          "summary": "The war began on 28 February 2026. Oil prices were above $96 a barrel in early December.",
-          "score": 90,
-          "heat": "Wire services and US networks; ongoing since 28 February",
-          "tags": ["Iran", "Hormuz", "Oil"],
-          "unverified": true,
-          "detail": [
-            "Iranian foreign minister Abbas Araghchi said on 15 December that Hormuz could reopen within a day if the US honours the Islamabad memorandum, per a Caspian Post summary. Iran has said Hormuz stays closed until its seven conditions are met. At the G20 Trump said higher oil prices were a 'small price to pay' and that he could go on the 'offensive'.",
-            "The most recent detailed account read was a CBS live blog from 2 and 3 December: UKMTO counted 17 tankers struck since 1 November and Kpler counted 19 vessel attacks in November. Brent was above $96 and CENTCOM said its blockade had redirected 163 vessels. The Treasury had sanctioned 282 Iran-linked targets in 100 days.",
-            "The IRGC said tankers hit mines; CENTCOM rejected that and it was not corroborated. The 15 December Araghchi remark was seen only in a search summary."
-          ],
-          "sources": [
-            {"name": "CBS News live updates", "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"},
-            {"name": "Caspian Post", "url": "https://caspianpost.com/iran/iran-says-hormuz-could-reopen-within-24-hours-if-us-meets-commitments"}
-          ]
-        },
-        {
-          "id": "ukraine-christmas-ceasefire",
-          "title": "Russia says it will observe a ceasefire from 24 to 26 December, and 500 Ukrainian prisoners come home in a first-day swap.",
-          "summary": "Russia confirmed 500 of its own men were returned. Reuters reports Zelenskiy would step aside if it helped end the war.",
-          "score": 84,
-          "heat": "Axios, Kyiv Independent and Reuters; both sides confirm the ceasefire and swap",
-          "tags": ["Ukraine", "Russia", "Ceasefire"],
-          "detail": [
-            "Trump said Putin agreed to extend a holiday ceasefire to 24 to 26 December. Russia's Defence Ministry said it will observe it from 00:01 Moscow time on 24 December to 00:01 on 26 December, covering front lines and long-range strikes (Axios, via Just Security). Envoy Jared Kushner confirmed the dates.",
-            "Ukraine received 500 prisoners on day one of a two-day swap, and Russia confirmed 500 returned to Russia (Kyiv Independent).",
-            "A Reuters exclusive, seen second-hand, says Zelenskiy would step down and not seek re-election if it helped end the war, and that he declined Trump's urging to go to Moscow. Zelenskiy's claim that Russia made no successful offensives in 2026 is his own and unverified."
-          ],
-          "sources": [
-            {"name": "Just Security early edition, 15 December", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"},
-            {"name": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-war-latest-500-ukrainian-pows-returned-from-russian-captivity-as-multiple-stage-swap-starts/"}
-          ]
-        },
-        {
-          "id": "israel-lebanon-bekaa",
-          "title": "Israel strikes Hezbollah sites in Lebanon's Bekaa Valley in the first attack under its new government.",
-          "summary": "The IDF says one site made missiles, and Lebanon's state news agency reported several strikes. The new prime minister is Gadi Eisenkot.",
-          "score": 78,
-          "heat": "Al Jazeera and Dropsite; the IDF and Lebanon's NNA agree strikes happened",
-          "tags": ["Lebanon", "Israel", "Hezbollah"],
-          "detail": [
-            "On Monday 14 December Israel struck underground Hezbollah weapons sites in the Bekaa Valley, the first strikes under PM Gadi Eisenkot, with Avigdor Lieberman as defence minister. The IDF said one site had made missiles. Lebanon's NNA reported several strikes with no immediate casualty reports and no evacuation warnings.",
-            "Dropsite, citing NNA, says on 15 December Israeli jets hit Kfar Tibnit twice and shelled Al-Mansouri and Shmustar heights. The IDF admitted one target was in a civilian area. Israel holds a zone of roughly 10 km in the south.",
-            "A UN report of 2 December said Israel may have committed war crimes in Lebanon, which Israel rejects."
-          ],
-          "sources": [
-            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"},
-            {"name": "Dropsite News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
-          ]
-        },
-        {
-          "id": "sudan-nyala-strike",
-          "title": "Sudan's army bombs an RSF training site in Nyala, with an unnamed army source claiming at least 150 killed.",
-          "summary": "Eight states issued a joint statement on the Blue Nile fighting and build-ups on Sudan's eastern border.",
-          "score": 66,
-          "heat": "Al Jazeera via an aggregator and Dropsite; the 150 figure comes from one army source",
-          "tags": ["Sudan", "RSF"],
-          "unverified": true,
-          "detail": [
-            "The Sudanese Armed Forces bombed an RSF training site in Nyala late on 14 December. Al Jazeera cited an unnamed army source for at least 150 RSF fighters killed, reportedly preparing to deploy to Kordofan and Blue Nile (Dropsite).",
-            "Sudan's government says forces are massing inside Ethiopia to attack Gedaref, which Ethiopia denies. On 15 December Egypt, Saudi Arabia, Qatar, Turkiye, Kuwait, Oman, Pakistan and Somalia issued a joint statement on the Blue Nile fighting and eastern border build-ups.",
-            "A UN panel found in July 2026 that the RSF committed genocide in El Fasher."
-          ],
-          "sources": [
-            {"name": "Dropsite News", "url": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"},
-            {"name": "Occasional Digest", "url": "https://occasionaldigest.com/how-is-sudans-war-testing-regional-alliances-sudan-war-news/"}
-          ]
-        },
-        {
-          "id": "houthis-saudi-war",
-          "title": "The Houthis are now fighting Saudi Arabia and Yemen's government, not shipping; a Taiz strike reportedly kills four.",
-          "summary": "The Houthi-run Health Ministry says an airstrike on Taiz killed three children and a man. Each side's casualty claims are unverified.",
-          "score": 62,
-          "heat": "Al Jazeera, CBS and AP via Just Security; each casualty claim comes from one side",
-          "tags": ["Yemen", "Houthis", "Saudi Arabia"],
-          "unverified": true,
-          "detail": [
-            "On 3 December a Houthi cruise missile was intercepted over Riyadh and debris hit a tower, injuring four (CBS). Yemeni government forces claimed 327 Houthi fighters killed in hours, which the Houthis did not answer. On 5 December a Houthi ballistic missile hit a floating pier in the Farasan Islands (coalition: limited damage, no casualties), and coalition raids on Sanaa injured 12 per Houthi-affiliated media.",
-            "Around 14 and 15 December the Houthi-run Health Ministry said a Taiz airstrike killed three children and a man and wounded nine (AP). Saudi forces destroyed a missile aimed at Riyadh. No December attacks on merchant ships were found."
-          ],
-          "sources": [
-            {"name": "Al Jazeera, 5 December", "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"},
-            {"name": "Just Security early edition, 15 December", "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
-          ]
-        },
-        {
-          "id": "pakistan-afghanistan-strikes",
-          "title": "Pakistan strikes Nimroz in Afghanistan after an attack on the Reko Diq mine; Afghanistan claims retaliatory strikes.",
-          "summary": "Pakistan says over three dozen militants died. An Afghan official says three Afghan soldiers were killed.",
-          "score": 58,
-          "heat": "Al Jazeera could not verify either side's figures",
-          "tags": ["Pakistan", "Afghanistan", "Balochistan"],
-          "unverified": true,
-          "detail": [
-            "After a Balochistan Liberation Front attack on the Reko Diq mine (operated with Barrick) that Pakistan says killed eight people, Pakistan struck Nimroz on 8 December. Information Minister Attaullah Tarar said over three dozen 'terrorists' died; an Afghan official said three Afghan soldiers were killed and four wounded.",
-            "Afghanistan's Defence Ministry claimed retaliatory strikes in Nushki, Balochistan, killing or wounding 24 Pakistani officers, which Al Jazeera could not verify. Pakistan accuses India of involvement; India denies it."
-          ],
-          "sources": [
-            {"name": "Al Jazeera, 8 December", "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"}
-          ]
-        },
-        {
-          "id": "iraq-kataib-hezbollah",
-          "title": "Iraq's prime minister orders three Kataib Hezbollah brigades dissolved, and the militia refuses to hand over Jurf al-Sakhar.",
-          "summary": "The order carried a 72-hour deadline. Reuters is reported to say at least 2,000 fighters hold four positions.",
-          "score": 52,
-          "heat": "A low-grade aggregator citing AFP and Reuters; Ground News lists a related story",
-          "tags": ["Iraq", "Militias"],
-          "unverified": true,
-          "about": "Kataib Hezbollah is an Iran-backed militia inside Iraq's Popular Mobilisation Forces.",
-          "detail": [
-            "PM Ali al-Zaidi ordered the 45th, 46th and 47th Brigades dissolved and their weapons, vehicles and buildings handed over within 72 hours, centred on Jurf al-Sakhar about 60 km south of Baghdad. A militia source told AFP 'we will not hand over Jurf al-Sakher'.",
-            "Government forces entered Jurf al-Sakhar on 20 November. The only article read cites a Grok post and has date inconsistencies, so the timing of the deadline is uncertain."
-          ],
-          "sources": [
-            {"name": "World Today News", "url": "https://www.world-today-news.com/iraq-pm-orders-dissolution-of-three-kataib-hezbollah-brigades-sets-72-hour-deadline-to-hand-over-arms/"}
-          ]
-        },
-        {
-          "id": "myanmar-kanpetlet",
-          "title": "Myanmar's junta says it has retaken Kanpetlet in Chin State and fights the Arakan Army at Kyaukphyu.",
-          "summary": "All sources are resistance-leaning outlets, and none was independently confirmed.",
-          "score": 40,
-          "heat": "Mizzima, Myanmar Now and BNI; the Mizzima page was not fetched",
-          "tags": ["Myanmar"],
-          "unverified": true,
-          "detail": [
-            "Reports say the junta retook Kanpetlet on 14 December after a six-month offensive, with resistance forces withdrawing under airstrikes. Fighting is escalating in Kyaukphyu, Rakhine, against the Arakan Army, with the junta reinforcing by sea.",
-            "Myanmar Now reports six women killed in a junta airstrike in Budalin. These details come from search summaries."
-          ],
-          "sources": [
-            {"name": "Mizzima", "url": "https://eng.mizzima.com/2026/12/12/41867"}
-          ]
-        }
-      ]
+     "id": "canada-bill-c-22",
+     "title": "Canada's Bill C-22 becomes law on 16 December, and Windscribe says it will leave the country rather than comply.",
+     "summary": "The Lawful Access Act can compel providers to store up to six months of user metadata and keep the order secret. Windscribe says it is moving its headquarters out of Canada.",
+     "score": 80,
+     "heat": "857 points and 343 comments on the Tell HN thread, plus 216 points and 23 comments on Windscribe's post; escalating",
+     "tags": [
+      "Privacy",
+      "Policy",
+      "VPN"
+     ],
+     "about": "Windscribe is a VPN provider headquartered in Canada that advertises a no-logs policy.",
+     "detail": [
+      "Windscribe's blog says Bill C-22, the Lawful Access Act, became law on 16 December 2026. Per the post, it lets the government compel VPN providers to store up to six months of user metadata and to stay silent about the order. The parts affecting Windscribe take effect only once a government order or new regulations apply to it.",
+      "Windscribe says it will not weaken its no-logs policy and is moving its headquarters out of Canada. It gives no move date or destination and says the service should stay the same for users. It says it has had 671 law enforcement data requests since 2018 and answered each with 'We don't store this data.'",
+      "The Tell HN thread cites the Canadian Civil Liberties Association as saying the bill lets the government order digital services, including messaging apps, smart devices and phones, to build surveillance capability without judicial authorisation. A commenter says Signal's CEO has warned it could leave Canada; another says Meta has said the same of WhatsApp. The thread presents both as unconfirmed claims.",
+      "Commenters expect Charter challenges under Section 8, note a petition of about 44,000 signatures, and point to the Salt Typhoon breach of US wiretap systems as a risk of mandated access."
+     ],
+     "sources": [
+      {
+       "name": "Windscribe blog",
+       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50927980"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50926931"
+      }
+     ],
+     "link": {
+      "name": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+     }
     },
     {
-      "id": "india",
-      "title": "India",
-      "stories": [
-        {
-          "id": "india-us-interim-trade-deal",
-          "title": "India and the US sign an interim trade deal at the G20 as outlets disagree on the tariff rate.",
-          "summary": "Modi says 18% and Business Today and AP point to 17%. It takes effect only after the final text is signed.",
-          "score": 86,
-          "heat": "17 sources on Ground News; Al Jazeera, AP, Business Today, ThePrint and Business Standard carry it",
-          "tags": ["Trade", "US", "Tariffs"],
-          "detail": [
-            "On Monday 14 December Commerce Minister Piyush Goyal and USTR Jamieson Greer signed an interim agreement at Trump National Doral, with Modi and Trump present. The joint statement says the sides 'reached substantial conclusion'. It takes effect only after the final text is signed and India completes domestic legal steps.",
-            "Reuters via Al Jazeera says India will buy $500bn of US goods over five years (energy, aircraft, GPUs); Goyal later called that a non-binding intention. Modi said made-in-India products face a reduced 18% tariff, while Business Today and AP say officials expect 17% and AP says the final rate was not disclosed.",
-            "Goyal says there is no compromise on dairy, poultry, cereals or meat and no access for GM foods. The Congress party calls the deal opaque and tilted toward the US (11 sources on Ground News)."
-          ],
-          "sources": [
-            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"},
-            {"name": "AP via News4Jax", "url": "https://www.news4jax.com/business/2026/12/15/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs/"}
-          ]
-        },
-        {
-          "id": "india-inflation-6-17",
-          "title": "India's November inflation is 6.17%, above the RBI's 6% tolerance limit for a second month.",
-          "summary": "Food inflation is 9.04%. The rural-urban gap of 1.28 points is the widest this year.",
-          "score": 70,
-          "heat": "ThePrint, Business Today, The Hindu digest and IBTimes",
-          "tags": ["Economy", "RBI", "Inflation"],
-          "about": "The RBI targets 4% inflation with a tolerance band of 2% to 6%.",
-          "detail": [
-            "Data released on 14 December puts November CPI at 6.17%, above 6% for the second month. Food inflation was 9.04% against 8.94% in October. Rural inflation was 6.74% and urban 5.46%.",
-            "The Hindu's digest rounds the figure to 6.2%, a 25-month high, and says wholesale inflation is 11.9%. ThePrint's headline says 'tenth straight month' of rise while its body says second month above 6%; the two were not reconciled here."
-          ],
-          "sources": [
-            {"name": "ThePrint", "url": "https://theprint.in/economy/inflation-rises-for-10th-straight-month-breaches-rbi-band-again-rural-urban-gap-at-its-widest/3126382/"}
-          ]
-        },
-        {
-          "id": "sensex-trade-deal-muted",
-          "title": "Sensex and Nifty end lower on 15 December after opening about 305 points higher on the trade deal.",
-          "summary": "Sensex closed down 142.64 points at 84,459.91 and Nifty down 30.90 at 25,900.60.",
-          "score": 56,
-          "heat": "14 sources on Ground News; Business Today, Business Standard, IBTimes, NewsBytes",
-          "tags": ["Markets", "Sensex"],
-          "detail": [
-            "Business Today attributes the reversal to weak Asian markets, worries over AI spending cuts, a hawkish Fed, 6.17% November inflation and profit-booking. The Sensex low was about 84,212."
-          ],
-          "sources": [
-            {"name": "Business Today", "url": "https://businesstoday.in/markets/stocks/story/why-india-us-trade-deal-failed-to-enthuse-equity-investors-today-573499-2026-12-15"}
-          ]
-        },
-        {
-          "id": "chinakuri-colliery-blast",
-          "title": "A suspected methane explosion at Chinakuri No. 3 colliery near Asansol leaves dozens of workers trapped.",
-          "summary": "Counts conflict: one official gave 82 on shift, 1 dead and 48 trapped; other outlets say 60 to 80 trapped.",
-          "score": 76,
-          "heat": "Outlook, Oneindia, WION, Republic, Asianet, Daily Jagran and The Hindu digest",
-          "tags": ["Disaster", "Mining", "West Bengal"],
-          "unverified": true,
-          "about": "Chinakuri is an Eastern Coalfields mine in Paschim Bardhaman; a 1958 explosion there killed about 176 to 182 people.",
-          "detail": [
-            "The blast hit the ECL-owned colliery on Sunday evening 13 December during the second shift. The mine is run by Innovative Mining Pvt Ltd under the MDO model for ECL.",
-            "More than 24 hours later, families clashed with police on Monday while rescue continued (The Hindu digest). Outlets give different counts of trapped workers, from 42 (Daily Jagran) to 60 to 80, and the outcome was not known from the sources read."
-          ],
-          "sources": [
-            {"name": "The Hindu morning digest, 15 December", "url": "https://thereader.ai/news/politics/the-hindu-morning-digest-december-15-2026-6b209828f4967e0e7c7ab800"},
-            {"name": "Outlook India", "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"}
-          ]
-        },
-        {
-          "id": "visnagar-gurdwara-row",
-          "title": "Gujarat's deputy CM apologises at the Akal Takht over a demolished gurdwara in Visnagar.",
-          "summary": "Punjab's CM called a one-day special Assembly session on 16 December. Punjab votes in 2027.",
-          "score": 64,
-          "heat": "ThePrint, Outlook, Asianet and Tribune",
-          "tags": ["Politics", "Punjab", "Gujarat"],
-          "detail": [
-            "On 8 December the Visnagar civic body in Mehsana demolished a 50-year-old gurdwara and a Mahakali temple during road widening. Devotees say the Guru Granth Sahib was still inside, while BJP's Iqbal Singh Lalpura says it had been handed over.",
-            "By 12 December five people were arrested, the chief officer suspended and an SIT formed. On 14 December Deputy CM Harsh Sanghavi handed a written apology to the Akal Takht, did sewa at Sri Darbar Sahib and said his family would pay for reconstruction.",
-            "The outcome of the 16 December Assembly session was not found."
-          ],
-          "sources": [
-            {"name": "ThePrint", "url": "https://theprint.in/politics/gurdwara-row-gujarat-dy-cm-performs-sewa-hands-apology-to-akal-takht-as-bjp-scrambles-to-contain-fallout/3126448/"}
-          ]
-        },
-        {
-          "id": "sc-delimitation-plea",
-          "title": "The Supreme Court will hear a challenge to the delimitation laws on 6 January but refuses interim relief.",
-          "summary": "The laws raise the Lok Sabha to 850 seats. Justice Bagchi said the court is not a 'third chamber' of Parliament.",
-          "score": 54,
-          "heat": "Bar & Bench, Deccan Herald, ETV Bharat and Siasat",
-          "tags": ["Courts", "Parliament"],
-          "about": "Delimitation is the redrawing of constituencies by population.",
-          "detail": [
-            "A bench of CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana listed the plea against the Constitution (107th Amendment) Act, 2026 and the Delimitation Act, 2026 for 6 January 2027. The petition, argued by Vikas Singh, says elected seats would rise from 543 to 805 to 824.",
-            "It argues 181 of the existing 543 seats could carry the women's quota without any expansion. The bench declined interim relief."
-          ],
-          "sources": [
-            {"name": "Bar & Bench", "url": "https://www.barandbench.com/news/supreme-court-agrees-to-hear-delimitation-law-challenge-on-jan-6-but-says-its-role-is-limited"}
-          ]
-        },
-        {
-          "id": "india-eu-fta-signing",
-          "title": "India and the EU are due to sign their free trade agreement in Brussels on 16 December.",
-          "summary": "No report that the signing has happened was found. Von der Leyen called it the 'mother of all deals'.",
-          "score": 60,
-          "heat": "Business Today, Free Press Journal, Swarajya, The Federal and News24",
-          "tags": ["Trade", "EU", "Modi"],
-          "unverified": true,
-          "detail": [
-            "The EU Council authorised signing and provisional application on 9 December. Signing is scheduled for 16 December at the India-EU leaders' meeting during Modi's 16 to 17 December Belgium leg, the last stop of a four-nation tour. The deal was concluded politically on 27 January 2026 in New Delhi.",
-            "An EU-India investment pact was not concluded alongside it. The signing itself is unconfirmed in the sources read."
-          ],
-          "sources": [
-            {"name": "Business Today", "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"}
-          ]
-        },
-        {
-          "id": "cbi-ed-officers-bribe",
-          "title": "The CBI arrests three Enforcement Directorate officers over a Rs 90 lakh bribe, 'Virat Kohli 657' as a code phrase.",
-          "summary": "The case rests on the complaint of a Delhi businessman and the CBI's account.",
-          "score": 48,
-          "heat": "One outlet read (ThePrint)",
-          "tags": ["Corruption", "ED", "CBI"],
-          "unverified": true,
-          "detail": [
-            "The CBI arrested ED Assistant Director Deepanshu Gupta and assistant enforcement officers Anand Mohan Singh and Saurabh, all of the Visakhapatnam sub-zonal office, plus two private persons, under the Prevention of Corruption Act.",
-            "ED raided businessman Pawan Kumar Ralli on 2 November, and Gupta allegedly demanded Rs 1 crore on 19 November. Ralli went to the CBI on 10 December; the bribe was reportedly settled at Rs 90 lakh for handover on 14 December in Delhi, using the code phrase 'Virat Kohli 657'."
-          ],
-          "sources": [
-            {"name": "ThePrint", "url": "https://theprint.in/india/virat-kohli-657-as-code-for-rs-90-lakh-bribe-cbi-arrests-3-ed-officers-on-businessmans-complaint/3127567/"}
-          ]
-        }
-      ]
+     "id": "gemini-titanium",
+     "title": "Google DeepMind announces Gemini Titanium, a cybersecurity model limited to vetted partners.",
+     "summary": "Google says it found 140 previously unknown Chrome vulnerabilities and that five researchers reported over 100 zero-days in 48 hours. Pricing is $6 per million input tokens and $30 per million output.",
+     "score": 78,
+     "heat": "669 points and 310 comments on Hacker News; covered by Google, VentureBeat and Moneycontrol per Techmeme",
+     "tags": [
+      "AI",
+      "Security",
+      "Google"
+     ],
+     "unverified": true,
+     "detail": [
+      "Google's post, dated 16 December, says Titanium is a frontier model for cyber defence. Access is through the Fairwind Beacon tier of the Fairwind Program, which needs extra vetting, via the API and CodeMender. Other vetted partners, agencies and critical infrastructure providers are to get it through Gemini for business as the rollout widens.",
+      "Google reports that its Chrome security team found 5x more verified vulnerabilities than competing models, including 140 previously unknown ones. In early testing five researchers reported more than 100 zero-days over 48 hours, all under responsible disclosure. Wiz's Red Agent found a critical cloud-access bypass in 15 minutes where earlier efforts totalling 370+ hours had not.",
+      "Benchmark figures include 92.2% on SEC-bench Pro and 63.5% on ExploitBench PLUS Chrome code-execution tasks. Partners that tested it include CrowdStrike, Palo Alto Networks, SentinelOne and Zscaler. All performance figures are Google's own; no independent evaluation was found."
+     ],
+     "sources": [
+      {
+       "name": "Google blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+       "name": "Techmeme",
+       "url": "https://www.techmeme.com/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50921547"
+      }
+     ],
+     "link": {
+      "name": "Gemini Titanium announcement",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+     }
     },
     {
-      "id": "cinema",
-      "title": "Cinema",
-      "stories": [
-        {
-          "id": "avengers-doomsday-opening",
-          "title": "Avengers: Doomsday opens Friday with a 51% Rotten Tomatoes score and tracking from $270M to over $400M domestic.",
-          "summary": "CBR reports it is the first Avengers film rated 'rotten'. The domestic record is $360.09M, held by Spider-Man: Brand New Day.",
-          "score": 95,
-          "heat": "CBR, GamesRadar, Forbes, Deadline and Box Office Pro; no Reddit rank available",
-          "tags": ["Hollywood", "Marvel", "Box office"],
-          "unverified": true,
-          "about": "Doomsday is Marvel's crossover film in which Robert Downey Jr. plays the villain Doctor Doom.",
-          "detail": [
-            "Rotten Tomatoes debuted it at 51% on 15 December. Rolling Stone's David Fear called it 'a bigger version of the same creative rut'. The Independent noted the 2 hour 31 minute runtime. ComicBookMovie gave it 5/5.",
-            "Domestic opening tracking spans $270M-plus (NRG) to $370M to $400M (Box Office Pro) and $427M (Box Office Theory). Disney reportedly expects about $310M. Forbes projects over $400M; that article was not readable here.",
-            "It opens in the US on 18 December and in India on 17 December."
-          ],
-          "sources": [
-            {"name": "CBR", "url": "https://cbr.com/avengers-doomsday-rotten-tomatoes-score"},
-            {"name": "GamesRadar", "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-reactions/"}
-          ]
-        },
-        {
-          "id": "doomsday-india-advance",
-          "title": "Avengers: Doomsday's India advance booking passes Rs 234 crore for the opening weekend, per Sacnilk.",
-          "summary": "English shows lead with about Rs 155.96 Cr and Hindi about Rs 56.91 Cr. The figures are tracker estimates.",
-          "score": 82,
-          "heat": "Sacnilk, Bollywood Hungama, The Open Press",
-          "tags": ["Bollywood", "Box office", "Hollywood"],
-          "unverified": true,
-          "detail": [
-            "A Sacnilk search summary (7 PM IST, 15 December) puts overall opening-weekend advance at about Rs 234.32 Cr gross from 52.08 lakh tickets, about Rs 212 Cr excluding block seats. The tracker page itself showed no numbers when fetched.",
-            "Bollywood Hungama's tallies: Day 1 advance of Rs 85.82 Cr from 24 lakh tickets and Day 2 of Rs 35.48 Cr from 8.80 lakh tickets. No source confirmed a record specifically for the Hindi version."
-          ],
-          "sources": [
-            {"name": "The Open Press", "url": "https://theopenpress.in/article/avengers-doomsday-advance-booking-176-crore-india-december-17-release"},
-            {"name": "Bollywood Hungama", "url": "https://www.bollywoodhungama.com/"}
-          ]
-        },
-        {
-          "id": "dune-3-reviews",
-          "title": "Dune: Part Three holds 78% on Rotten Tomatoes and 68 on Metacritic before its 18 December release.",
-          "summary": "Critics praise the visuals and cast but fault the screenplay. Combined presales with Doomsday are headlined at $612M-plus.",
-          "score": 88,
-          "heat": "Rotten Tomatoes, Metacritic, SlashFilm; Deadline and THR headlines on 'Dunesday'",
-          "tags": ["Hollywood", "Dune", "Box office"],
-          "about": "The final film of Denis Villeneuve's Dune trilogy, based on Frank Herbert's novels.",
-          "detail": [
-            "Rotten Tomatoes lists 78% (Certified Fresh) and Metacritic a Metascore of 68 from 47 critics. The consensus calls it spectacular but uneven, praising Timothee Chalamet, Robert Pattinson and Anya Taylor-Joy, and faulting a convoluted plot. SlashFilm's review is titled 'A Massive, Awe-Inspiring, Unsatisfying Conclusion'.",
-            "Deadline's headline says Doomsday and Dune 3 presales above $612M point to a combined $1.1B worldwide opening. THR projects Dune 3 at about $100M domestic and Deadline $90M, against $82.5M for Dune: Part Two. Those two pieces were seen only as search headlines.",
-            "India's CBFC passed the film with no cuts."
-          ],
-          "sources": [
-            {"name": "Rotten Tomatoes editorial", "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"},
-            {"name": "Deadline", "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"}
-          ]
-        },
-        {
-          "id": "king-trailer",
-          "title": "Shah Rukh Khan's King trailer is out, and the film releases on 24 December.",
-          "summary": "The 3 minute 44 second trailer opens with a plane crash. Suhana Khan, his daughter, makes her theatrical debut in it.",
-          "score": 80,
-          "heat": "Bollywood Hungama, ZoomNews, Dainik Jagran, Asianet Newsable",
-          "tags": ["Bollywood", "Trailer"],
-          "detail": [
-            "ZoomNews says the trailer released on 15 December after a one-day delay from a social-media glitch. Siddharth Anand directs. Abhishek Bachchan plays the villain and Anil Kapoor is in the cast; ZoomNews also lists Deepika Padukone, Rani Mukerji, Kareena Kapoor Khan, Arshad Warsi and Jackie Shroff.",
-            "It releases on 24 December in Hindi, Tamil and Telugu. Bollywood Hungama's scoop says advance booking opens on 17 December with premium pricing. Reports of the trailer's length differ (3:44 and 4:21)."
-          ],
-          "sources": [
-            {"name": "ZoomNews", "url": "https://www.zoomnews.in/en/news-detail/shah-rukh-khan-starrer-king-trailer-released-suhana-and-abhishek-steal-the-show.html"}
-          ]
-        },
-        {
-          "id": "eetha-box-office",
-          "title": "Shraddha Kapoor's Eetha crosses Rs 120 crore worldwide, with its second Monday down 61.8%.",
-          "summary": "Sacnilk puts Day 11 at Rs 5.25 Cr nett and India nett at Rs 91.50 Cr. Other trackers differ.",
-          "score": 66,
-          "heat": "Sacnilk, Koimoi, Free Press Journal, India.com and Bollywood Hungama",
-          "tags": ["Bollywood", "Box office"],
-          "about": "Eetha is a biographical musical drama on Marathi tamasha and lavani performer Vithabai Narayangaonkar; tamasha and lavani are Maharashtrian folk forms.",
-          "detail": [
-            "Released on 4 December and directed by Laxman Utekar, Eetha earned Rs 5.25 Cr nett on Day 11 (Monday 14 December), down 61.8% from Rs 13.75 Cr on Day 10 (Sacnilk). India gross is Rs 108.89 Cr and worldwide gross Rs 121.39 Cr. Its second weekend beat its opening weekend.",
-            "Bollywood Hungama gives Day 11 as Rs 5.07 Cr and a total of Rs 95.16 Cr, so figures vary by tracker. Koimoi's claim that it is the third highest-grossing female-led Bollywood film is a single-outlet headline."
-          ],
-          "sources": [
-            {"name": "Sacnilk", "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_11"}
-          ]
-        },
-        {
-          "id": "ramayana-part-1-run",
-          "title": "Ramayana: Part 1 is still running past Day 40 as 2026's biggest Indian release.",
-          "summary": "Wikipedia gives about Rs 1,860 Cr worldwide gross and The Numbers $209.2M. India nett is about Rs 1,246 Cr.",
-          "score": 58,
-          "heat": "Wikipedia, The Numbers, WION, Boxoffice India 24",
-          "tags": ["Bollywood", "Box office"],
-          "detail": [
-            "Nitesh Tiwari's film, with Ranbir Kapoor as Rama, Yash as Ravana and Sai Pallavi as Sita, released on 5 November 2026. It passed Rs 1,000 Cr in India on Day 23 and reportedly cost Rs 2,000 Cr for Part 1, making it the most expensive Indian film.",
-            "WION, citing Sacnilk, says it was the fastest Indian film to Rs 1,500 Cr worldwide, in 14 days; that is a single-source claim. Bollywood Hungama lists Rs 1,034.99 Cr, probably India nett, so worldwide and India figures are labelled separately here."
-          ],
-          "sources": [
-            {"name": "Wikipedia: Ramayana: Part 1", "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"},
-            {"name": "Boxoffice India 24", "url": "https://www.boxofficeindia24.com/news/india-box-office-collection-2026-12-06"}
-          ]
-        },
-        {
-          "id": "zero-ad-box-office",
-          "title": "Zero A.D.: The Birth of Christ opens at No. 1 with $14.0M, ending The Hunger Games: Sunrise on the Reaping's three-week run.",
-          "summary": "It is Angel Studios' first No. 1 opening. Hunger Games was second at $13.2M, down 41%.",
-          "score": 60,
-          "heat": "Box Office Mojo, The Numbers, Deadline and Awards Radar",
-          "tags": ["Hollywood", "Box office"],
-          "about": "Angel Studios is a faith-oriented film distributor; the director also made Sound of Freedom (2023).",
-          "detail": [
-            "For 11 to 13 December in North America, Zero A.D. earned $14.0M from 3,355 theatres. Hunger Games was second with $13.2M and Focker In-Law third with $6.0M (down 34%), then Hexed $4.5M, Ebenezer $3.6M and Violent Night 2 $3.5M.",
-            "The Numbers had projected $21.75M for Hunger Games on Sunday morning, which proved too high."
-          ],
-          "sources": [
-            {"name": "Awards Radar", "url": "https://awardsradar.com/2026/12/13/box-office-report-for-the-week-of-december-13/"}
-          ]
-        },
-        {
-          "id": "verbinski-the-saint",
-          "title": "Gore Verbinski is set to direct a reboot of The Saint at Paramount, with Patrick Aison writing.",
-          "summary": "THR and Deadline report the hire. No cast is announced and it is at an early stage.",
-          "score": 42,
-          "heat": "THR, Deadline, Empire, Collider and Screen Rant",
-          "tags": ["Hollywood", "Reboot"],
-          "about": "The Saint is a spy franchise; the 1997 film starred Val Kilmer.",
-          "detail": [
-            "Paramount hired Verbinski, who directed Pirates of the Caribbean, per trade reports of 14 December; Deadline says it came from his pitch. Aison, who wrote Prey and Predator: Badlands, is writing, and Lorenzo di Bonaventura, Mark Vahradian and Brad Krevoy produce.",
-            "Earlier attempts attached Rege-Jean Page (2021) and Doug Liman (2023); neither was made. Studio confirmation was claimed only by a minor aggregator."
-          ],
-          "sources": [
-            {"name": "Empire", "url": "https://www.empireonline.com/movies/news/gore-verbinski-to-direct-the-saint-reboot-at-paramount/"},
-            {"name": "The Playlist", "url": "https://theplaylist.net/paramount-gore-verbinski-the-saint-remake-20261214/"}
-          ]
-        }
-      ]
+     "id": "allstate-ai-attacks",
+     "title": "Allstate says AI-driven cyberattacks hit it almost continuously and caused its outage.",
+     "summary": "Allstate's service-update page says it has been attacked by AI tools; TechCrunch, per Techmeme, says attacks from 18 November led it to take applications offline. Reuters reports no material financial impact.",
+     "score": 72,
+     "heat": "462 points and 349 comments on Hacker News; about 15 outlets per Techmeme including TechCrunch, Reuters and Bloomberg",
+     "tags": [
+      "Security",
+      "AI",
+      "Insurance"
+     ],
+     "unverified": true,
+     "detail": [
+      "Allstate's service-update page, which I could not open directly, is the basis of the HN thread titled 'Allstate has been attacked almost continuously by AI tools'. Techmeme summarises TechCrunch as reporting that Allstate believes AI-driven cyberattacks starting 18 November led it to take applications offline, and Reuters as reporting it sees no material financial impact.",
+      "Earlier coverage, from SC World, Gizmodo and Claims Journal, describes a multi-day outage that began around 23 November, with a further website and internal-system failure on 10 December and agent tools such as the eAgent portal still unstable. Those reports said Allstate had not named a cause, and some outlets floated a failed upgrade. The AI-attack explanation is Allstate's own claim and has not been independently verified."
+     ],
+     "sources": [
+      {
+       "name": "Allstate service update",
+       "url": "https://www.allstate.com/serviceupdate"
+      },
+      {
+       "name": "Techmeme",
+       "url": "https://www.techmeme.com/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50921788"
+      }
+     ]
+    },
+    {
+     "id": "own-your-phone",
+     "title": "Own Your Phone campaign prepares a European Citizens' Initiative for unlockable bootloaders.",
+     "summary": "European activists want a legal right to unlock phones and install other operating systems, and a ban on attestation that blocks them. The initiative is still in the drafting phase.",
+     "score": 70,
+     "heat": "874 points and 257 comments on Hacker News; single campaign source",
+     "tags": [
+      "Mobile",
+      "EU",
+      "Open source"
+     ],
+     "unverified": true,
+     "about": "Own Your Phone is a campaign of European activists and developers, backed by groups including KDE eco, Murena, the E Foundation and Repair Cafe.",
+     "detail": [
+      "The campaign site lists three demands: unconditional bootloader unlocking and relocking with custom keys on all hardware without losing warranty; a ban on closed hardware attestation such as Google's Play Integrity when it blocks alternative operating systems; and guaranteed software repairability.",
+      "It is preparing a European Citizens' Initiative. The stated path is EU registration and Commission review, then 1,000,000 verified signatures across the EU, then a European Parliament debate. The site gives no dates. Signing up on the site records interest but is not a signature on the official petition."
+     ],
+     "sources": [
+      {
+       "name": "Own Your Phone",
+       "url": "https://www.ownyourphone.org/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50925154"
+      }
+     ],
+     "link": {
+      "name": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/"
+     }
+    },
+    {
+     "id": "redis-breach",
+     "title": "Redis confirms attackers used stolen GitHub tokens and took 8.4 MB of backups from 26 customer databases.",
+     "summary": "Redis says the attack began 13 December, that it found no confirmed tampering with packages or images, and that it replaced its APT and RPM signing keys.",
+     "score": 66,
+     "heat": "311 points and 81 comments on Hacker News; Redis's own disclosure",
+     "tags": [
+      "Security",
+      "Supply chain",
+      "Redis"
+     ],
+     "unverified": true,
+     "detail": [
+      "Redis's post, published 16 December, says the attacker reached a service used to manage test results on 13 December, read stored credentials, and on 14 December used compromised GitHub tokens to add malicious workflows to public and internal repositories. They ran on Redis build and test systems and exposed a limited number of credentials.",
+      "The attacker retrieved 8.4 MB of backup data covering 26 entry-level databases bought through third-party services. Redis says it has contacted the owners. GitHub Actions was disabled in nine public repositories (including Redis Search, RedisJSON and Redis Time Series) and across 208 repositories overall.",
+      "Redis says it has no confirmed tampering with packages, Docker Hub images or Redis Software files, but its release review continues. It replaced the Open Source signing key, created separate APT and RPM keys, and re-signed packages; anyone installing from packages.redis.io must swap the key. Findings are Redis's own and still being updated."
+     ],
+     "sources": [
+      {
+       "name": "Redis blog",
+       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50923985"
+      }
+     ],
+     "link": {
+      "name": "Redis incident post",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+     }
+    },
+    {
+     "id": "linux-kernel-dirty-wrap",
+     "title": "'Dirty Wrap' Linux flaw lets any local user become root on kernels back to v4.20.",
+     "summary": "CVE-2026-145930 is in the kernel TLS module and lets an unprivileged user overwrite the page cache of read-only files. Fixes shipped in stable kernels on 14 December.",
+     "score": 64,
+     "heat": "232 points and 75 comments on Hacker News; disclosed on oss-security",
+     "tags": [
+      "Linux",
+      "Security",
+      "Kernel"
+     ],
+     "detail": [
+      "The oss-security post dated 16 December describes a bug in kTLS introduced in v4.20 (December 2018). It gives unprivileged-user-to-root on six tested distributions and container-to-host root, and says Ubuntu 22.04, 24.04 and SLES 16.1 on AWS load the module on boot or login. RHEL 8.10 is also affected through backported code.",
+      "Mainline fixed it in v7.4-rc6 on 6 December; stable releases 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9 followed on 14 December. Until patched, the author advises stopping the tls module loading; blacklisting alone is not enough. Exploitation is deterministic from v6.5 and a race of about a second before that. Discoverers named are Kyle Zeng, Eddy Tsalolikhin and Juan Agustin Niccolini."
+     ],
+     "sources": [
+      {
+       "name": "oss-security post",
+       "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50928210"
+      }
+     ],
+     "link": {
+      "name": "oss-security post",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+     }
+    },
+    {
+     "id": "gemini-live-duplex-1",
+     "title": "Google launches Gemini Live Duplex 1, its first model that listens and talks at the same time, and Gemini Live 1.",
+     "summary": "Google says Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index and Live 1 ranks third. Both are in AI Studio and the Live API.",
+     "score": 62,
+     "heat": "269 points and 105 comments on Hacker News; Google and Artificial Analysis per Techmeme",
+     "tags": [
+      "AI",
+      "Google",
+      "Voice"
+     ],
+     "unverified": true,
+     "detail": [
+      "Google's post of 16 December says Duplex 1 is its first full-duplex model: it can see, listen and talk at once, offer cues like 'mm-hmm', interrupt, and keep watching video while speaking. It is mainly optimised for English with 2,000+ voices, and Google says it leads Full-Duplex-Bench v1.5 at 88.4%.",
+      "Gemini Live 1 targets production voice agents with 70+ languages and lifts Tau-Bench 3.0 Voice completion to 88.0% from 79.2%, per Google. Model IDs are gemini-live-duplex-1 and gemini-live-1; Live 1 is rolling out in the Gemini mobile app. Benchmark numbers are Google's; Techmeme says Live 1 costs under half of Duplex 1."
+     ],
+     "sources": [
+      {
+       "name": "Google blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      },
+      {
+       "name": "Techmeme",
+       "url": "https://www.techmeme.com/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50925298"
+      }
+     ],
+     "link": {
+      "name": "Gemini Live Duplex 1 announcement",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+     }
+    },
+    {
+     "id": "micron-apple-memory",
+     "title": "Apple commits about $8.5 billion to buy US-made memory from Micron's Virginia plant.",
+     "summary": "Micron will spend over $1 billion expanding Manassas, Virginia, with LPDDR5X production for Apple's in-house 5G modems starting in 2028.",
+     "score": 62,
+     "heat": "454 points and 208 comments on Hacker News; Apple's own announcement",
+     "tags": [
+      "Apple",
+      "Chips",
+      "Manufacturing"
+     ],
+     "unverified": true,
+     "detail": [
+      "Apple's newsroom post of 16 December says Apple makes about $8.5 billion in direct purchase commitments from Micron's Manassas facility. Micron will invest more than $1 billion to expand capacity there, and its total Virginia investment will exceed $3.5 billion over several years. The release cites more than 3,100 direct manufacturing and community jobs.",
+      "The memory uses Micron's 1-alpha process and goes into Apple's in-house 5G modems; Apple calls it the first US production of LPDDR5X. Production is expected to begin in 2028 and continue beyond 2030. The deal falls under Apple's American Manufacturing Program and its $600 billion US commitment."
+     ],
+     "sources": [
+      {
+       "name": "Apple Newsroom",
+       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50920167"
+      }
+     ],
+     "link": {
+      "name": "Apple announcement",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+     }
+    },
+    {
+     "id": "ios-camera-bypass",
+     "title": "Researcher shows an iOS bug let an app with denied camera permission read frames from Apple's Measure app.",
+     "summary": "CVE-2026-86990 was reported on 15 August and fixed on 26 October in iOS 27.2 and related releases. Apple paid a $20,000 bounty.",
+     "score": 60,
+     "heat": "388 points and 111 comments on Hacker News; researcher's own write-up",
+     "tags": [
+      "iOS",
+      "Security",
+      "Apple"
+     ],
+     "unverified": true,
+     "detail": [
+      "The write-up, published 15 December, says the camera daemon looked up a capture source by token alone without checking which app asked. A malicious app with camera permission denied could receive live frames from Measure, and in one run no camera indicator showed.",
+      "Apple fixed it in iOS and iPadOS 27.2, 26.7.2 and 18.7.11, macOS 27.2 and 26.7.2, and visionOS 27.2. The $20,000 bounty was awarded 10 December. The account is the researcher's own."
+     ],
+     "sources": [
+      {
+       "name": "dbg.re write-up",
+       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50924548"
+      }
+     ],
+     "link": {
+      "name": "CVE-2026-86990 write-up",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+     }
+    },
+    {
+     "id": "opensky-skydive",
+     "title": "Opensky, an MIT-licensed desktop voice agent, appears as an open alternative to OpenAI's Skydive.",
+     "summary": "The GitHub project controls a computer by voice or text and can run offline with Ollama and Whisper. It has about 3.4k stars.",
+     "score": 58,
+     "heat": "472 points and 121 comments on Hacker News; OpenAI's Skydive also covered by Bloomberg",
+     "tags": [
+      "AI",
+      "Open source",
+      "Agents"
+     ],
+     "about": "Skydive is OpenAI's ChatGPT desktop feature for macOS 26 that streams live screen video and microphone audio in voice mode, for eligible Pro and Business Premium plans.",
+     "detail": [
+      "Opensky works on macOS, Windows and Linux, and can open apps, click, scroll and type. It supports ChatGPT through Codex, Gemini Live, OpenAI Realtime, OpenRouter, DeepSeek and local Ollama with Whisper, and lets users approve actions before they run. The repository lists about 3.4k stars and 493 forks.",
+      "The README describes Skydive as limited to eligible Pro and Business Premium plans and OpenAI models only. Bloomberg's headline, seen in search, says OpenAI rolled out Skydive to let users control a computer by talking to it."
+     ],
+     "sources": [
+      {
+       "name": "Opensky on GitHub",
+       "url": "https://github.com/saadkamal/opensky"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50920909"
+      }
+     ],
+     "link": {
+      "name": "Opensky repository",
+      "url": "https://github.com/saadkamal/opensky"
+     }
+    },
+    {
+     "id": "php-critical-release",
+     "title": "PHP announces a critical security release for all supported versions today, 17 December.",
+     "summary": "The release is due between 14:00 and 14:30 UTC. PHP says the critical issues need non-default configurations.",
+     "score": 55,
+     "heat": "181 points and 114 comments on Hacker News; php.net notice",
+     "tags": [
+      "PHP",
+      "Security",
+      "Release"
+     ],
+     "detail": [
+      "The notice on php.net, dated 16 December, says the highest severity is critical and that critical-rated issues require non-default or uncommon setups. CVEs and fixed version numbers will be published with the releases. It is part of the regular four-week cycle."
+     ],
+     "sources": [
+      {
+       "name": "php.net news archive",
+       "url": "https://www.php.net/archive/2026.php"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50925121"
+      }
+     ],
+     "link": {
+      "name": "php.net news archive",
+      "url": "https://www.php.net/archive/2026.php"
+     }
+    },
+    {
+     "id": "alpoge-anon-claude-theorems",
+     "title": "MIT page lists 62 further theorems from the Alpöge–Anonymous–Claude Lean proofs beyond the 41 published.",
+     "summary": "Andrew Sutherland of MIT ran the checks with Claude Code. The page says the authors did not announce these as results, and a separate post condemns the project.",
+     "score": 52,
+     "heat": "143 points and 101 comments on Hacker News; a 3-point critical post",
+     "tags": [
+      "Math",
+      "AI",
+      "Lean"
+     ],
+     "unverified": true,
+     "about": "Lean is a proof assistant that checks formal mathematical proofs; Mathlib is its main library of formalised mathematics.",
+     "detail": [
+      "The page, last updated 16 December 15:38 UTC, covers 62 theorems proved in the Lean source but not among the 41 published statements. Examples include a bound on elliptic-curve torsion points, Frey-Mazur over number fields, strong resolution of singularities in characteristic 0 and the abc conjecture. Sixty have full statement, challenge and bridge files, each passing eight checks (480 in all).",
+      "Claude is named as an author, and the page says Andrew Sutherland ran the checks with Claude Code. A post titled 'Condemn Alpöge and Anthropic's anti-scientific behavior' (3 points) objects to the project; its argument was not read. Whether these results are accepted by mathematicians is not established."
+     ],
+     "sources": [
+      {
+       "name": "MIT page",
+       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+      },
+      {
+       "name": "Hacker News discussion",
+       "url": "https://news.ycombinator.com/item?id=50924467"
+      }
+     ],
+     "link": {
+      "name": "Further theorems page",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+     }
     }
-  ]
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "Geopolitics",
+   "stories": [
+    {
+     "id": "g20-miami-close",
+     "title": "The G20 summit at Trump's Doral resort in Miami ended on 15 December with Putin joining only by video and European leaders objecting.",
+     "summary": "Putin addressed the summit remotely, Lavrov attended in person, and European leaders condemned the video address. Trump later said Putin wanted a deal and Ukraine's Zelensky did not.",
+     "score": 74,
+     "heat": "Carried by NPR, Al Jazeera, Anadolu, CBS, The Hill; summit peaked 14-15 December, follow-up reaction today",
+     "tags": [
+      "G20",
+      "Trump",
+      "Putin",
+      "Diplomacy"
+     ],
+     "detail": [
+      "The 21st G20 summit was held at Trump National Doral Miami on 14 and 15 December. Anadolu reported that Putin would take part by videoconference with Foreign Minister Lavrov representing Russia in person. Al Jazeera's preview listed Xi Jinping, Macron, Merz, Carney and Burnham among attendees, and South Africa was excluded.",
+      "NPR reported that Putin's rare video address and the outcry from European leaders showed the Russian leader's defiance of pressure to halt the fighting in Ukraine. Globe TV's 24-hour summary says UK PM Andy Burnham called Putin the one person who could end the killing.",
+      "Trump said at the summit that Putin wanted a deal but Zelensky did not, per Globe TV. Compound, a lesser-known outlet, reports a 'Doral Declaration' signed by 17 members plus the African Union and EU, with Brazil declining. That outcome was not confirmed by a wire service in what I found."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+      },
+      {
+       "name": "Anadolu",
+       "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692"
+      },
+      {
+       "name": "Globe TV",
+       "url": "https://globetv.app/news/world-news-24-hours-december-17-2026"
+      }
+     ]
+    },
+    {
+     "id": "eisenkot-first-week",
+     "title": "Israel's new prime minister Gadi Eisenkot, in office since a 58-50 Knesset vote around 10 December, will meet Trump at Mar-a-Lago next week.",
+     "summary": "Iran and Gaza are expected to dominate the talks. At home, Eisenkot promised a crackdown after right-wing mobs attacked Arab passers-by in Jerusalem.",
+     "score": 62,
+     "heat": "Al Jazeera, Axios, JNS, Times of Israel, Globe TV; building ahead of the meeting",
+     "tags": [
+      "Israel",
+      "Eisenkot",
+      "Diplomacy"
+     ],
+     "about": "Gadi Eisenkot is a former Israeli army chief of staff who replaced Benjamin Netanyahu as prime minister.",
+     "detail": [
+      "The Knesset approved Eisenkot's minority government 58-50, ousting Netanyahu, with reports dating the vote to 10 December. Trump will host him at Mar-a-Lago in the week of 20 December; the exact day was not announced (Al Jazeera, Axios).",
+      "Al Jazeera also reports Israel's cabinet approved a state inquiry into the failures around 7 October.",
+      "Globe TV says Eisenkot vowed to crack down on 'severe and racist incidents' after right-wing protesters attacked Arab motorists and passers-by in Jerusalem on Tuesday night. Police arrested four people."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+      },
+      {
+       "name": "Axios",
+       "url": "https://axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+      },
+      {
+       "name": "Globe TV",
+       "url": "https://globetv.app/news/world-news-24-hours-december-17-2026"
+      }
+     ]
+    },
+    {
+     "id": "canada-brazil-mexico-framework",
+     "title": "Canada, Brazil and Mexico launched a trilateral cooperation framework at the G20, and Canada and Brazil began free trade talks, as a response to US tariffs.",
+     "summary": "The framework covers trade, critical minerals and organized crime but carries no tariff commitments, unlike some headlines calling it a trade bloc. Lula said US tariffs pushed the three together.",
+     "score": 58,
+     "heat": "Several outlets (Democracy Now, Newsquawk, Yahoo); developing since 15 December",
+     "tags": [
+      "Trade",
+      "Tariffs",
+      "G20"
+     ],
+     "detail": [
+      "Carney, Sheinbaum and Lula issued a joint statement at the Miami G20 setting up a cooperation framework on trade, critical minerals and organized crime. Analysts quoted in the search coverage stress it is a process and not a trade agreement.",
+      "Canada and Brazil formally started negotiations toward a bilateral free trade agreement on 15 December and want an accelerated timeline; it would stay open to other Mercosur members. Ministers must draw up a work plan before a leaders' meeting planned for 2027. Lula called the US tariffs on Brazil based on lies, per Democracy Now."
+     ],
+     "sources": [
+      {
+       "name": "Democracy Now",
+       "url": "https://www.democracynow.org/2026/12/16/headlines/canada_mexico_and_brazil_announce_new_trade_bloc_in_the_face_of_us_tariffs"
+      },
+      {
+       "name": "Newsquawk",
+       "url": "https://www.newsquawk.com/headlines/brazils-president-lula-says-meeting-with-mexico-and-canada-was-an-important-development-driven-by-trumps-tariffs-adds-trumps-tariffs-brough-brazil-canada-and-mexico-together"
+      }
+     ]
+    },
+    {
+     "id": "north-korea-yellow-sea-missiles",
+     "title": "North Korea fired close-range ballistic missiles toward the Yellow Sea on 16 December, its third launch in a week, a day after announcing a revised nuclear buildup.",
+     "summary": "South Korea's military reported the launch from Jongju at about 4:20 pm. Pyongyang said Kim Jong Un's visit to a nuclear weapons base led to changed buildup plans.",
+     "score": 52,
+     "heat": "UPI, Korea Herald, JoongAng, 7 outlets compared on Newscord; escalating pattern over a week",
+     "tags": [
+      "North Korea",
+      "Missiles"
+     ],
+     "detail": [
+      "South Korea's Joint Chiefs of Staff said it detected several projectiles including close-range ballistic missiles, believed to be KN-23 types, and gave no flight distances. It said South Korea, the US and Japan are sharing tracking data.",
+      "Reports tie the timing to a planned Lee Jae Myung and Trump summit and recent US-Korea deterrence talks. I found no North Korean state media text on the nuclear plan itself, so the 'reset' wording used by some outlets is not confirmed."
+     ],
+     "sources": [
+      {
+       "name": "UPI",
+       "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-missile-launch-Yellow-Sea/3881797412310"
+      },
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10971836"
+      }
+     ]
+    },
+    {
+     "id": "serbia-baric-explosion",
+     "title": "A 12 December blast at the Prva Iskra explosives factory in Baric, Serbia, killed at least 11 people and injured more than 1,700, and some outlets now count 14 dead.",
+     "summary": "The cause is not known. Serbia's defence minister says investigators will look at every possible cause, including sabotage, and the organised-crime prosecutor has joined the inquiry.",
+     "score": 48,
+     "heat": "AP (via CTV, WSET), ITV, Boston Globe, Korea Times, N1 and others; peaked on 12-13 December, toll still being updated",
+     "tags": [
+      "Serbia",
+      "Disaster",
+      "Explosion"
+     ],
+     "about": "Prva Iskra in Baric is a major TNT producer near Belgrade.",
+     "detail": [
+      "The explosion hit the Prva Iskra plant in Baric, about 29 km from Belgrade, at around 3:30 am on Saturday 12 December, according to AP. Early reports gave at least seven dead and more than 1,300 injured; a later AP count was at least 11 dead and over 1,770 injured, and Manufacturing.net and The Global Eye (citing RFE/RL) report 14 dead.",
+      "The factory's general manager said the first detonation appears to have happened where a large amount of explosives was stored, setting off a chain reaction. Defence Minister Bratislav Gasic said all causes, including sabotage, are being investigated, and Serbia's organised-crime prosecutor is working with the police and army. Defence-industry.eu calls the plant one of Europe's few large TNT producers."
+     ],
+     "sources": [
+      {
+       "name": "CTV News (AP)",
+       "url": "https://www.ctvnews.ca/world/article/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1600/"
+      },
+      {
+       "name": "WSET (AP)",
+       "url": "https://wset.com/news/nation-world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1770"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-12/huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations"
+      },
+      {
+       "name": "Defence Industry Europe",
+       "url": "https://defence-industry.eu/explosions-in-serbia-destroy-one-of-europes-few-large-tnt-producers-killing-13-people/"
+      }
+     ]
+    },
+    {
+     "id": "venezuela-cuba-prisoner-releases",
+     "title": "Venezuela's acting president Delcy Rodriguez announced pardons for over 1,000 prisoners, and Cuba said it is releasing 709 prisoners.",
+     "summary": "Rodriguez called hers the largest presidential pardon in Venezuelan history. Cuba's releases, its third round this year, were brokered with the US and the Vatican, though opposition media confirmed only a handful.",
+     "score": 42,
+     "heat": "Democracy Now, Globe TV; two separate same-week announcements",
+     "tags": [
+      "Venezuela",
+      "Cuba",
+      "Prisoners"
+     ],
+     "detail": [
+      "Democracy Now reports dozens of Venezuelan prisoners were already freed. On Cuba, Globe TV says opposition media confirmed only about a dozen releases, including from the 2021 protests. USA Today's year-long investigation, via Democracy Now, says a US fuel embargo since January affects 9 million Cubans."
+     ],
+     "sources": [
+      {
+       "name": "Democracy Now",
+       "url": "https://democracynow.org/2026/12/16/headlines"
+      },
+      {
+       "name": "Globe TV",
+       "url": "https://globetv.app/news/world-news-24-hours-december-17-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krieg",
+   "title": "Krieg",
+   "stories": [
+    {
+     "id": "iran-blockade-breakout",
+     "title": "Iran says it has begun operations to break the US naval blockade of its ports and may strike US ships first, while the US Treasury secretary calls Iran's government effectively dead.",
+     "summary": "Iran's security council secretary Mohsen Rezaei links reopening the Strait of Hormuz to seven Iranian demands. Brent rose to about $86.7 on Thursday after a 3 percent gain on Wednesday.",
+     "score": 90,
+     "heat": "Khaleej Times, Jerusalem Post, Iran International, CNBC, Al Jazeera; escalating, oil up about 3 percent",
+     "tags": [
+      "Iran",
+      "Hormuz",
+      "US",
+      "Oil"
+     ],
+     "detail": [
+      "The Jerusalem Post reports Rezaei said on X on 16 December that Iran had started operations to break the blockade, in phases on a set timetable. He said the General Staff ordered attacks on American ships approaching 'beyond a certain distance' and did not name the distance. He warned Iran would widen the war beyond the region if US forces attacked again.",
+      "Rezaei said reopening Hormuz and restarting talks depend on Washington's answer to seven conditions. The article does not list them. He said he had not yet answered a letter from Vice President JD Vance.",
+      "Iran International quotes Ahmadreza Pourdastan of the Iranian army's Strategic Studies Center saying Iran could launch preemptive operations against blockade ships soon. Treasury Secretary Scott Bessent said Wednesday that the Islamic Republic is 'effectively dead'.",
+      "CENTCOM says dozens of commercial vessels have been diverted since the blockade resumed on 14 July. The Joint Maritime Information Center counts 17 tankers struck in the strait since November; the IRGC blames mines and CENTCOM disputes that account (Al Jazeera, CNBC). Iran International puts Brent at $86.68 and WTI at $78.91 on Thursday, after four-month lows earlier this week.",
+      "All attack and mine claims here come from one party or the other and were not independently verified."
+     ],
+     "unverified": true,
+     "sources": [
+      {
+       "name": "Jerusalem Post",
+       "url": "https://www.jpost.com/middle-east/iran-news/article-918364"
+      },
+      {
+       "name": "Iran International",
+       "url": "https://www.iranintl.com/en/liveblog/202612126297"
+      },
+      {
+       "name": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-17-2026"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-biggest-pow-swap",
+     "title": "Russia and Ukraine completed the largest prisoner swap of the war, with about 500 prisoners freed by each side on both Tuesday and Wednesday.",
+     "summary": "Globe TV puts the two-day total at 2,004, and US envoy Jared Kushner says 3,404 will be exchanged in all. The 24-26 December ceasefire is still disputed.",
+     "score": 80,
+     "heat": "Democracy Now, NPR, NBC, Kyiv Post, Al Jazeera, Globe TV; new swap today, ceasefire unresolved",
+     "tags": [
+      "Ukraine",
+      "Russia",
+      "POW swap",
+      "Ceasefire"
+     ],
+     "detail": [
+      "Globe TV reports each side freed 502 prisoners on Wednesday, for 2,004 over two days, overseen in Belarus by US envoys Steve Witkoff and Jared Kushner. Kushner said 3,404 people would be exchanged in total. Tass, via Globe TV, reported a further 700 servicemen to be swapped by year-end. The US and the UAE mediated, per NPR.",
+      "The holiday truce is not settled. Trump said at the G20 that Russia and Ukraine agreed to a complete ceasefire on 24-26 December (Kyiv Post), but a Ukrainian source said Putin wanted to consult his commanders on extending it by three days (search summary of Axios and Al Jazeera). Trump said Putin agreed to a 31 December to 2 January pause and a 6 to 8 January pause.",
+      "Democracy Now says Zelensky told Reuters he would step down if Russia ends the war, and Putin said he is open to a settlement under conditions. Those are each man's own statements."
+     ],
+     "sources": [
+      {
+       "name": "Democracy Now",
+       "url": "https://democracynow.org/2026/12/16/headlines"
+      },
+      {
+       "name": "Globe TV",
+       "url": "https://globetv.app/news/world-news-24-hours-december-17-2026"
+      },
+      {
+       "name": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/92950"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      }
+     ]
+    },
+    {
+     "id": "israel-un-golan-strike",
+     "title": "An Israeli artillery strike hit a UN observer position in the Golan Heights on Wednesday, and reports differ on whether two or four peacekeepers died.",
+     "summary": "The Israeli military called the strike inadvertent. Globe TV reports four Nepalese peacekeepers killed and 12 wounded, while the Syrian Observer reports two killed and about 15 injured.",
+     "score": 74,
+     "heat": "Globe TV, Syrian Observer; Nepal and Syria condemned it; new today",
+     "tags": [
+      "Israel",
+      "Syria",
+      "UN",
+      "Golan"
+     ],
+     "unverified": true,
+     "detail": [
+      "Globe TV says the position belonged to the UN Disengagement Observer Force near Mount Hermon. The Israeli military expressed 'deep regret'. Nepal's foreign ministry called it a 'heinous attack' and Syria condemned Israel's 'targeting' of the post.",
+      "The casualty counts conflict between the two outlets and I found no wire report to settle them. The 'inadvertent' description is the Israeli military's own."
+     ],
+     "sources": [
+      {
+       "name": "Globe TV",
+       "url": "https://globetv.app/news/world-news-24-hours-december-17-2026"
+      },
+      {
+       "name": "The Syrian Observer",
+       "url": "https://syrianobserver.com/2026/12/17"
+      }
+     ]
+    },
+    {
+     "id": "houthi-saudi-jazan-attacks",
+     "title": "Houthi missiles hit a power plant in Saudi Arabia's Jazan region on 16 December and the Saudi-led coalition says it shot down two more ballistic missiles on Thursday.",
+     "summary": "Saudi authorities report no casualties and limited power cuts, which were mostly restored. The Houthis say they launched six attacks on Saudi Arabia.",
+     "score": 68,
+     "heat": "Khaleej Times, Arab News, The Week, Gulf News; continuing, repeat of November pattern",
+     "tags": [
+      "Houthis",
+      "Saudi Arabia",
+      "Yemen"
+     ],
+     "detail": [
+      "Coalition spokesman Turki al-Maliki said a Houthi projectile targeted the Jazan plant. The Saudi Energy Ministry said it caused no casualties and disrupted supply to a limited number of customers. A cruise missile aimed at Riyadh was reported intercepted the same day, and the coalition says it destroyed two ballistic missiles fired toward the Eastern Region on Thursday (Arab News, The Week).",
+      "The Week says the coalition responded with airstrikes in Yemen. Separately, Yemen's government says a Houthi siege of Taiz puts 1.6 million people at risk of starvation, with a 90 percent drop in food supplies (Democracy Now). Both are claims by parties to the war."
+     ],
+     "sources": [
+      {
+       "name": "Arab News",
+       "url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765"
+      },
+      {
+       "name": "The Week",
+       "url": "https://www.theweek.in/news/middle-east/2026/12/17/saudi-vs-houthis-updates-riyadh-targeted-cruise-missiles-jazan-power-station.html"
+      },
+      {
+       "name": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-17-2026"
+      }
+     ]
+    },
+    {
+     "id": "sudan-nyala-camp-strike-toll",
+     "title": "Sudan's army drone strikes on an RSF training camp near Nyala killed at least 160 people and wounded about 200, according to anonymous officials.",
+     "summary": "The figures come from unnamed Sudanese officials, one allied with the RSF, and are not independently confirmed. Arab News says some of the dead were civilians.",
+     "score": 60,
+     "heat": "Washington Post, AP, ITV, Arab News, Democracy Now; peaked 15 December, follow-up reporting",
+     "tags": [
+      "Sudan",
+      "RSF",
+      "Darfur"
+     ],
+     "unverified": true,
+     "detail": [
+      "The Washington Post and ITV report the toll from officials speaking on condition of anonymity. Democracy Now says Sudan's military government claimed the strike. The RSF accuses the army of hitting civilian areas, and the army says it hits military targets.",
+      "Anadolu reports separate army strikes around South Darfur, and military.africa says the army destroyed an RSF Il-76 at Nyala airport on 6 December, a single-source claim. Democracy Now cites UN figures of more than 11 million displaced."
+     ],
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/world/2026/12/15/sudan-military-drone-strikes-paramilitary-camp-darfur/13e8d880-f887-11f1-bec4-04625276562d_story.html"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-15/at-least-160-killed-in-sudanese-military-strikes-on-darfur-paramilitary-camp"
+      },
+      {
+       "name": "Democracy Now",
+       "url": "https://democracynow.org/2026/12/16/headlines"
+      }
+     ]
+    },
+    {
+     "id": "gaza-lebanon-ceasefire-strikes",
+     "title": "Israeli strikes continue in Gaza and Lebanon under both ceasefires, with Palestinian officials counting over 1,700 killed in Gaza since October.",
+     "summary": "The Palestinian Health Ministry reports two killed in Gaza on 16 December. Israel struck Hezbollah sites in the Bekaa Valley on 14 December, its first approved by Eisenkot.",
+     "score": 55,
+     "heat": "Democracy Now, Al Jazeera, Haaretz, Times of Israel; steady, no new peak",
+     "tags": [
+      "Gaza",
+      "Lebanon",
+      "Hezbollah",
+      "West Bank"
+     ],
+     "detail": [
+      "The Palestinian Health Ministry says Israeli forces killed two Palestinians and injured 11 in Gaza, bringing deaths since the October ceasefire above 1,700. In the West Bank, raids led to 130 arrests, per Democracy Now.",
+      "The Israeli military says the Bekaa strikes hit underground Hezbollah weapons sites including a former missile factory. Lebanon's state news agency reported no immediate casualties, and Hezbollah has denied storing weapons in civilian sites (Al Jazeera)."
+     ],
+     "sources": [
+      {
+       "name": "Democracy Now",
+       "url": "https://democracynow.org/2026/12/16/headlines"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+      },
+      {
+       "name": "Haaretz",
+       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-15/ty-article/idf-strikes-underground-hezbollah-weapons-sites-in-lebanons-bekaa/000001a2-7686-d2a0-a7f3-7fa6e7d10000"
+      }
+     ]
+    },
+    {
+     "id": "drc-m23-south-kivu",
+     "title": "M23 rebels have launched a new offensive in South Kivu, a year after taking Uvira, and civilian casualties are rising, according to regional reports.",
+     "summary": "Bellingcat today places the front line at the hill Point Zero in South Kivu. Peace deals signed in Washington and Doha have not stopped the fighting.",
+     "score": 45,
+     "heat": "Bellingcat, UN News, regional outlets; little wire coverage, escalating",
+     "tags": [
+      "DR Congo",
+      "M23",
+      "Rwanda"
+     ],
+     "unverified": true,
+     "detail": [
+      "One regional report describes the offensive and rising civilian casualties, with little independent reporting. UN News (World in Brief) says violence has returned in eastern DR Congo. Estimates of displaced people range from 7 million to 8.2 million."
+     ],
+     "sources": [
+      {
+       "name": "Bellingcat",
+       "url": "https://bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief"
+      },
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/12/1168938"
+      }
+     ]
+    },
+    {
+     "id": "pakistan-afghanistan-airstrike-claims",
+     "title": "Pakistan and Afghanistan's Taliban government keep trading airstrikes and contradictory casualty claims after a 5 December militant attack on the Reko Diq project.",
+     "summary": "Pakistan says its Nimroz strike killed 36 militants, while an Afghan police official says it killed three officers. The Taliban says it killed 24 Pakistani security personnel, which Pakistan denies.",
+     "score": 40,
+     "heat": "Al Jazeera, France 24, Long War Journal; no dated new strike today, Red Cross report 15 December",
+     "tags": [
+      "Pakistan",
+      "Afghanistan",
+      "Taliban"
+     ],
+     "unverified": true,
+     "detail": [
+      "Both sides' figures conflict and none is independently verified. Local sources reported fresh clashes in Paktika's Barmal district on 10 December, a single-source report. Interior Minister Sirajuddin Haqqani called for dialogue while saying the Taliban will defend itself. The Red Cross report released 15 December covers displacement from earlier fighting in February and March."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+      }
+     ]
+    },
+    {
+     "id": "myanmar-rakhine-airstrikes",
+     "title": "Myanmar's military continues airstrikes in Rakhine and along the Sagaing-Kachin border, with the Arakan Army counting 43 civilians killed between 22 November and 6 December.",
+     "summary": "Crisis Group says strikes on a school, a wedding and a market killed over 70 civilians in three days. Both counts are from opposition-aligned or monitoring sources.",
+     "score": 38,
+     "heat": "Myanmar Now, Mizzima, Crisis Group; steady pace of strikes",
+     "tags": [
+      "Myanmar",
+      "Airstrikes"
+     ],
+     "unverified": true,
+     "detail": [
+      "Myanmar Now reports two people killed in an airstrike in Katha township. The junta has not confirmed these figures in the reports I found."
+     ],
+     "sources": [
+      {
+       "name": "Myanmar Now",
+       "url": "https://myanmar-now.org/en/news/myanmar-junta-airstrike-kills-two-as-sagaing-kachin-border-offensive-intensifies/"
+      },
+      {
+       "name": "Mizzima",
+       "url": "https://eng.mizzima.com/2026/12/13/41900"
+      }
+     ]
+    },
+    {
+     "id": "haiti-carrefour-operation",
+     "title": "Over 30,000 people have fled Port-au-Prince since 30 November, and an anti-gang operation in Carrefour has killed nearly 300 people in nine days.",
+     "summary": "UN News, citing OCHA, says the displaced count nearly doubled from 17,000 on 13 December. Authorities are moving people by boat.",
+     "score": 36,
+     "heat": "UN News, The Global Eye; escalating displacement",
+     "tags": [
+      "Haiti",
+      "Gangs",
+      "UN"
+     ],
+     "unverified": true,
+     "detail": [
+      "The source does not say who counted the 300 dead, or how many were gang members versus civilians. Evacuations run by sea to Miragoane, Leogane and Petit-Goave on two chartered boats."
+     ],
+     "sources": [
+      {
+       "name": "The Global Eye (citing UN News)",
+       "url": "https://theglobaleye.it/2026/12/17/eye-in-the-world-17-december-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "india-eu-fta-signed",
+     "title": "India and the European Union sign their free trade agreement in Brussels, with Commerce Minister Piyush Goyal and EU trade commissioner Maros Sefcovic signing.",
+     "summary": "Prime Minister Modi calls it the largest trade deal in India's history, and European Commission President Ursula von der Leyen calls it 'the mother of all deals'. The EU-India deal came with three side documents, and the tariff schedule is not yet public in the reports seen.",
+     "score": 84,
+     "heat": "Ground News: 7 sources on the signing, 8 on a second story flagged Blindspot '0% Right' (Left 33%, Center 67%); carried by ANI, Tribune, IANS; just signed, still escalating",
+     "tags": [
+      "Trade",
+      "EU",
+      "Diplomacy",
+      "Modi"
+     ],
+     "detail": [
+      "The Tribune, running an ANI report from Brussels dated 17 December, says the India-EU Free Trade Agreement was signed on Wednesday by Commerce and Industry Minister Piyush Goyal and European Commissioner for Trade Maros Sefcovic. It followed delegation-level talks between Prime Minister Narendra Modi, Commission President Ursula von der Leyen and European Council President Antonio Costa, with EU foreign-policy chief Kaja Kallas present.",
+      "Three other documents were signed: India's association with the Horizon Europe research programme, cooperation on climate support, and an operational framework between the EU naval force Atalanta and the Indian Navy.",
+      "The report says the deal gives preferential access for 99.5% of India's exports to the EU and covers about 2 billion people and 25% of world GDP. A search summary of other coverage quoted a different figure (96.6% of goods), so the exact coverage numbers should be checked against the official text.",
+      "Modi wrote on X that it is the largest free trade agreement in India's history and will help farmers, fishermen, artisans, MSMEs and skilled workers. Von der Leyen called it a landmark for global trade, and Costa called it a landmark achievement. The Tribune notes it publishes the ANI text as received.",
+      "The reports seen do not describe ratification or entry-into-force steps. Ground News also lists an earlier story that India and the EU had exchanged the agreement in January 2026 in New Delhi, so what was formally signed on this date is the legal agreement following that conclusion."
+     ],
+     "sources": [
+      {
+       "name": "The Tribune (ANI)",
+       "url": "https://www.tribuneindia.com/news/world/pm-modi-holds-delegation-level-talks-with-eu-leaders-costa-von-der-leyen-as-india-eu-seal-landmark-fta"
+      },
+      {
+       "name": "The Tribune",
+       "url": "https://tribuneindia.com/news/india-canada-cepa/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing"
+      },
+      {
+       "name": "IANS",
+       "url": "https://ianslive.in/india-and-belgium-elevate-relationship-to-strategic-partnership-during-pm-modis-brussels-visit--20261216204441"
+      }
+     ]
+    },
+    {
+     "id": "chinakuri-toll-18",
+     "title": "The death toll from the Chinakuri No. 3 coal mine blast in West Bengal reaches 18, with about 40 miners still underground.",
+     "summary": "Rescuers recovered 10 more bodies on Wednesday, more than 60 hours after the Sunday explosion at the Eastern Coalfields mine in Kulti. The Army and an Australian specialist team have joined the effort.",
+     "score": 78,
+     "heat": "Carried by India TV, Pioneer, Free Press Journal, PTC News; toll rose from 2 to 18 across three days; rescue still under way",
+     "tags": [
+      "Disaster",
+      "Mining",
+      "West Bengal"
+     ],
+     "detail": [
+      "PTC News reports that the blast hit around 7 pm on Sunday at Chinakuri No. 3 underground colliery, Kulti, Paschim Bardhaman district, run by Eastern Coalfields Limited. Rescuers found 10 more bodies on Wednesday, taking the toll to 18; seven bodies reached Burdwan Medical College and Hospital, the rest were not yet at the surface.",
+      "About 40 miners were still underground after more than 60 hours. The blast damaged the main ventilation fan, letting dangerous gas build up; crews are pumping in fresh air and repairing ventilation. By Tuesday morning they had advanced about 1.2 km but could not reach the suspected blast site.",
+      "The count has changed repeatedly. ECL chairman Satish Jha and a state minister first said two dead and 51 trapped; Chief Minister Suvendu Adhikari told the assembly one dead and 57 trapped, then gave the rising totals. Other outlets say police point to methane build-up, but the PTC report does not state a cause.",
+      "Many bodies are unrecognisable and the miners' safety lamp numbers were damaged, so officials plan to use clothing and possibly DNA tests. Relatives blocked ambulances at the gate on Tuesday and clashed with police, saying they were not told who had been found."
+     ],
+     "sources": [
+      {
+       "name": "PTC News",
+       "url": "https://www.ptcnews.tv/nation/chinakuri-coal-mine-blast-death-toll-18-40-miners-trapped-4432871"
+      },
+      {
+       "name": "India TV",
+       "url": "https://www.indiatvnews.com/west-bengal/news-asansol-chinakuri-coal-mine-blast-deaths-trapped-workers-rescue-operation-live-updates-expert-arnold-dix-to-join-ndrf-army-operation-latest-news-1061992"
+      },
+      {
+       "name": "The Daily Pioneer",
+       "url": "https://dailypioneer.com/page1/chinakuri-toll-hits-18-rescue-intensifies"
+      }
+     ]
+    },
+    {
+     "id": "us-deal-bjp-congress-row",
+     "title": "The BJP and Congress trade attacks over the India-US interim trade deal, while Piyush Goyal says dairy was not conceded and the final text is still unpublished.",
+     "summary": "BJP spokesperson Sambit Patra called Rahul Gandhi a 'perpetual rudaali' on 16 December, and Congress, Mallikarjun Kharge and Akhilesh Yadav say the deal favours the US. The legal text is not yet signed or public, so both sides argue from claims.",
+     "score": 74,
+     "heat": "Ground News: 11 sources, 73% Right coverage; separate Blindspot story 'India Locks in 17% US Tariff' with 13 sources (Left 13%, Center 37%, Right 50%); escalating after the deal was concluded 14-15 December",
+     "tags": [
+      "Trade",
+      "US",
+      "Congress",
+      "BJP"
+     ],
+     "detail": [
+      "The Tribune reports that Patra, speaking at BJP headquarters on 16 December, said Rahul Gandhi was 'peddling fake misinformation' and called the deal a win-win and a matter of national prestige. Congress had said India negotiated from a weak wicket.",
+      "Commerce Minister Piyush Goyal said India made no concession on dairy, genetically modified crops or major farm staples (The Week, Free Press Journal, 15 December). He said the reported $500 billion of US purchases over five years is an intention to buy and not legally binding.",
+      "Rahul Gandhi, Kharge and Akhilesh Yadav allege harm to farmers, domestic manufacturers and small businesses. Kharge said the 17% US tariff sits on top of regular American import duties, which the BJP disputes by presenting 17% as a competitive rate. Trinamool's Sagarika Ghose asked why no final agreement has been published.",
+      "Goyal and US Trade Representative Jamieson Greer signed a joint statement at the G20 summit in Miami ending negotiations; reports differ on whether that was 14 or 15 December. The final text still needs signing and domestic procedures, so claims on both sides have not been checked against the document."
+     ],
+     "sources": [
+      {
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/india/rahul-perpetual-rudaali-of-indian-politics-bjp-on-trade-deal-criticism"
+      },
+      {
+       "name": "The Week",
+       "url": "https://www.theweek.in/news/biz-tech/2026/12/15/india-us-interim-trade-agreement-dairy-not-on-table.html"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/economy/news/pharma-textiles-leather-to-gain-from-india-us-trade-deal-piyush-goyal-126121500118_1.html"
+      }
+     ]
+    },
+    {
+     "id": "ipl-auction-pathirana-28cr",
+     "title": "Mumbai Indians buy Sri Lankan fast bowler Matheesha Pathirana for Rs 28 crore, the highest price in IPL auction history.",
+     "summary": "The bid beats Rishabh Pant's Rs 27 crore record. Business Standard says the ten franchises spent Rs 223.2 crore on 68 players at the IPL 2027 auction.",
+     "score": 62,
+     "heat": "Carried by Business Standard, Yahoo Sports, Sunday Guardian; sport at the centre of the national conversation, peaked 16 December",
+     "tags": [
+      "Cricket",
+      "IPL",
+      "Auction"
+     ],
+     "detail": [
+      "Business Standard reports Mumbai Indians outbid Delhi after Chennai Super Kings withdrew, committing about 92.6% of their Rs 30.25 crore purse. The record had been Pant's Rs 27 crore with Lucknow Super Giants; sources differ on whether that was the 2024 or 2025 cycle.",
+      "Siddharth Joon was the most expensive uncapped buy at Rs 19.75 crore. Franchises bought 68 players, 43 of them uncapped, for Rs 223.2 crore in total. Pathirana was earlier sold to Kolkata for Rs 18 crore in 2026."
+     ],
+     "sources": [
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html"
+      },
+      {
+       "name": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/general/articles/top-10-highest-bids-ipl-131800752.html"
+      }
+     ]
+    },
+    {
+     "id": "sensex-falls-923",
+     "title": "The Sensex falls 923 points to 83,537 on 16 December as banks and IT stocks drop and the rupee slips to about 92.1 per dollar.",
+     "summary": "The Nifty 50 closed near 25,667, down about 0.9%. Reports blame inflation worries, weak public sector banks and an IT sell-off.",
+     "score": 58,
+     "heat": "Carried by Business Standard, CNBC-TV18, Tradebrains; one-day move of about 1.1%, a rate-hike backdrop",
+     "tags": [
+      "Markets",
+      "Sensex",
+      "Rupee"
+     ],
+     "detail": [
+      "Business Standard's close report puts the Sensex at 83,537.32, down 922.59 points (1.09%), and the Nifty 50 at about 25,668. FMCG and metal stocks resisted the fall. Nifty Bank fell 831 points to 63,251, and Tradebrains says Nifty IT fell about 2.8%.",
+      "The rupee ended near 92.1 per US dollar (92.09 to 92.14 depending on the source), against 92.00 the session before. One summary cites bets on US rate hikes. Exact closing figures differ slightly across sources.",
+      "Background: the RBI raised the repo rate by 50 basis points to 6% on 4 December, per secondary reports (taxguru, Angel One); I did not open an RBI primary document."
+     ],
+     "sources": [
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+      },
+      {
+       "name": "Tradebrains",
+       "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
+      }
+     ]
+    },
+    {
+     "id": "azam-khan-sc-no-stay",
+     "title": "The Supreme Court refuses to stay Samajwadi Party leader Azam Khan's conviction in the dual PAN card case.",
+     "summary": "Justices MM Sundresh and PB Varale told the Allahabad High Court to decide his revision plea by the third week of January 2027, so Khan stays disqualified for now.",
+     "score": 55,
+     "heat": "Carried by Bar and Bench, Deccan Herald, ETV Bharat, LiveLaw; peaked 16 December",
+     "tags": [
+      "Courts",
+      "Samajwadi Party",
+      "Elections"
+     ],
+     "about": "Azam Khan is a long-time Samajwadi Party leader from Rampur, Uttar Pradesh.",
+     "detail": [
+      "Bar and Bench reports that the Supreme Court declined to interfere with the Allahabad High Court's refusal to suspend the conviction, so Khan stays disqualified under the Representation of the People Act. The court asked the High Court to take up his revision petition in the first week of January 2027 and decide it by the third week.",
+      "BJP leader Akash Saxena complained in 2019 that Khan's son Abdullah Azam obtained a second PAN card with a forged birth date to meet the age limit for the 2017 Assembly election. A Rampur court convicted both in November 2025 with seven-year sentences; a sessions court raised Azam Khan's to 10 years in May 2026.",
+      "The High Court granted bail and suspended the sentences but not the convictions, noting Azam Khan has 92 criminal cases and eight prior convictions. Kapil Sibal argued the same birth date appears on government-issued documents and that Khan would lose the right to contest the coming Assembly polls."
+     ],
+     "sources": [
+      {
+       "name": "Bar and Bench",
+       "url": "https://www.barandbench.com/news/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case"
+      },
+      {
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/india/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-cards-case-4256442"
+      }
+     ]
+    },
+    {
+     "id": "india-belgium-strategic",
+     "title": "India and Belgium raise their relationship to a Strategic Partnership during Modi's Brussels visit.",
+     "summary": "After talks with Belgian PM Bart De Wever on 16 December, the two sides announced eight outcomes, including a migration and mobility agreement. Brussels was the last stop of a four-nation tour.",
+     "score": 45,
+     "heat": "Carried by ANI, IANS, Business Standard; diplomatic news overshadowed by the EU deal",
+     "tags": [
+      "Diplomacy",
+      "Belgium",
+      "Modi"
+     ],
+     "detail": [
+      "ANI and IANS report the eight outcomes cover mobility, defence, counterterrorism, trade, food safety, clean energy and investment. Business Standard adds that Belgium's SFPIM and India's NIIF formalised an investment partnership and Belgium joined the Indo-Pacific Ocean Initiative and the Coalition for Disaster Resilient Infrastructure.",
+      "Modi's tour ran 10 to 17 December, and a call on King Philippe was planned for 17 December. The two countries mark 80 years of relations in 2027. Some reports call De Wever caretaker PM."
+     ],
+     "sources": [
+      {
+       "name": "IANS",
+       "url": "https://ianslive.in/india-and-belgium-elevate-relationship-to-strategic-partnership-during-pm-modis-brussels-visit--20261216204441"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/amp/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601485_1.html"
+      },
+      {
+       "name": "ANI",
+       "url": "https://www.aninews.in/news/world/europe/india-belgium-announce-eight-key-outcomes-elevate-ties-to-strategic-partnership-during-pm-modis-visit20261217012250/"
+      }
+     ]
+    },
+    {
+     "id": "sc-preamble-challenge-dismissed",
+     "title": "The Supreme Court dismisses a fresh challenge to the words 'secular' and 'socialist' in the Constitution's Preamble.",
+     "summary": "A bench led by CJI Surya Kant declined to hear Ajit Ranade's petition, citing its 25 November 2024 ruling that Parliament can amend the Preamble.",
+     "score": 44,
+     "heat": "Carried by IANS, India Legal, OpIndia, News Today; single-day court story",
+     "tags": [
+      "Courts",
+      "Constitution"
+     ],
+     "detail": [
+      "Coverage says the petition argued the Preamble was adopted on 26 November 1949 and could not be altered, and called the 1976 insertion by the 42nd Amendment a mistake. The bench noted identical challenges were rejected in November 2024, when the court held that Article 368 extends to the Preamble and that secularism is part of the basic structure. The bench detail comes from secondary outlets; I did not open the order."
+     ],
+     "sources": [
+      {
+       "name": "News Today",
+       "url": "https://newstodaynet.com/2026/12/16/supreme-court-dismisses-plea-against-secular-socialist-in-preamble/"
+      },
+      {
+       "name": "India Legal",
+       "url": "https://indialegallive.com/constitutional-law-news/courts-news/supreme-court-dismisses-fresh-plea-challenging-addition-of-socialist-secular-to-constitutions-preamble/"
+      }
+     ]
+    },
+    {
+     "id": "vinesh-phogat-suspension-stay",
+     "title": "The Delhi High Court reiterates its stay on the Wrestling Federation of India's six-month suspension of Vinesh Phogat.",
+     "summary": "The suspension stays in abeyance until 20 January 2027, clearing her for the Haryana trials and the national championships in Varanasi from 21 December.",
+     "score": 40,
+     "heat": "Carried by ANI, Morung Express, Law Trend; ongoing federation dispute",
+     "tags": [
+      "Wrestling",
+      "Courts",
+      "Sport"
+     ],
+     "detail": [
+      "ANI reports the court said 'suspension is suspended' on Tuesday 15 December, citing its 29 October order. Reports differ on the judge's name and the Haryana trial date. Phogat's challenge to two show-cause notices and the disciplinary proceedings is still pending."
+     ],
+     "sources": [
+      {
+       "name": "ANI",
+       "url": "https://www.aninews.in/news/sports/others/delhi-hc-says-wfi8217s-suspension-of-vinesh-phogat-remains-in-abeyance-reiterates-earlier-stay20261215130243/"
+      },
+      {
+       "name": "Morung Express",
+       "url": "https://www.morungexpress.com/suspension-is-suspended-delhi-hc-reiterates-stay-on-vinesh-phogats-suspension"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinema",
+   "title": "Cinema",
+   "stories": [
+    {
+     "id": "avengers-doomsday-previews-rt",
+     "title": "Avengers: Doomsday opens in US cinemas on 18 December after Thursday previews, with the lowest Rotten Tomatoes score of any Marvel film.",
+     "summary": "Critics score it 44 to 45 percent on Rotten Tomatoes, yet trackers still forecast a record domestic opening of about $370 to $425 million.",
+     "score": 93,
+     "heat": "Carried by Variety, Forbes, Yahoo, ScreenRant, ANI and others; still escalating, Thursday previews start 2 p.m. ET today",
+     "tags": [
+      "Hollywood",
+      "Marvel",
+      "Box office"
+     ],
+     "detail": [
+      "Variety reported the film at 45 percent on Rotten Tomatoes on the night before first showtimes, the lowest of any MCU film and the first Avengers title rated Rotten. Later reports put it at 44 percent from 192 reviews on 17 December. The previous lows were Captain America: Brave New World and Ant-Man and the Wasp: Quantumania, both 46 percent.",
+      "The reviews split: The Independent called it the worst MCU film, ScreenRant gave it 4 out of 10, and Variety's Owen Gleiberman called it messy but diverting fan service.",
+      "Forecasts for the US opening differ by source. Variety tracks $400 to $425 million from about 4,000 theaters, Box Office Pro $370 to $400 million, and Box Office Theory $375 to $424 million. Deadline's earlier forecast was $300 million, and a Tech Times report on Disney's own expectation put it near $310 million. The record to beat is Spider-Man: Brand New Day at $360 million (reported by BBN Times).",
+      "Previews start at 2 p.m. ET on Thursday. Weekend estimates are expected on Sunday 20 December. Audience score and CinemaScore are not out yet.",
+      "Dune: Part Three opens the same weekend and has the IMAX screens in the US."
+     ],
+     "sources": [
+      {
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/timlammers/2026/12/14/avengers-doomsday-opening-box-office-projections-top-400-million-domestically/"
+      },
+      {
+       "name": "Tech Times",
+       "url": "https://www.techtimes.com/articles/332667/20261216/avengers-doomsday-box-office-forecasts-variety-sees-400-million-disney-reportedly-310-million.htm"
+      },
+      {
+       "name": "ANI",
+       "url": "https://www.aninews.in/news/entertainment/hollywood/8216avengers-doomsday8217-faces-harsh-verdict-from-early-critics-lands-mcu-worst-45-rotten-tomatoes-score20261217090422/"
+      }
+     ]
+    },
+    {
+     "id": "king-trailer-views-exhibitors",
+     "title": "The trailer for Shah Rukh Khan's King, out 15 December, is reported at 71 million views in 24 hours, and the film still releases on 24 December.",
+     "summary": "Filmibeat says the figure beats the 56 million first-day views of the Dhurandhar 2 trailer, while India.com reports 200 million across platforms. Bollywood Hungama says Shah Rukh Khan asked exhibitors for over 18,000 shows a day.",
+     "score": 82,
+     "heat": "Bollywood Hungama, Filmibeat, India.com, Outlook; escalating nine days out from release",
+     "tags": [
+      "Bollywood",
+      "King",
+      "Shah Rukh Khan"
+     ],
+     "detail": [
+      "The trailer shows Shah Rukh Khan and Suhana Khan in an action showdown against Anil Kapoor, with Abhishek Bachchan in a villain role (Bollywood Hungama). Suhana's theatrical debut and the pairing with Deepika Padukone drew heavy social media talk.",
+      "The view counts are early and measure different things: Filmibeat gives 71 million in 24 hours, India.com gives over 200 million across all platforms. Karan Johar called the trailer beyond blockbuster, and Ram Gopal Varma also praised it.",
+      "Bollywood Hungama reports that on 16 December Shah Rukh Khan screened four minutes of unseen footage for exhibitors and asked for over 18,000 shows a day. Release is 24 December in Hindi, Tamil and Telugu, one week after Avengers: Doomsday and Dune: Part Three."
+     ],
+     "sources": [
+      {
+       "name": "Filmibeat",
+       "url": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-views-shah-rukh-khans-films-trailer-beats-dhurandhar-2-creates-3-records-541409.html"
+      },
+      {
+       "name": "India.com",
+       "url": "https://www.india.com/entertainment/bollywood/king-shah-rukh-khan-and-suhana-khans-on-screen-pairing-draws-massive-attention-as-trailer-crosses-200-million-views-across-all-platforms-8553818/"
+      },
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/"
+      }
+     ]
+    },
+    {
+     "id": "dune-3-opening-forecast",
+     "title": "Dune: Part Three, which opens 18 December, holds a 73 to 78 percent Rotten Tomatoes score, the lowest of the trilogy, and is forecast to open at $85 to $100 million in North America.",
+     "summary": "Critics praise the spectacle and Robert Pattinson but say Paul's arc feels rushed. It has the US IMAX screens, and in India it sold 2.60 lakh paid-preview tickets, per Bollywood Hungama.",
+     "score": 74,
+     "heat": "Forbes, Sacnilk, Koimoi, Bollywood Hungama and others; escalating into opening day",
+     "tags": [
+      "Hollywood",
+      "Dune",
+      "Box office"
+     ],
+     "detail": [
+      "The score debuted at 73 percent from 49 reviews when the embargo lifted and later rose to about 77 to 78 percent (Forbes cites 78 percent from 223 reviews). Reports describe the reviews as the weakest of the three films but still positive.",
+      "Box Office Pro projects $85 to $100 million for the North American opening, against $82.5 million for Dune: Part Two. Sacnilk gives a wider $85 to $115 million range. Most forecasts were made before full reviews.",
+      "Dune: Part Three has the exclusive US IMAX window for the opening weekend, ahead of Avengers: Doomsday, which will play IMAX overseas only (GamesRadar, AOL).",
+      "Bollywood Hungama reports the film passed the Indian censor with zero cuts and sold 2.60 lakh paid-preview tickets worth Rs 13.82 crore in India, 1.20 lakh of them IMAX."
+     ],
+     "sources": [
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/timlammers/2026/12/16/battle-dune-part-three-projected-to-open-with-100-million-despite-doomsday-battle/"
+      },
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/dune-part-three-opens-to-the-lowest-rotten-tomatoes-score-of-the-trilogy-but-eyes-a-record-box-office-debut-despite-avengers-doomsday-clash"
+      },
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/"
+      },
+      {
+       "name": "GamesRadar",
+       "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-takes-first-victory-over-avengers-doomsday-on-dunesday-thanks-to-imax-exclusivity-window/"
+      }
+     ]
+    },
+    {
+     "id": "doomsday-india-day1-advance-100cr",
+     "title": "Bollywood Hungama says Avengers: Doomsday has become the first Hollywood film to cross Rs 100 crore in opening-day advance bookings in India.",
+     "summary": "Sacnilk's last figure that search returned, from 14 December, was Rs 86.52 crore gross for day one, so the Rs 100 crore mark rests on Bollywood Hungama alone.",
+     "score": 66,
+     "heat": "Bollywood Hungama, Sacnilk, Koimoi, Business Today; still escalating before the 18 December release",
+     "tags": [
+      "Hollywood",
+      "India box office",
+      "Marvel"
+     ],
+     "unverified": true,
+     "detail": [
+      "Bollywood Hungama (16 December) reports the Rs 100 crore day-one advance, with Maharashtra leading at Rs 38.11 crore and Tamil Nadu leading in tickets sold. Its 15 December piece put the opening-weekend advance near Rs 190 crore from 48.76 lakh tickets.",
+      "Sacnilk's 14 December data showed Rs 86.52 crore gross (Rs 79.92 crore excluding block seats) for day one. Tracker totals differ by whether block seats are counted and by snapshot date, so the 100 crore figure was not matched on a second tracker."
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/"
+      },
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/avengers-doomsday-day-1-advance-booking-crosses-rs-79-crore-marvel-takes-third-shot-at-baahubali-2s-nine-year-old-record"
+      },
+      {
+       "name": "Koimoi",
+       "url": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-1-advance-booking-officially-biggest-hollywood-opener-of-all-time-bye-bye-spider-man-brand-new-day/"
+      }
+     ]
+    },
+    {
+     "id": "balaji-office-firing",
+     "title": "Shots were fired outside Ektaa Kapoor's Balaji Telefilms office in Mumbai, and a Lawrence Bishnoi gang member has claimed it, which police have not confirmed.",
+     "summary": "No one was hurt. Mumbai Police are tracing the suspects and a motorcycle.",
+     "score": 62,
+     "heat": "Bollywood Hungama, The Quint, The Statesman, IndiaWest, Tellychakkar; peaked, investigation ongoing",
+     "tags": [
+      "Bollywood",
+      "Crime",
+      "Ektaa Kapoor"
+     ],
+     "detail": [
+      "Two men fired outside the Andheri West office. The Statesman dates it Tuesday 15 December; The Quint says 17 December, so the date differs by outlet. A social media post and an audio message from a man identifying himself as Ritik Boxer of the Bishnoi gang claimed it, said it was not extortion, objected to content it called obscene, and threatened the firm's partners. The link to the gang is not officially established.",
+      "Police sources told outlets the firing may have been livestreamed to a handler abroad, and that the motorcycle used, registration MH04JZ 5464, had been sold to two individuals."
+     ],
+     "sources": [
+      {
+       "name": "The Quint",
+       "url": "https://www.thequint.com/news/breaking-news/police-probe-gang-link-ekta-kapoor-shooting"
+      },
+      {
+       "name": "The Statesman",
+       "url": "https://www.thestatesman.com/entertainment/bollywood/firing-outside-ektaa-kapoor-office-bishnoi-gang-claims-attack-threatens-to-shoot-balaji-telefilms-partners-1503674945.html"
+      }
+     ]
+    },
+    {
+     "id": "eetha-100-crore",
+     "title": "Shraddha Kapoor's Eetha has crossed Rs 100 crore in India, the 12th film of 2026 to do so, with tracker totals differing.",
+     "summary": "Boxofficeworldwide puts day-12 India net at Rs 101.50 crore, Sacnilk at Rs 97.75 crore, and Koimoi had Rs 91.15 crore after day 11.",
+     "score": 58,
+     "heat": "Sacnilk, Koimoi, Bollywood Hungama, India.com, Boxofficeworldwide; steady, second weekend beat the first",
+     "tags": [
+      "Bollywood",
+      "Eetha",
+      "Box office"
+     ],
+     "detail": [
+      "Sacnilk says Eetha won the 11 to 13 December weekend, with its second weekend above its opening one, and its day-13 page lists Rs 4.75 crore for 16 December. Bollywood Hungama lists it as the 12th 2026 film in the 100 crore club alongside Ramayana, Dhurandhar The Revenge and Border 2.",
+      "Sacnilk's weekend table puts Ramayana at Rs 1,093.65 crore India net in its sixth weekend, and says Dhurandhar 2 leads the year at Rs 1,149.30 crore. India.com reports Eetha nearing Rs 130 crore worldwide. Trackers do not agree on the India total."
+     ],
+     "sources": [
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/eetha-dominates-weekend-box-office-in-india-as-ramayana-outgrosses-new-releases-in-its-sixth-weekend"
+      },
+      {
+       "name": "Boxofficeworldwide",
+       "url": "https://boxofficeworldwide.com/movies-latest-news/eetha-box-office-collection-day-12-shraddha-kapoor-rs-100-crore-nett/"
+      },
+      {
+       "name": "Koimoi",
+       "url": "https://www.koimoi.com/box-office/eetha-box-office-day-11-shraddha-kapoor-surpasses-crew-to-deliver-3rd-highest-grossing-female-led-film-of-all-time-in-bollywood/"
+      }
+     ]
+    },
+    {
+     "id": "haiwaan-recertified-86-min",
+     "title": "Akshay Kumar and Saif Ali Khan's Haiwaan has been re-certified at 86 minutes 57 seconds, 77 minutes shorter than the original cut, and director Priyadarshan says he did not know.",
+     "summary": "The new certificate is dated 14 December and keeps U/A 16+. A trade source links it to an OTT or satellite release; the makers have not explained it.",
+     "score": 40,
+     "heat": "Bollywood Hungama, NewsBytes, Inshorts; first reported 16 December",
+     "tags": [
+      "Bollywood",
+      "Haiwaan",
+      "CBFC"
+     ],
+     "detail": [
+      "The original cut ran 164 minutes 7 seconds. The film released on 11 September and reportedly earned about Rs 9 crore. Priyadarshan told outlets: \"I wasn't aware of it.\""
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-77-minutes-gone-akshay-kumar-saif-ali-khan-starrer-haiwaan-gets-re-certified-with-drastically-reduced-runtime-of-just-86-57-minutes-priyadarshan-unaware-of-the-new-version/"
+      },
+      {
+       "name": "NewsBytes",
+       "url": "https://www.newsbytesapp.com/news/entertainment/drastic-runtime-reduction-for-haiwaan/story"
+      }
+     ]
+    },
+    {
+     "id": "imax-dunesday-2027",
+     "title": "Dune: Part Three holds the US IMAX screens from 18 December, and Avengers: Secret Wars has already booked IMAX for 17 December 2027.",
+     "summary": "Avengers: Doomsday plays in IMAX only outside the US. The Hollywood Reporter frames the fight for IMAX screens in a piece titled 'Beyond Dunesday: The War for Imax Screens Heats Up for 2027', which was not read in full.",
+     "score": 36,
+     "heat": "Hollywood Reporter headline plus GamesRadar and AOL coverage; steady",
+     "tags": [
+      "Hollywood",
+      "IMAX",
+      "Industry"
+     ],
+     "detail": [
+      "Coverage says Dune: Part Three took the US IMAX opening weekend partly because it was shot with IMAX cameras, while Doomsday does not appear to have used them (GamesRadar, AOL). Secret Wars is reported to get IMAX in the US and overseas on 17 December 2027.",
+      "The Hollywood Reporter's own article could not be opened, so its details are not included here."
+     ],
+     "sources": [
+      {
+       "name": "GamesRadar",
+       "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-takes-first-victory-over-avengers-doomsday-on-dunesday-thanks-to-imax-exclusivity-window/"
+      },
+      {
+       "name": "AOL",
+       "url": "https://www.aol.com/articles/dune-part-three-play-imax-211240313.html"
+      }
+     ]
+    },
+    {
+     "id": "salman-monster-off-eid-2027",
+     "title": "Salman Khan's film with Vamshi Paidipally, reportedly titled Monster, is reported to be off the Eid 2027 weekend, though an older Sacnilk piece says it is still aiming for Eid.",
+     "summary": "Reports of 14 December say shooting should end by March 2027 and a summer release is being considered. Dinesh Vijan's Shakti Shalini is reported moved to 5 March 2027.",
+     "score": 30,
+     "heat": "Bollywood Hungama, Gulte, Sacnilk; conflicting reports, early",
+     "tags": [
+      "Bollywood",
+      "Salman Khan",
+      "Release dates"
+     ],
+     "unverified": true,
+     "detail": [
+      "Bollywood Hungama listed the postponement on 14 December, and Gulte reports the same. A Sacnilk piece, undated in the results, says the makers still plan Eid 2027. The December reports are the more recent. Bollywood Hungama also lists Golmaal 5's trailer launch for 18 December."
+     ],
+     "sources": [
+      {
+       "name": "Gulte",
+       "url": "https://www.gulte.com/movienews/448103/salman-paidipally-fim-postponed-maatrubhumi-effect"
+      },
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/eid-2027-box-office-salman-khans-monster-postponed-as-akshay-kumars-family-entertainer-to-clash-with-aneet-paddas-shakti-shalini"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
