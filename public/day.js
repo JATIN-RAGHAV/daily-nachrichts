@@ -77,8 +77,9 @@
   const slug = id => (id === 'india' ? 'ind' : id);
 
   // Editions box as a week pager (owner request 2026-12-23: "a system like google has at the bottom of SERP which
-  // shows 1,2,3 .. instead you will have weeks there"). A strip of weeks (Monday to Sunday, newest first) that
-  // scrolls sideways when it does not fit; only the chosen week's dates are listed. Used by index.html and board.js.
+  // shows 1,2,3 .. instead you will have weeks there"). Only the chosen week's dates are listed; below them is one line of week links
+  // (Monday to Sunday, newest on the left, oldest on the right) that scrolls sideways. Links below the dates, not
+  // buttons above them: owner request 2026-12-23. Used by index.html and board.js.
   // list: the <ul>; day: the day being viewed; latestHref: link of the newest day.
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const escHtml = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -100,16 +101,15 @@
     const weeks = [...new Set(days.map(d => weekOf(d.date)))];
     const thisYear = Number(weekOf(days[0].date).slice(0, 4));
     if (!strip) {
-      strip = document.createElement('div');
+      strip = document.createElement('nav');
       strip.className = 'weeks';
-      strip.setAttribute('role', 'group');
       strip.setAttribute('aria-label', 'Editions by week');
-      list.before(strip);
+      list.after(strip);
     }
     const show = week => {
-      strip.querySelectorAll('button').forEach(b => {
+      strip.querySelectorAll('a').forEach(b => {
         const on = b.dataset.week === week;
-        b.setAttribute('aria-pressed', String(on));
+        if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
         // Move only the strip, never the page.
         if (on) strip.scrollLeft = b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2;
       });
@@ -120,8 +120,20 @@
           (d === days[0] ? ' <span class="small">(latest)</span>' : '') + (here ? ' <span class="small">(viewing)</span>' : '') + '</li>';
       }).join('');
     };
-    strip.innerHTML = weeks.map(w => `<button type="button" data-week="${w}">${weekLabel(w, thisYear)}</button>`).join('');
-    strip.onclick = e => { const b = e.target.closest('button'); if (b) show(b.dataset.week); };
+    strip.innerHTML = weeks.map(w => {
+      // The address is that week's newest day (for open in new tab); a plain click only switches the dates shown.
+      const first = days.find(d => weekOf(d.date) === w);
+      return `<a href="${first === days[0] ? latestHref : `?d=${encodeURIComponent(first.date)}`}" data-week="${w}">${weekLabel(w, thisYear)}</a>`;
+    }).join('');
+    strip.onclick = e => {
+      const b = e.target.closest('a');
+      if (!b || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      // Weeks have different numbers of dates: keep the links under the pointer when the list above changes height.
+      const top = strip.getBoundingClientRect().top;
+      show(b.dataset.week);
+      window.scrollBy(0, strip.getBoundingClientRect().top - top);
+    };
     show(weekOf((day || days[0]).date));
   }
 
