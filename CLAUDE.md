@@ -1,6 +1,6 @@
 # Daily Nachrichts (personal project, not ProCMO work)
 
-_Last updated: 2026-12-23 06:38 UTC (12:08 IST) by Claude Opus 5.6 (claude-opus-5-6)_
+_Last updated: 2026-12-23 06:54 UTC (12:24 IST) by Claude Opus 5.6 (claude-opus-5-6)_
 
 Static news site for Walrus in a plain imageboard layout: a front page listing five news boards
 (/tech/, /geo/, /krieg/, /ind/, /cinema/; /cinema/ added 2026-10-27, /krieg/ 2026-10-30) with popular threads, today's notes and the edition list; each board page
@@ -72,6 +72,10 @@ talked about. Importance goes in the summary text.
   summary reads correctly on its own; when a sentence joins two people, films or figures, each is tied to its own
   subject. Trigger: the IIFA title of 2026-10-31 read as if Aneet Padda won for Dhurandhar (she won for Saiyaara);
   corrected in run 2026-10-31-2. Details in the Phoenix skill, step 6.
+- Editions box, standard on every page (owner rule 2026-12-23: "make this the normal way for the pages from now on."):
+  the chosen week's dates on top; below them one line of underlined week links, newest on the left and oldest on the
+  right, scrolling sideways, 10px apart, the chosen week in bold red. Never list all dates, and no buttons. Every page,
+  including any new board, gets it by calling `Nachrichts.renderEditions` in public/day.js; do not write a separate list.
 - Editions are dated records: never edit a past edition's JSON. Fix a mistake by publishing
   a new edition or appending a correction note in the newer one.
 - No credentials in the repo. Deploys run in GitHub Actions with the repo secrets
