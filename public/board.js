@@ -103,7 +103,7 @@
       // /cinema/ started on 27 October 2026; older days have no cinema section.
       $('#board-edition').textContent = data.edition;
       $('#threads').innerHTML = `<p class="status">This board has no threads for ${esc(data.edition)}.${BOARD === 'cinema' ? ' /cinema/ started on 27 October 2026.' : ''}${BOARD === 'krieg' ? ' /krieg/ started on 30 October 2026; war stories from earlier days are on /geo/.' : ''}</p>`;
-      $('#editions').innerHTML = days.map((e, i) => `<li><a href="${i === 0 ? '?' : `?d=${esc(e.date)}`}">${esc(e.label)}</a>${i === 0 ? ' <span class="small">(latest)</span>' : ''}</li>`).join('');
+      Nachrichts.renderEditions($('#editions'), days, day, '?');
       return;
     }
     const tag = Nachrichts.slug(BOARD);
@@ -117,7 +117,7 @@
     $('#count').textContent = `${stories.length} of ${sec.stories.length} threads`;
     $('#threads').innerHTML = stories.length ? stories.map(thread).join('') : '<p class="status">No threads at this threshold.</p>';
     document.querySelectorAll('.filters a').forEach(a => a.classList.toggle('on', Number(a.dataset.min) === minScore));
-    $('#editions').innerHTML = days.map((e, i) => `<li><a href="${i === 0 ? '?' : `?d=${esc(e.date)}`}">${day && day.date === e.date ? `<b>${esc(e.label)}</b>` : esc(e.label)}</a>${e.files.length > 1 ? ` <span class="small">(${e.files.length} runs)</span>` : ''}${i === 0 ? ' <span class="small">(latest)</span>' : ''}</li>`).join('');
+    Nachrichts.renderEditions($('#editions'), days, day, '?');
     if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) { el.classList.add('open'); el.scrollIntoView(); } }
   }
   function loadCard() {

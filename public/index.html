@@ -60,12 +60,7 @@
       const { days, day, isLatest, data: d } = await Nachrichts.loadDay(new URLSearchParams(location.search));
       const q = day && !isLatest ? `?d=${encodeURIComponent(day.date)}` : '';
       document.querySelectorAll('a[href="/tech/"], a[href="/geo/"], a[href="/krieg/"], a[href="/ind/"], a[href="/cinema/"]').forEach(a => a.setAttribute('href', a.getAttribute('href') + q));
-      $('#editions').innerHTML = days.map((e, i) => {
-        const here = day && day.date === e.date;
-        const label = here ? `<b>${esc(e.label)}</b>` : esc(e.label);
-        const runs = e.files.length > 1 ? ` <span class="small">(${e.files.length} runs)</span>` : '';
-        return `<li><a href="${i === 0 ? '/' : `/?d=${encodeURIComponent(e.date)}`}">${label}</a>${runs}${i === 0 ? ' <span class="small">(latest)</span>' : ''}${here ? ' <span class="small">(viewing)</span>' : ''}</li>`;
-      }).join('') || '<li class="small">none yet</li>';
+      Nachrichts.renderEditions($('#editions'), days, day, '/');
       $('#edition').innerHTML = `${esc(d.edition)} &middot; <a href="/tech/${q}">read the boards</a>${!isLatest ? ' &middot; <a href="/">back to latest</a>' : ''}`;
       $('#headline').textContent = d.headline || '';
       $('#standfirst').textContent = d.standfirst || '';

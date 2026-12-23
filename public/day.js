@@ -76,5 +76,54 @@
   // "chagne the name to IND instead of india"). /india/ redirects to /ind/ (public/_redirects).
   const slug = id => (id === 'india' ? 'ind' : id);
 
-  window.Nachrichts = { loadDay, groupDays, merge, slug };
+  // Editions box as a week pager (owner request 2026-12-23: "a system like google has at the bottom of SERP which
+  // shows 1,2,3 .. instead you will have weeks there"). A strip of weeks (Monday to Sunday, newest first) that
+  // scrolls sideways when it does not fit; only the chosen week's dates are listed. Used by index.html and board.js.
+  // list: the <ul>; day: the day being viewed; latestHref: link of the newest day.
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const escHtml = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function weekOf(date) { // YYYY-MM-DD of that week's Monday (UTC maths, so no time zone shift)
+    const d = new Date(date + 'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+    return d.toISOString().slice(0, 10);
+  }
+  function weekLabel(monday, thisYear) {
+    const a = new Date(monday + 'T00:00:00Z'), b = new Date(a);
+    b.setUTCDate(b.getUTCDate() + 6);
+    const from = a.getUTCMonth() === b.getUTCMonth() ? a.getUTCDate() : `${a.getUTCDate()} ${MON[a.getUTCMonth()]}`;
+    const year = b.getUTCFullYear() !== thisYear ? ` ${b.getUTCFullYear()}` : '';
+    return `${from}-${b.getUTCDate()} ${MON[b.getUTCMonth()]}${year}`;
+  }
+  function renderEditions(list, days, day, latestHref) {
+    let strip = list.parentNode.querySelector('.weeks');
+    if (!days.length) { if (strip) strip.remove(); list.innerHTML = '<li class="small">none yet</li>'; return; }
+    const weeks = [...new Set(days.map(d => weekOf(d.date)))];
+    const thisYear = Number(weekOf(days[0].date).slice(0, 4));
+    if (!strip) {
+      strip = document.createElement('div');
+      strip.className = 'weeks';
+      strip.setAttribute('role', 'group');
+      strip.setAttribute('aria-label', 'Editions by week');
+      list.before(strip);
+    }
+    const show = week => {
+      strip.querySelectorAll('button').forEach(b => {
+        const on = b.dataset.week === week;
+        b.setAttribute('aria-pressed', String(on));
+        // Move only the strip, never the page.
+        if (on) strip.scrollLeft = b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2;
+      });
+      list.innerHTML = days.filter(d => weekOf(d.date) === week).map(d => {
+        const here = day && day.date === d.date;
+        return `<li><a href="${d === days[0] ? latestHref : `?d=${encodeURIComponent(d.date)}`}">${here ? `<b>${escHtml(d.label)}</b>` : escHtml(d.label)}</a>` +
+          (d.files.length > 1 ? ` <span class="small">(${d.files.length} runs)</span>` : '') +
+          (d === days[0] ? ' <span class="small">(latest)</span>' : '') + (here ? ' <span class="small">(viewing)</span>' : '') + '</li>';
+      }).join('');
+    };
+    strip.innerHTML = weeks.map(w => `<button type="button" data-week="${w}">${weekLabel(w, thisYear)}</button>`).join('');
+    strip.onclick = e => { const b = e.target.closest('button'); if (b) show(b.dataset.week); };
+    show(weekOf((day || days[0]).date));
+  }
+
+  window.Nachrichts = { loadDay, groupDays, merge, slug, renderEditions };
 })();
