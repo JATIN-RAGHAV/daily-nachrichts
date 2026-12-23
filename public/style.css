@@ -38,7 +38,7 @@ hr { border: 0; border-top: 1px solid #b7c5d9; margin: 8px 0; clear: both; }
 .notesbox li { margin: 3px 0; color: #333; }
 .editions li { margin: 2px 0; }
 /* Week pager below the edition dates (2026-12-23): one line of links that scrolls sideways. */
-.weeks { position: relative; display: flex; gap: 18px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #b7c5d9 transparent; margin-top: 8px; border-top: 1px dotted #b7c5d9; padding: 4px 0 6px; }
+.weeks { position: relative; display: flex; gap: 10px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #b7c5d9 transparent; margin-top: 8px; border-top: 1px dotted #b7c5d9; padding: 4px 0 6px; }
 .weeks a { flex: none; white-space: nowrap; padding: 4px 0; text-decoration: underline; }
 .weeks a[aria-current] { color: #af0a0f; font-weight: 700; text-decoration: none; }
 .small { color: #707070; font-size: 9pt; }
