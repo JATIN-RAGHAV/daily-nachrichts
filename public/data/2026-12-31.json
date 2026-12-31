@@ -1,0 +1,1856 @@
+{
+ "edition": "Thursday, 31 December 2026",
+ "generated": "2026-12-31 08:59 UTC (14:29 IST)",
+ "model": "Claude Opus 5.6 (claude-opus-5-6)",
+ "headline": "US agencies name the encryption methods most exposed to AI discoveries, Cuba denies it is negotiating with Washington, and an avalanche buries a village in Kashmir's Gurez valley.",
+ "standfirst": "Also: SpaceX engineers reportedly used Anthropic's Claude to help train Grok, Trump weighs new strikes on Iran, the Russia-Ukraine New Year truce takes effect, India sets up its Delimitation Commission, the Pentagon says China rehearsed keeping US forces out of a Taiwan conflict, and Shah Rukh Khan's King passes Rs 200 crore net in India.",
+ "notes": [
+  "Phoenix run for 31 December 2026, started by hand at 14:23 IST. This session is marked private.",
+  "X feed not reachable (no browser connected); web searches for trending tech news stood in for it. X accounts @aravind and @keshavbedi not read (no browser connected).",
+  "Ground News: the India page loaded in full, the home page came through in part and the World page was empty. Counts are quoted from the listing pages; the individual story pages were not opened.",
+  "Reddit: no subreddit ranks were available when the Cinema board was written, so no Cinema score uses one. Moctale was not read (Cloudflare bot check).",
+  "The Gurez avalanche toll is an early count and was still changing when this was written. The market story is an early afternoon reading, not the close.",
+  "Several pages refused automated reading, including Reuters, AP, BBC, Deadline, Business Standard and CNN's Cuba live page. Some points therefore rest on other outlets' accounts, headlines or search extracts, including the Yes Bank share fall above 9%, the early afternoon index levels, some of the East Coast outage figures, the Deadline film figures and the Forbes line on Netflix. The New York Times report on SpaceX and Claude was read through Gizmodo and The Telegraph.",
+  "The US law on Chinese cars is carried on /geo/ only, and the Zoho breach on /tech/ only.",
+  "India box-office figures are trade tracker estimates, and the trackers disagree."
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "stories": [
+    {
+     "id": "us-names-cryptography-at-risk-from-ai",
+     "title": "US agencies name the encryption methods most exposed to AI discoveries and tell organisations to replace them",
+     "summary": "Five US agencies, including the NSA, said on 30 December 2026 that DSA signatures, outdated Diffie-Hellman groups and pairing-based cryptography should be fixed immediately after mathematical findings by US AI labs. NIST also moved up the date for dropping the widely used P-256 and Ed25519 to the end of 2027.",
+     "score": 92,
+     "heat": "Hacker News: 554 pts / 346 cmts (NIST page) plus 207 / 74 (joint statement); Techmeme top story; Reuters, Nextgov/FCW, The Hacker News",
+     "tags": [
+      "security",
+      "cryptography",
+      "AI"
+     ],
+     "detail": [
+      "The NSA, CISA, NIST, the Office of the Director of National Intelligence and the Office of the National Cyber Director issued the follow-up statement on 30 December. The group to mitigate immediately is the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups (IKE 22, 23 and 24) and pairing-based elliptic-curve cryptography (The Hacker News).",
+      "A second group should be phased out quickly: prime-field elliptic curves other than P-384 and P-521, which includes P-256 and Ed25519. The statement does not say these two are broken, and neither it nor the NIST notice documents an attack on a deployed system (The Hacker News, Nextgov/FCW).",
+      "NIST's updated schedule, last changed on 30 December, deprecates curves under 384 bits now and disallows them for new signatures and key exchange after 31 December 2027. The Hacker News says that is eight years earlier than NIST's 27 October plan. RSA and larger curves are deprecated after 31 December 2028 and are planned to be disallowed after 31 December 2032 (NIST, The Hacker News).",
+      "Officials said a quantum computer is not necessarily needed to exploit the findings. One official called it a fairly low-resource attack. They did not say whether China or another adversary has reproduced the US labs' work (Nextgov/FCW).",
+      "OpenAI and Anthropic said earlier in December that researchers testing unreleased models had found weaknesses in the mathematics behind internet cryptography. A 2 December statement said the findings did not present an immediate, widespread threat, and the agencies say that assessment has not changed. The new statement names neither the labs nor the findings (Nextgov/FCW, The Hacker News).",
+      "The recommended replacements are the post-quantum standards ML-KEM for key exchange and ML-DSA or SLH-DSA for signatures. Britain's National Cyber Security Centre said the US update does not change its own migration timetable (NIST, The Hacker News)."
+     ],
+     "sources": [
+      {
+       "name": "Nextgov/FCW",
+       "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      },
+      {
+       "name": "NIST",
+       "url": "https://csrc.nist.gov/projects/crypto-transitions"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51125724"
+      }
+     ],
+     "link": {
+      "name": "NIST Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions"
+     }
+    },
+    {
+     "id": "spacex-claude-grok-training",
+     "title": "New York Times: SpaceX engineers used Anthropic's Claude to help train Grok; Musk says he cut off Claude himself",
+     "summary": "The newspaper reported on 30 December 2026 that SpaceX staff collected Claude's answers to train SpaceX's Grok chatbot, against Anthropic's terms. Elon Musk disputed the report, and said Tesla had signed a long-term agreement to use Anthropic's models the week before.",
+     "score": 90,
+     "heat": "Techmeme: 104 discussion links, the largest cluster seen today; New York Times, The Telegraph, Gizmodo, Yahoo Finance",
+     "tags": [
+      "AI",
+      "Anthropic",
+      "SpaceX"
+     ],
+     "detail": [
+      "According to the New York Times, SpaceX engineers recorded Claude's answers to coding tasks at scale to train Grok, a method called distillation that Anthropic's terms forbid without written permission. They aimed for one million samples and stopped at about 100,000 (Gizmodo, summarising the Times).",
+      "SpaceX staff lost access to Claude in January 2026, then used personal accounts and third-party services to get around the block, the Times reported. Some staff at SpaceX and Tesla have regained access, but those training Grok are permanently cut off, and SpaceX agreed to let Anthropic audit its use (The Telegraph via Yahoo Finance).",
+      "Musk wrote on X: \"To be clear, they did not cut us off, I cut them off.\" He said the dispute was over what he called tainted data and that he restored access within days. He also argued that any Claude snippets were irrelevant next to the more than 130 trillion tokens used to train Grok (Yahoo Finance).",
+      "Musk said Tesla signed a long-term usage agreement with Anthropic the previous week. He gave no terms, and his post is so far the only public source for the deal (Yahoo Finance).",
+      "SpaceX is also a supplier to Anthropic, which agreed in May to pay for computing capacity at SpaceX's Colossus 1 data centre in Memphis (Gizmodo). SpaceX shares fell about 3% after the report. Anthropic and SpaceX did not respond to requests for comment (The Telegraph)."
+     ],
+     "sources": [
+      {
+       "name": "Gizmodo",
+       "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014"
+      },
+      {
+       "name": "The Telegraph via Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/ai/articles/musk-cut-off-claude-ai-184608368.html"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-clarifies-cut-off-203857388.html"
+      },
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      }
+     ]
+    },
+    {
+     "id": "anthropic-blocked-attacks-gemini-theft-material",
+     "title": "Anthropic says it blocked this week's hacking attempts as Google's Gemini code theft raises questions",
+     "summary": "Anthropic chief executive Dario Amodei said his company avoided being compromised and backed tying access to AI computing power to security standards. Google, whose Gemini 4 code was stolen on 24-25 December, filed the theft as material to investors without saying why.",
+     "score": 80,
+     "heat": "Techmeme: 22 discussion links each for Amodei's post and the Reuters report; CNBC, Reuters, The Cyber Express",
+     "tags": [
+      "AI",
+      "security",
+      "Google",
+      "Anthropic"
+     ],
+     "detail": [
+      "Amodei wrote on X: \"We have avoided being compromised by this week's attacks,\" adding that who resists and who falls can involve a lot of luck. He said some staff had moved from model capabilities to security, that the shift would grow in January, and that it was right even if it slows model development (The Cyber Express).",
+      "He said Anthropic broadly supports legislation that would let labs use large-scale research computing only after meeting security milestones. Reuters had reported, citing one person, that Anthropic foiled attempts similar to those Google disclosed. No attacker has been named (The Cyber Express, Jerusalem Post).",
+      "Google filed the theft under Item 1.05 of Form 8-K, which is for incidents a company considers material. The filing gives no financial or operational effect and does not say what code was taken or whether model weights were included. Google declined to explain the choice (CNBC).",
+      "Google also said it had seen multiple attempts to obtain AI model technology from its own systems and those of other AI companies (CNBC)."
+     ],
+     "sources": [
+      {
+       "name": "The Cyber Express",
+       "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+      },
+      {
+       "name": "Jerusalem Post (Reuters)",
+       "url": "https://www.jpost.com/business-and-innovation/article-919888"
+      }
+     ]
+    },
+    {
+     "id": "ladybird-windows-alpha",
+     "title": "Ladybird, a browser built on its own engine, releases a Windows alpha",
+     "summary": "The Ladybird project released its first Windows version on 30 December 2026, much earlier than planned. It runs only on 64-bit x86 PCs and makes no security promises yet.",
+     "score": 76,
+     "heat": "Hacker News: 1125 pts / 519 cmts, second only to the day's 1130",
+     "tags": [
+      "browser",
+      "open source"
+     ],
+     "detail": [
+      "Version 2026.53.0 is a native Windows build with the same engine as the macOS and Linux versions. It draws pages with Direct3D, decodes video on the graphics chip, sandboxes web content and can update itself (Ladybird, post by Andreas Kling).",
+      "The project says Windows support was due much later but was brought forward because of demand. As the newest version it may have bugs the others do not, and security problems should be reported through the project's SECURITY.md file."
+     ],
+     "sources": [
+      {
+       "name": "Ladybird",
+       "url": "https://ladybird.org/posts/windows-alpha/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51120999"
+      }
+     ],
+     "about": "Ladybird is an independent open-source web browser that does not reuse the Chrome, Firefox or Safari engines.",
+     "link": {
+      "name": "Ladybird Windows alpha",
+      "url": "https://ladybird.org/posts/windows-alpha/"
+     }
+    },
+    {
+     "id": "hackerrank-full-disk-access",
+     "title": "Job applicant says a HackerRank coding test demanded Full Disk Access on their Mac",
+     "summary": "A post on Hacker News says HackerRank's desktop app would not show a 90-minute test until given screen recording, accessibility and full disk permissions. The applicant walked away, and the thread drew the most points of any on the front page today.",
+     "score": 74,
+     "heat": "Hacker News: 1130 pts / 758 cmts (day's maximum); posted 28 December",
+     "tags": [
+      "privacy",
+      "security",
+      "hiring"
+     ],
+     "detail": [
+      "The poster says the macOS app blocked the questions until all three permissions were granted. Full Disk Access lets an app read nearly everything on the machine. The poster says HackerRank's help article on desktop app mode, updated on 22 December, mentions neither it nor accessibility access (Ask HN).",
+      "A separate HackerRank help page for its Chakra interviewer does list Full Disk Access as a setup step, though it is not the article the poster cited. No response from HackerRank was found. Commenters suggested declining, or using a spare machine or a separate account (HackerRank, Hacker News)."
+     ],
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51090202"
+      },
+      {
+       "name": "HackerRank candidate support",
+       "url": "https://candidatesupport.hackerrank.com/articles/7841434572-attempting-chakra-using-the-hackerrank-desktop-app"
+      }
+     ],
+     "unverified": true,
+     "about": "HackerRank runs online coding tests that employers use to screen job applicants."
+    },
+    {
+     "id": "snap-500-million-teen-settlement",
+     "title": "Snap agrees to pay up to $500 million to settle states' claims over children's use of Snapchat",
+     "summary": "Announced on 30 December 2026, the deal has Snap paying about $350 million over eight years to 38 states, territories and Washington DC, subject to court approval. The total could reach $500 million if more states join.",
+     "score": 64,
+     "heat": "Techmeme: 24 discussion links; CNBC, New York Times, Axios; 38 or 39 attorneys general by outlet",
+     "tags": [
+      "social media",
+      "law",
+      "child safety"
+     ],
+     "detail": [
+      "Snap will keep teens' chats for seven days by default, adjustable, in place of 24 hours, blur possibly nude photos for teen users by default and widen parental controls (CNBC).",
+      "The settlement follows Meta's $16.7 billion agreement with state attorneys general in August. Snap shares rose 5.7% on the news (CNBC)."
+     ],
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+      }
+     ]
+    },
+    {
+     "id": "llm-visual-guide-huang",
+     "title": "A visual guide to how large language models work draws a large audience",
+     "summary": "Jonathan Huang's illustrated explainer, dated 29 December 2026, builds from a simple next-word lookup table to the transformer. It was among the three most-upvoted posts on the Hacker News front page.",
+     "score": 62,
+     "heat": "Hacker News: 996 pts / 212 cmts",
+     "tags": [
+      "AI",
+      "explainer"
+     ],
+     "detail": [
+      "The article covers tokens and embeddings, attention, the other transformer layers and how the next word is chosen. It ends with why models make things up and why they struggle to count letters (Jonathan Huang)."
+     ],
+     "sources": [
+      {
+       "name": "Jonathan Huang",
+       "url": "https://www.jonathanlhuang.com/llms/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51120884"
+      }
+     ],
+     "link": {
+      "name": "How LLMs work",
+      "url": "https://www.jonathanlhuang.com/llms/"
+     }
+    },
+    {
+     "id": "woolworths-cyberattack-a1bn-sales",
+     "title": "Woolworths says December's cyberattacks cost about A$1 billion in lost sales",
+     "summary": "Australia's largest supermarket group told the stock exchange on 31 December 2026 that sales were hit by that amount between 8 and 30 December. It expects online shopping and core systems back by the end of January.",
+     "score": 58,
+     "heat": "Techmeme: 20 discussion links; ABC News, The Guardian; the figure is lost sales, not lost profit",
+     "tags": [
+      "security",
+      "retail",
+      "Australia"
+     ],
+     "detail": [
+      "About A$860 million of the loss was in Australian supermarkets, NZ$90 million in New Zealand and A$80 million at the BIG W stores. Attackers breached a database of 14 million customers on 4 and 8 December, forcing websites offline and disrupting supply so that warehouse stock had to be checked by hand (ABC News).",
+      "The week before Christmas was hit hardest. Broader systems are due to be fully restored between January and March (ABC News)."
+     ],
+     "sources": [
+      {
+       "name": "ABC News",
+       "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+      },
+      {
+       "name": "Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/australia-s-woolworths-reveals-us-647mil-sales-hit-after-cyberattack"
+      }
+     ]
+    },
+    {
+     "id": "coinbase-solana-deposit-exploit",
+     "title": "Coinbase says a flaw in how it counted Solana deposits cost it about $87.5 million",
+     "summary": "An attacker drained Coinbase's own funds on 25 December 2026 by getting deposits credited that were never made. Coinbase says customer funds were not affected.",
+     "score": 55,
+     "heat": "Techmeme: 24 discussion links; CoinDesk",
+     "tags": [
+      "crypto",
+      "security"
+     ],
+     "detail": [
+      "The attacker closed and reopened a Solana token account in one transaction, changing its owner. Coinbase's software matched balances by account address and missed the change. Trials of the method date to May 2025, with tests against Coinbase from June 2026. The company paused Solana processing about half an hour after the false deposits began (CoinDesk).",
+      "It capped a record year for crypto theft: DefiLlama counts $9.06 billion lost to hacks in 2026 against $2.72 billion in 2025, much of it from a $6.3 billion theft from Binance in October (CNBC)."
+     ],
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+      }
+     ]
+    },
+    {
+     "id": "zoho-customer-records-breach",
+     "title": "Zoho says attackers copied customer records after taking over two staff accounts",
+     "summary": "The Indian business software company disclosed on 30 December 2026 that two employees were tricked into losing control of their work accounts. It says passwords, card and bank numbers and data customers store in its apps were not exposed.",
+     "score": 46,
+     "heat": "The Hacker News, YourStory and other outlets; no affected-customer count",
+     "tags": [
+      "security",
+      "data breach",
+      "India"
+     ],
+     "detail": [
+      "The copied records may include names, email addresses, phone numbers, company addresses and details of subscriptions, invoices, payments, contracts and support contacts. Zoho has not said how many customers are affected or when the intrusion happened (The Hacker News).",
+      "It warns customers to ignore requests to pay a different bank account or use a new payment method, and to verify payment requests first (The Hacker News)."
+     ],
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      },
+      {
+       "name": "YourStory",
+       "url": "https://yourstory.com/2026/12/zoho-customer-data-breach"
+      }
+     ]
+    },
+    {
+     "id": "california-addictive-feeds-ruling",
+     "title": "Judge refuses to block California's ban on addictive social media features for under-16s",
+     "summary": "US District Judge Edward Davila rejected requests from Google, Meta and TikTok on 30 December 2026 to stop the law, AB 1709, from being enforced. Google says it will appeal.",
+     "score": 45,
+     "heat": "Techmeme: 8 discussion links; CNBC, Reuters, Courthouse News",
+     "tags": [
+      "law",
+      "social media"
+     ],
+     "detail": [
+      "The judge found the companies unlikely to show that the law breaks the First Amendment or Section 230. He held that personalised feed algorithms are not protected expression. The law bars features such as personalised recommendations and autoplay for minors and, per CNBC, takes effect on Friday 1 January 2027. One other report put enforcement from 5 January."
+     ],
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
+      },
+      {
+       "name": "Courthouse News",
+       "url": "https://www.courthousenews.com/californias-crackdown-on-addictive-social-media-feeds-for-kids-will-proceed-as-platforms-appeal/"
+      }
+     ]
+    },
+    {
+     "id": "shrooms-md-agent-prompt",
+     "title": "SHROOMS.md offers AI agents a playful 'recreational drug' made of unrelated text",
+     "summary": "The open-source add-on feeds a coding agent a jumble of unconnected topics to shake it out of repetitive output. Its creative benefit has not been shown.",
+     "score": 44,
+     "heat": "Hacker News: 546 pts / 162 cmts; about 767 GitHub stars",
+     "tags": [
+      "AI",
+      "agents",
+      "open source"
+     ],
+     "detail": [
+      "Run as a Claude Code skill, it offers several 'dose' levels and draws on a file mixing subjects such as tide tables, otters and tax law. It cites a small 1966 study of psychedelics and problem solving as inspiration (project page). Anyone installing it should read the files first, since they become instructions inside their agent."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/xraymemory/shrooms.md"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51120843"
+      }
+     ],
+     "link": {
+      "name": "SHROOMS.md",
+      "url": "https://github.com/xraymemory/shrooms.md"
+     }
+    },
+    {
+     "id": "ibm-consulting-visa-sponsorship-ends",
+     "title": "IBM's end of most US visa sponsorship in consulting reaches its 31 December deadline",
+     "summary": "IBM confirmed in November that it would stop sponsoring visas and green cards for most sponsored roles in IBM Consulting. Affected staff had until 31 December 2026 to move abroad or leave.",
+     "score": 40,
+     "heat": "Hacker News: 335 pts / 275 cmts; Business Insider and Bloomberg reporting via syndication",
+     "tags": [
+      "jobs",
+      "immigration",
+      "IBM"
+     ],
+     "detail": [
+      "IBM told Business Insider it has opted to discontinue sponsorship for the majority of such roles, citing changes in skill availability and client needs. It has not said how many people are affected (Yahoo Finance, Law Commentary).",
+      "Workers on H-1B visas do not necessarily have to leave the US on 31 December: a grace period of up to 60 days can apply (Law Commentary)."
+     ],
+     "sources": [
+      {
+       "name": "Law Commentary",
+       "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/articles/ibm-ending-immigration-sponsorship-majority-183718183.html"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51121758"
+      }
+     ]
+    },
+    {
+     "id": "whatsapp-mac-metadata-analysis",
+     "title": "Cryptography firm says WhatsApp's Mac app logs detailed metadata around encrypted chats",
+     "summary": "Symbolic Software, which reverse engineered the app, says its analytics records can include typing events, voice-note playback and locked-chat use. It found no break in end-to-end encryption.",
+     "score": 32,
+     "heat": "Hacker News: 122 pts / 31 cmts",
+     "tags": [
+      "privacy",
+      "WhatsApp"
+     ],
+     "detail": [
+      "The Paris consultancy examined WhatsApp for Mac version 27.1.19 and says seven reports share a monthly chat identifier, so they could be matched. It could not confirm that typing events reach WhatsApp's servers or that the reports are combined there. The post carries no response from Meta (Symbolic Software, 30 December 2026)."
+     ],
+     "sources": [
+      {
+       "name": "Symbolic Software",
+       "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51129195"
+      }
+     ],
+     "unverified": true,
+     "link": {
+      "name": "Analysis",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "Geopolitics",
+   "stories": [
+    {
+     "id": "pentagon-china-military-report-taiwan-2026",
+     "title": "Pentagon report says China rehearsed keeping US forces out of a Taiwan conflict",
+     "summary": "The Pentagon's annual report on China's military, released on 29 December 2026 and mostly covering 2025, says the People's Liberation Army expanded its options to strike, blockade or invade Taiwan and practised ways to stop the United States from intervening.",
+     "score": 80,
+     "heat": "Ground News 90 sources (41% left); CNBC, Washington Post, Japan Times, Taipei Times and AP syndication on 30 and 31 December",
+     "tags": [
+      "China",
+      "Taiwan",
+      "US",
+      "defence"
+     ],
+     "detail": [
+      "The report says Beijing wants the People's Liberation Army (PLA) to be able to prevail over Taiwan even if Washington intervenes, and that it keeps refining three options: a joint firepower strike, a blockade and an island landing (CNBC, 31 December 2026; Taipei Times, 31 December 2026).",
+      "It says the PLA carried out its closest live-fire ballistic-missile activity near Taiwan since 1996. Detections of Chinese military aircraft in Taiwan's air defence identification zone rose to about 3,800 in 2025 from about 3,075 in 2024 (CNBC; Taipei Times).",
+      "The Pentagon estimates China has about 2,300 fighter aircraft against Taiwan's 400, and 166 coast guard ships against Taiwan's 37. It also assesses that Beijing wants to avoid direct conflict with the United States (CNBC).",
+      "The report lands days after US President Donald Trump suggested Taiwan was part of China. CNBC reported that a US official said policy on Taiwan is unchanged and that Washington opposes any unilateral change to the status quo.",
+      "No direct response to the report from China's foreign or defence ministry, or from Taiwan's government, was found by the afternoon of 31 December 2026 (IST). State-run Global Times carried an analyst who called this year's preface less confrontational than earlier ones."
+     ],
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+      },
+      {
+       "name": "Taipei Times",
+       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386"
+      },
+      {
+       "name": "Global Times",
+       "url": "https://www.globaltimes.cn/page/202612/1377217.shtml"
+      }
+     ]
+    },
+    {
+     "id": "trump-signs-chinese-car-ban-2042",
+     "title": "US President Donald Trump signs law keeping Chinese carmakers out of the US until at least 2042",
+     "summary": "The law signed on 30 December 2026 bars Chinese carmakers from importing, selling or building cars in the United States until at least 2042, on national security grounds. The Commerce Department can extend the ban.",
+     "score": 75,
+     "heat": "Ground News 75 sources (28 left, 39 centre, 33 right); Reuters report carried by ABC (Australia), Bloomberg and others",
+     "tags": [
+      "US",
+      "China",
+      "trade",
+      "cars"
+     ],
+     "detail": [
+      "The ban covers importing, selling and manufacturing cars in the United States, and extends restrictions on Chinese heavy trucks and buses to 2032. The Commerce Department may extend the car ban beyond 2042 (ABC Australia, citing Reuters, 31 December 2026).",
+      "The ban on vehicles begins on 1 January 2027. The law also restricts China-linked connectivity and advanced automated-driving software from model year 2027, and connectivity hardware such as modems and Wi-Fi modules generally from model year 2030 (Startup Fortune).",
+      "Supporters, including a White House official, argued that Chinese carmakers could force US plant closures and that their cars collect data on American drivers. Republican Senator Bernie Moreno, a co-author, said the era of selling out American industry for cheap Chinese goods is over (ABC Australia).",
+      "Critics say the law keeps out low-cost electric vehicles while US companies are dropping electric models. The Alliance for Automotive Innovation, which represents General Motors, Toyota, Volkswagen, Hyundai and others, welcomed it (ABC Australia).",
+      "China objects to the measure, and Beijing summoned General Motors and other carmakers that had supported it (ABC Australia).",
+      "A 2025 Biden administration rule already effectively barred most Chinese automakers from the passenger car market, and Chinese electric vehicles faced tariffs above 100% (ABC Australia)."
+     ],
+     "sources": [
+      {
+       "name": "ABC News (Australia), Reuters copy",
+       "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+      },
+      {
+       "name": "Bloomberg (headline)",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-bill-banning-chinese-cars-from-us-reuters-says"
+      },
+      {
+       "name": "Startup Fortune",
+       "url": "https://startupfortune.com/trump-signs-a-ban-on-chinese-cars-that-also-reaches-the-software-inside-them/"
+      }
+     ]
+    },
+    {
+     "id": "trump-orders-somalia-money-transfer-ban",
+     "title": "US President Donald Trump signs order banning money transfers to Somalia from or through the US",
+     "summary": "The executive order signed on 30 December 2026 blocks transfers to Somalia by US citizens, residents and US entities, with exemptions for government business, humanitarian aid and Treasury-authorised commerce. Somalia had asked him to drop the plan.",
+     "score": 72,
+     "heat": "Al Jazeera front page on 31 December; follows Somalia's appeal and a statement from the East African bloc IGAD",
+     "tags": [
+      "US",
+      "Somalia",
+      "sanctions",
+      "remittances"
+     ],
+     "detail": [
+      "A separate Treasury licence allows transactions begun on or before 30 December 2026, and commercial transactions until 12:01am US Eastern time on 3 March 2027, subject to existing sanctions (Al Jazeera, 31 December 2026).",
+      "Trump has said money sent from the United States, including proceeds of welfare fraud, helps fund the militant group al-Shabab. Al Jazeera reported that he gave no specific evidence.",
+      "Somalia received $3.13 billion in remittances from around the world in 2025, equal to 24% of its economy, according to its central bank. The share coming from the United States was not stated (Al Jazeera).",
+      "Somalia's central bank had warned that restrictions could push money into informal channels that are harder to monitor, and the foreign ministry had offered cooperation against fraud and terrorism financing instead (Al Jazeera)."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
+      }
+     ]
+    },
+    {
+     "id": "us-ai-chip-law-takes-effect-china-response",
+     "title": "US law banning advanced AI chip sales to China is due to take effect in early January without Trump's signature",
+     "summary": "The Export Controls Modernization Act, passed by Congress without a single no vote, bars sales of Nvidia's Blackwell chips to China. China has promised countermeasures but had announced none by 31 December 2026.",
+     "score": 70,
+     "heat": "CBS News, CNBC, Storm Media and Yahoo coverage on 29 to 31 December",
+     "tags": [
+      "US",
+      "China",
+      "chips",
+      "trade"
+     ],
+     "detail": [
+      "US President Donald Trump said on 27 December that he would not sign the bill but would let it move forward. It also raises penalties to $1.2 million per violation and requires ways to check that exported data centre chips are not diverted. Less advanced chips such as Nvidia's H200 can still be sold (CBS News, 30 December 2026).",
+      "Reports differ on the start date: AP says 1 January 2027 and Bloomberg says 2 January (Storm Media, 31 December 2026).",
+      "Advisers to Beijing expect small early warning steps first and heavier ones only if Washington enforces the law. These are adviser views, not official policy (Storm Media). Reuters reported on 23 December that China was weighing new rare earth curbs, which Beijing has not confirmed.",
+      "The law tests the trade truce that the two governments agreed on 23 December to extend by six months, to 10 July 2027 (Al Jazeera; CNBC)."
+     ],
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+      },
+      {
+       "name": "Storm Media",
+       "url": "https://world.storm.mg/articles/1196227"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+      },
+      {
+       "name": "Al Jazeera on the truce",
+       "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      }
+     ]
+    },
+    {
+     "id": "turkey-s400-removed-f35",
+     "title": "Turkey says its Russian S-400 air defence systems have left the country, opening a path back to US F-35 jets",
+     "summary": "Turkey's defence ministry said on 30 December 2026 that the Russian-made S-400s are gone, without saying where. Washington must still verify this, and Congress had made their removal a condition for F-35 deliveries.",
+     "score": 64,
+     "heat": "AP, Euronews, Defense News, Times of Israel and others on 30 December; Ground News briefing",
+     "tags": [
+      "Turkey",
+      "Russia",
+      "US",
+      "defence"
+     ],
+     "detail": [
+      "The United States removed Turkey from the F-35 programme in 2019 over the purchase and imposed sanctions in 2020. US officials feared the Russian system could collect data on the stealth jet (AP via ABC News, 30 December 2026).",
+      "The destination has not been disclosed. President Erdogan had spoken of talks with Indonesia, and Jakarta has denied any plan to take the systems (AP; Euronews).",
+      "Kremlin spokesman Dmitry Peskov said Russian and Turkish officials had discussed the shipment, and that any transfer to a third country needs Russia's consent (AP).",
+      "The State Department and Pentagon must confirm Turkey no longer has the systems. Any change to sanctions also involves the US Congress, which returns on 3 January with Democrats in control (AP; Euronews)."
+     ],
+     "sources": [
+      {
+       "name": "AP via ABC News",
+       "url": "https://abcnews.com/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+      }
+     ]
+    },
+    {
+     "id": "erzurum-tour-bus-crash-23-killed",
+     "title": "Tour bus plunges off an icy road in eastern Turkey, killing at least 23 people",
+     "summary": "The bus was travelling from Diyarbakir to Tbilisi in Georgia when it left the Erzurum-Tortum highway early on 31 December 2026. Turkey's interior minister said 25 other people were injured.",
+     "score": 60,
+     "heat": "Newscord compares 47 outlets; Al Jazeera, Daily Sabah, TRT World, Korea Times",
+     "tags": [
+      "Turkey",
+      "accident"
+     ],
+     "detail": [
+      "The crash happened at about 2:30am on Thursday in Tortum district of Erzurum province. The bus carried 48 people: 45 passengers and three company employees. Interior Minister Mustafa Ciftci gave the toll of 23 dead and 25 injured, while some outlets report 26 injured.",
+      "The provincial governor said 20 people died at the scene and three in hospital, and that the bus was not being driven in line with the road and weather conditions. That is a preliminary account, and prosecutors in Tortum have opened an investigation."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25"
+      },
+      {
+       "name": "Daily Sabah",
+       "url": "https://www.dailysabah.com/turkiye/bus-crash-in-eastern-turkiye-kills-23-injures-25/news"
+      },
+      {
+       "name": "TRT World",
+       "url": "https://www.trtworld.com/article/079811a68a38"
+      },
+      {
+       "name": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/world/20261231/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports"
+      }
+     ]
+    },
+    {
+     "id": "congo-ebola-7184-deaths-30-december",
+     "title": "Congo's Ebola count rises to 14,195 confirmed cases and 7,184 deaths",
+     "summary": "The latest bulletin from Congo's public health institute, reported on 30 December 2026, added 55 confirmed infections and 43 deaths in a day. There is no approved vaccine or treatment for the Bundibugyo strain behind the outbreak.",
+     "score": 58,
+     "heat": "Demócrata on 30 December; UN News carries the same death figure in search results",
+     "tags": [
+      "Congo",
+      "Ebola",
+      "health"
+     ],
+     "detail": [
+      "The National Institute of Public Health puts the case fatality rate at 50.6%. About 960 people are in hospital or isolation and more than 3,980 have recovered (Demócrata, 30 December 2026).",
+      "The outbreak was declared in mid-May 2026 and has reached eight provinces. Violence in the east displaces people and limits access for health teams, who have also been attacked (Demócrata)."
+     ],
+     "sources": [
+      {
+       "name": "Demócrata",
+       "url": "https://www.democrata.es/en/international/democratic-republic-of-the-congo-records-nearly-14-200-cases-of-ebola-and-7-200-deaths/"
+      },
+      {
+       "name": "UN News (search result)",
+       "url": "https://news.un.org/en/story/2026/12/1169090"
+      }
+     ]
+    },
+    {
+     "id": "us-measles-9934-cases-23-deaths",
+     "title": "US measles cases reach 9,934 in 2026, with 23 deaths",
+     "summary": "Figures from the US Centers for Disease Control and Prevention (CDC) dated 28 December 2026 show 724 more cases than ten days earlier and more than four times the 2025 total of 2,289.",
+     "score": 58,
+     "heat": "CIDRAP, Fox News, Yahoo and RTTNews on 29 and 30 December",
+     "tags": [
+      "US",
+      "measles",
+      "health"
+     ],
+     "detail": [
+      "The CDC counted 23 measles-associated deaths, against three in 2025. About 97% of cases were in people who were unvaccinated or of unknown vaccination status (CIDRAP, 29 December 2026).",
+      "Wisconsin has the most cases with 3,001, followed by Pennsylvania with 2,040 and Ohio with 631 (CIDRAP).",
+      "The United States has lost its measles elimination status, held since 2000. CDC Director Erica Schwartz said winning it back could take three to seven years (CIDRAP)."
+     ],
+     "sources": [
+      {
+       "name": "CIDRAP",
+       "url": "https://www.cidrap.umn.edu/measles/us-measles-total-nears-10000-cases"
+      },
+      {
+       "name": "CDC measles data",
+       "url": "https://www.cdc.gov/measles/data-research/index.html"
+      }
+     ]
+    },
+    {
+     "id": "east-coast-noreaster-six-dead-california-next",
+     "title": "US East Coast storm death toll reaches at least six as California braces for heavy rain and snow",
+     "summary": "At least six people died in the East Coast storm, mostly from falling trees and road crashes, after outages peaked above 700,000 customers. Forecasters expect days of rain and snow in California from New Year's Eve.",
+     "score": 52,
+     "heat": "NBC News, NewsOne and Boston 25 coverage on 29 to 31 December",
+     "tags": [
+      "US",
+      "weather",
+      "disaster"
+     ],
+     "detail": [
+      "Deaths were reported in Virginia, West Virginia and New York. Outages peaked at more than 733,000 customers on Monday night, 28 December, and nearly 100,000 in Virginia were still without power on Wednesday morning, 30 December (PowerOutage.us figures as reported in search results; NewsOne).",
+      "In the west, the Sierra Nevada was under a blizzard warning with up to 10 feet of snow possible, and Southern California faces flooding that could affect the Rose Bowl parade (NewsOne, citing The Washington Post)."
+     ],
+     "sources": [
+      {
+       "name": "NewsOne",
+       "url": "https://newsone.com/6879110/6-dead-storms-snowfall-east-coast/"
+      },
+      {
+       "name": "NBC News (search result)",
+       "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737"
+      }
+     ]
+    },
+    {
+     "id": "mongolia-enthrones-10th-bogd-china-objects",
+     "title": "Mongolia enthrones an 11-year-old boy as its Buddhist spiritual leader with the Dalai Lama's backing, and China objects",
+     "summary": "The boy was enthroned in Ulaanbaatar on 29 December 2026 as the 10th Jebtsundamba Khutuktu. China's foreign ministry urged Mongolians to oppose outside interference, especially by the Dalai Lama's circle.",
+     "score": 46,
+     "heat": "AP copy carried by NBC News, PBS, Washington Times and others; RTE",
+     "tags": [
+      "Mongolia",
+      "China",
+      "Tibet",
+      "religion"
+     ],
+     "detail": [
+      "The ceremony at Gandantegchenling Monastery was broadcast live. No Mongolian government official attended, apparently to avoid angering China (NBC News, 30 December 2026).",
+      "Chinese foreign ministry spokesperson Mao Ning urged Mongolians to value China's position and resolutely oppose interference. Beijing treats the Dalai Lama as a separatist and shut its border with Mongolia after his 2016 visit, when the choice of the boy was announced (NBC News).",
+      "The boy was born in the United States and has a twin brother. The family and Buddhist leaders have not said which twin holds the title (NBC News)."
+     ],
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/world/asia/mongolia-enthrones-11-year-old-boy-new-spiritual-leader-china-rcna617025"
+      }
+     ],
+     "about": "The Jebtsundamba Khutuktu, or Bogd Gegeen, is the leading figure of Tibetan Buddhism in Mongolia."
+    },
+    {
+     "id": "brazil-bolsonaro-sentence-cut-rejected",
+     "title": "Brazil Supreme Court justice refuses to cut former President Jair Bolsonaro's 27-year coup sentence",
+     "summary": "Justice Alexandre de Moraes rejected Bolsonaro's request to reduce the term to 22 years under a new sentencing law, ruling that the former president does not meet its conditions.",
+     "score": 40,
+     "heat": "Al Jazeera on 31 December; one outlet opened",
+     "tags": [
+      "Brazil",
+      "courts",
+      "politics"
+     ],
+     "detail": [
+      "Bolsonaro was convicted in September 2025 of plotting to stay in power after losing the 2022 election, and has been under house arrest since March for health reasons. He denies wrongdoing (Al Jazeera, 31 December 2026).",
+      "The Dosimetry Law has shortened sentences for about a third of the roughly 1,500 people convicted over the 8 January 2023 riot. Moraes ruled that Bolsonaro does not qualify, partly because he led the coup attempt (Al Jazeera)."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+      }
+     ],
+     "unverified": true
+    }
+   ]
+  },
+  {
+   "id": "krieg",
+   "title": "Krieg",
+   "stories": [
+    {
+     "id": "cuba-says-no-negotiation-diaz-canel-will-not-kneel",
+     "title": "Cuba denies it is negotiating with the US and its president says it will not kneel after the Havana strikes",
+     "summary": "On 30 December 2026 Cuba's Deputy Foreign Minister Carlos Fernández de Cossío said there is no negotiation or structured dialogue with Washington, though communication continues. President Miguel Díaz-Canel said Cuba will not surrender, two days after the US strikes of 28 December.",
+     "score": 91,
+     "heat": "Ground News: 719 sources on the US strikes, 254 on Trump's 'direct threat' remarks; CBS News, ABC (Australia), Radio Habana Cuba; rolling live blogs",
+     "tags": [
+      "Cuba",
+      "US",
+      "diplomacy"
+     ],
+     "detail": [
+      "Fernández de Cossío said \"Currently, there is no negotiation process or structured dialogue between Cuba and the United States\", and that Cuba is willing to resolve differences through dialogue (Radio Habana Cuba, a Cuban state outlet; CBS News). This pushes back on US President Donald Trump's account of \"extremely good talks\" led by Secretary of State Marco Rubio.",
+      "In a Radio Rebelde interview, Díaz-Canel said Cuba is \"not prepared to be branded cowards, much less to surrender and kneel before the empire\". He denied that Cuba's weapons posed any threat and said some of the sites hit were appliance assembly plants (ABC).",
+      "CBS News reports that Rubio spoke by phone on 28 December with Raúl Castro's grandson. Pope Leo XIV called for sincere and constructive dialogue between the two countries.",
+      "Trump has not publicly set out his demands but has warned of further strikes (ABC). Rubio says Washington wants democratic elections in Cuba.",
+      "White House border official Tom Homan said Cubans who enter the US illegally would be put on deportation flights to Africa, after Havana said it would not accept US deportees (CBS News)."
+     ],
+     "sources": [
+      {
+       "name": "ABC (Australia)",
+       "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+      },
+      {
+       "name": "Radio Habana Cuba",
+       "url": "https://www.radiohc.cu/en/deputy-foreign-minister-fernandez-de-cossio-no-negotiation-or-structured-dialogue-between-cuba-and-the-u-s/"
+      }
+     ]
+    },
+    {
+     "id": "iran-trump-weighs-new-strikes-31-dec",
+     "title": "Trump weighs returning to major attacks on Iran, and Tehran says it is more ready for war than ever",
+     "summary": "Axios and The New York Times reported that US President Donald Trump met his national security team at Mar-a-Lago to consider new strikes on Iran. No decision had been announced on 31 December 2026, and oil prices jumped on the reports.",
+     "score": 88,
+     "heat": "Al Jazeera, Gulf News, Khaleej Times live blogs; Axios and NYT as origin",
+     "tags": [
+      "Iran",
+      "US",
+      "oil"
+     ],
+     "detail": [
+      "Gulf News, citing Axios and the NYT, reports that Washington is frustrated by the attacks on shipping and by Tehran's failure to respond to diplomatic proposals.",
+      "Iranian Foreign Minister Abbas Araghchi said Iran is \"ready for war; more ready than ever\" and would not be forced to surrender by threats (Al Jazeera).",
+      "Brent crude rose more than 3 percent to above $87 a barrel early on Thursday after falling about 3 percent on Wednesday (AFP report carried by 3News). FX Leaders put US crude up almost 4 percent at about $79.50, and said both benchmarks are heading for their biggest yearly gains since 2021.",
+      "The Washington Post, citing classified US intelligence, reports that Iran keeps more than 70 percent of its prewar missile stockpiles and mobile launchers (as summarised by Gulf News)."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera live blog",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256"
+      },
+      {
+       "name": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026"
+      },
+      {
+       "name": "3News (AFP report)",
+       "url": "https://3news.com/news/world/riyadh-explosion-al-majdoul-tower-houthi-missile"
+      },
+      {
+       "name": "FX Leaders",
+       "url": "https://fxleaders.com/news/2026/12/31/oil-price-forecast-wti-us-iran-strikes"
+      }
+     ]
+    },
+    {
+     "id": "cuba-cia-assessment-drones-could-not-reach-us",
+     "title": "CIA assessed that Cuban-made drones could not reach the US mainland, officials tell US media, undercutting Trump's case for the strikes",
+     "summary": "CNN and CBS News reported on 30 December 2026, citing unnamed officials, that the CIA judged Cuban-built drones unable to reach the continental United States. US President Donald Trump had justified the 28 December strikes on Havana by citing a drone and missile threat.",
+     "score": 87,
+     "heat": "CNN (via Jerusalem Post), CBS News, and wide pickup in search results",
+     "tags": [
+      "Cuba",
+      "US",
+      "intelligence"
+     ],
+     "detail": [
+      "Three sources familiar with the intelligence told CNN that the assessment found Cuba's homemade drones could not reach the mainland US and appeared meant for defence against a possible invasion (Jerusalem Post, citing CNN). Two US officials told CBS News the same about range.",
+      "The sources also described limited outside help: China's contribution appeared to be mostly off-the-shelf parts, and Russia and China were reluctant to send the necessary technology (Jerusalem Post).",
+      "Asked about the source of the weapons, Trump said on 29 December that the US was looking into it and that they \"could have been Iran\" (Jerusalem Post). Defense Secretary Pete Hegseth has said the strike destroyed attack drones that threatened the US.",
+      "Trump's war powers letter to Congress, sent on 29 December, says the Havana naval shipyard was hit because of threats from Cuba's unmanned weapons systems, and confirms no US ground forces took part (NBC News)."
+     ],
+     "sources": [
+      {
+       "name": "Jerusalem Post",
+       "url": "https://www.jpost.com/international/article-919886"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+      },
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-new-year-truce-in-effect-second-swap",
+     "title": "Russia-Ukraine New Year ceasefire takes effect and a second prisoner exchange gets under way",
+     "summary": "The 48-hour truce began at 21:01 GMT on 30 December 2026. On 31 December Ukrainian prisoner transport planes landed in Belarus for a second exchange expected to free 350 people from each side, after 350 each the day before.",
+     "score": 80,
+     "heat": "Al Jazeera, Kyiv Independent, Interfax-Ukraine, Meduza",
+     "tags": [
+      "Ukraine",
+      "Russia",
+      "ceasefire",
+      "prisoners"
+     ],
+     "detail": [
+      "US European Command said the ceasefire was in effect and is monitoring it with representatives of Ukrainian and Russian military intelligence (Kyiv Independent). A third truce is planned for 5 to 7 January.",
+      "As of 10am Moscow time on 31 December, Russia's Defence Ministry had reported no confirmed Ukrainian violations (news.ru), although Russian regional officials reported attacks without clear times. No Ukrainian violation count for this truce was found.",
+      "For comparison, during the Christmas truce Ukraine's military recorded 7,383 Russian violations and Russia's Defence Ministry alleged 5,924 by Ukraine (Al Jazeera).",
+      "US President Donald Trump spoke by phone with Russian President Vladimir Putin on 30 December. Kremlin aide Yuri Ushakov said US envoys Steve Witkoff and Jared Kushner are working toward new talks in Abu Dhabi as early as January.",
+      "The 223 miners trapped underground in Kryvyi Rih by a blackout from Russian strikes were all rescued (Al Jazeera)."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
+      },
+      {
+       "name": "Interfax-Ukraine",
+       "url": "https://en.interfax.com.ua/news/general/1260322.html"
+      },
+      {
+       "name": "news.ru",
+       "url": "https://news.ru/russia/novogodnee-peremirie-rossii-i-ukrainy-31-dekabrya-gde-byli-ataki-vsu-zhertvy"
+      }
+     ]
+    },
+    {
+     "id": "iran-claims-13-ships-hit-mines-hormuz",
+     "title": "Iran says 13 ships struck mines near the Strait of Hormuz in two nights, a claim not independently confirmed",
+     "summary": "Iran's army said on 31 December 2026 that 13 ships hit naval mines east of the Strait of Hormuz, seven of them overnight into Thursday. Experts cited by AFP believe Iran is attacking vessels with drones and missiles instead, and the US military has rejected earlier Iranian mine claims.",
+     "score": 79,
+     "heat": "AFP (via Arab News), Khaleej Times, Gulf News",
+     "tags": [
+      "Iran",
+      "Hormuz",
+      "shipping"
+     ],
+     "detail": [
+      "The army said the ships had entered a zone Iran declares prohibited without coordinating with its forces, and caught fire between 11pm Wednesday and 2am Thursday local time (AFP, carried by Arab News).",
+      "No US response to this specific claim was found. US Central Command said earlier in December that no ship had ever hit a mine in the internationally recognised traffic lanes.",
+      "Separately, Martin Kelly of Orbital Risk Intelligence counts 49 ships struck by Iran in December, against 35 in November and 33 in October; Gulf News says these figures are not independently verified. The group United Against Nuclear Iran says at least 53 tankers with Iranian oil are stranded by the US blockade."
+     ],
+     "sources": [
+      {
+       "name": "Arab News (AFP)",
+       "url": "https://arabnews.com/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz-3018371"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256"
+      }
+     ],
+     "unverified": true
+    },
+    {
+     "id": "riyadh-blast-after-houthi-majdoul-tower-threat",
+     "title": "Blast heard in Riyadh after Yemen's Houthis told people to leave a 54-storey tower",
+     "summary": "The Houthis named Al Majdoul Tower in Riyadh a target overnight into 31 December 2026, and an explosion was heard soon after. The Saudi-led coalition said it destroyed a ballistic missile fired toward the city, and no major damage to the tower was seen.",
+     "score": 78,
+     "heat": "AFP via Gulf News, 3News and Middle East Eye",
+     "tags": [
+      "Saudi Arabia",
+      "Yemen",
+      "Houthis"
+     ],
+     "detail": [
+      "Residents near the tower received phone alerts about a \"hostile aerial threat\", and the all-clear came about 10 minutes later. An AFP journalist about 6 km away saw no smoke or major damage and said the tower was still lit.",
+      "On 30 December the Houthis claimed four attacks, on a Riyadh power station, the ports of Jeddah and Jazan, and Abha airport. The coalition said it shot down two cruise missiles and two drones, and that a projectile landed in Jazan region (3News).",
+      "On the other side of the war, the toll from the 28 or 29 December Saudi air strikes on Yemen's port of Mocha has risen: the Houthi-run health department now says 35 killed and 12 wounded (Xinhua), while the Times of Israel reports a Houthi figure of 37. A Yemeni government official told Reuters the strikes targeted Houthi fighters, not civilians."
+     ],
+     "sources": [
+      {
+       "name": "3News (AFP report)",
+       "url": "https://3news.com/news/world/riyadh-explosion-al-majdoul-tower-houthi-missile"
+      },
+      {
+       "name": "Gulf News (AFP)",
+       "url": "https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111"
+      },
+      {
+       "name": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
+      },
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261230/f8e60dd2b5e24fcfa79aa50090633f8e/c.html"
+      },
+      {
+       "name": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+      }
+     ]
+    },
+    {
+     "id": "russia-lgov-strike-18-killed-governor-says",
+     "title": "Russian governor says a Ukrainian drone attack killed 18 people in the Kursk region town of Lgov",
+     "summary": "Kursk governor Alexander Khinshtein said 18 people were killed and 40 injured in Lgov on 30 December 2026, hours before the New Year ceasefire. Ukraine had not commented, and the figures are not independently verified.",
+     "score": 70,
+     "heat": "Kyiv Independent, Al Jazeera, Il Sole 24 Ore in search results",
+     "tags": [
+      "Russia",
+      "Ukraine",
+      "Kursk"
+     ],
+     "detail": [
+      "According to Khinshtein, a grocery store, a bus station and two police buildings were hit. He said the dead include a four-year-old girl and her mother, and several police officers found under rubble. His toll rose from 10 to 15 and then 18.",
+      "Russian Foreign Ministry spokesperson Maria Zakharova accused Kyiv of trying to undermine the ceasefire. Ukrainian monitoring channels reported, without verification, that a local official was killed and a Russian special forces commander seriously injured (Kyiv Independent)."
+     ],
+     "sources": [
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      }
+     ],
+     "unverified": true
+    },
+    {
+     "id": "cuba-americans-stranded-flights-30-dec",
+     "title": "Thousands of Americans are feared stranded in Cuba as US airlines hold back flights after the strikes",
+     "summary": "A private rescue group estimates that 5,000 to 12,000 US citizens may be stuck in Cuba following the 28 December 2026 US strikes. The State Department has given no count, and Cuba has cut diplomatic ties and ordered US diplomats to leave.",
+     "score": 68,
+     "heat": "CNN (via WESH), Yahoo News, CBS News",
+     "tags": [
+      "Cuba",
+      "US",
+      "travel"
+     ],
+     "detail": [
+      "The 5,000 to 12,000 estimate comes from the nonprofit Project DYNAMO. The State Department says it cannot reliably track how many citizens are in a country at a given time (CNN, carried by WESH).",
+      "American Airlines resumed flights over most Cuban airspace, but its Miami to Havana flights stay on hold until Saturday 2 January (CBS News). Yahoo News reports the three US airlines with nonstop Cuba service will not restart before the first week of January.",
+      "The US raised its Cuba travel advisory to level 3 of 4 on 29 December, and its embassy told citizens to shelter in place. The State Department said no deadline had been given for consular staff to leave (CNN, via WESH)."
+     ],
+     "sources": [
+      {
+       "name": "WESH (CNN report)",
+       "url": "https://www.wesh.com/article/americans-stranded-cuba-flights-canceled/74817407"
+      },
+      {
+       "name": "Yahoo News",
+       "url": "https://www.yahoo.com/news/us/articles/thousands-u-citizens-believed-stranded-162544933.html"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+      }
+     ]
+    },
+    {
+     "id": "gaza-bureij-strike-storm-deaths-22",
+     "title": "Israeli strike kills two in central Gaza as officials put storm and cold deaths at 22",
+     "summary": "An Israeli helicopter strike on a house in Bureij refugee camp killed two people and wounded nine on 30 December 2026, according to local medics. Gaza's Winter Emergency Committee says 22 people, including five children, have died since the storms began.",
+     "score": 58,
+     "heat": "Arab News; storm coverage compiled by Newscord",
+     "tags": [
+      "Gaza",
+      "Israel",
+      "humanitarian"
+     ],
+     "detail": [
+      "The Bureij strike came despite the ceasefire in place since October 2025 (Arab News). Gaza health authorities put the war's toll at 75,004 Palestinians killed and 176,817 wounded since 7 October 2023.",
+      "The Winter Emergency Committee estimates more than 230,000 families face flood risk and about 100,000 mobile homes are needed. The UN humanitarian office OCHA called for more supplies and unhindered access; shortages of pumps, fuel and machinery are limiting the response."
+     ],
+     "sources": [
+      {
+       "name": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/2-palestinians-killed-9-wounded-in-israeli-strike-on-gaza-refugee-camp-3018328"
+      },
+      {
+       "name": "Newscord",
+       "url": "https://newscord.org/article/gaza-storms-kill-22-including-five-children-al-najah-news-reports--Story_20261230_UNwarnsheavyrainworse4ebd724"
+      }
+     ]
+    },
+    {
+     "id": "lebanon-tripoli-bus-strike",
+     "title": "Israel strikes a bus near Tripoli that it says carried Hezbollah weapons, which Lebanon's army denies",
+     "summary": "An air strike hit a bus in northern Lebanon on 30 December 2026. Israel said it carried a Hezbollah weapons shipment; Hezbollah denied this and the Lebanese army said a preliminary inspection found no weapons.",
+     "score": 55,
+     "heat": "The Standard, Times of Israel live blog",
+     "tags": [
+      "Lebanon",
+      "Israel",
+      "Hezbollah"
+     ],
+     "detail": [
+      "The strike was in the Beddawi area near Tripoli, on a road not hit since March. A Lebanese security source said a first strike missed and a second hit after the passengers had got off (The Standard). No casualties were reported.",
+      "Two Syrian nationals who fled the bus were detained, and the driver and an assistant are in custody. The strike follows Israel's killing of Hezbollah's military chief near Beirut on 27 December."
+     ],
+     "sources": [
+      {
+       "name": "The Standard",
+       "url": "https://www.standardmedia.co.ke/world/article/2001565147/israel-says-strike-in-lebanon-hit-hezbollah-weapons-group-denies-claim"
+      },
+      {
+       "name": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+      }
+     ]
+    },
+    {
+     "id": "cuba-dissidents-detained-after-strikes",
+     "title": "Cuba detains opposition figures after the US strikes, rights groups say",
+     "summary": "Rights group Justicia 11J said at least seven activists and religious figures in Cuba had been detained by the evening of 29 December 2026, including opposition leader Manuel Cuesta Morúa.",
+     "score": 52,
+     "heat": "AP (via KSAT and other stations), ABC (Australia), Al Hurra in search results",
+     "tags": [
+      "Cuba",
+      "human rights"
+     ],
+     "detail": [
+      "AP reports that Cuesta Morúa was taken from his home by four military officials, according to video posted by his family, and had not been seen since. Six other people were held temporarily, per Justicia 11J, and journalist Yoani Sánchez said police sealed off her house for a day.",
+      "Justicia 11J director Camila Rodríguez said detainees were told the country is in a \"wartime situation\". Cuba denies holding political prisoners, and Amnesty International has called for the detainees' release (ABC)."
+     ],
+     "sources": [
+      {
+       "name": "KSAT (AP report)",
+       "url": "https://www.ksat.com/news/world/2026/12/30/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike/"
+      },
+      {
+       "name": "ABC (Australia)",
+       "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+      }
+     ]
+    },
+    {
+     "id": "sudan-rsf-drones-gedaref-sennar",
+     "title": "Suspected RSF drones hit eastern and southern Sudan a week after the paramilitaries took a border crossing",
+     "summary": "Residents reported drone attacks on 30 December 2026 on the eastern city of Gedaref, including its army garrison, and near Singa in Sennar state. No independent account of damage or casualties was available.",
+     "score": 44,
+     "heat": "The National; Sudan Tribune in search results",
+     "tags": [
+      "Sudan",
+      "RSF",
+      "Ethiopia"
+     ],
+     "detail": [
+      "The National reports explosions and anti-aircraft fire shortly after sunrise, with drones reportedly targeting the garrison and an airstrip. Neither the army nor the Rapid Support Forces (RSF) commented.",
+      "The attacks came less than a week after the RSF captured Al Qalabat, a crossing into Ethiopia. Sudan's government accuses Ethiopia of backing the RSF, which Ethiopia denies. The National puts the war's estimated toll since April 2023 at about 200,000 dead and 14 million displaced."
+     ],
+     "sources": [
+      {
+       "name": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/30/rsf-steps-up-offensive-with-drone-attacks-in-eastern-and-southern-sudan/"
+      }
+     ]
+    },
+    {
+     "id": "us-drops-rwanda-from-agoa-m23-pressure",
+     "title": "US drops Rwanda from its Africa trade preference programme amid pressure over M23 rebels in Congo",
+     "summary": "A proclamation by US President Donald Trump ends Rwanda's and South Africa's duty-free trade eligibility under AGOA from 1 January 2027. AFP links the pressure on Rwanda to its alleged support for the M23 rebels, though the official notice does not clearly name that reason.",
+     "score": 42,
+     "heat": "AFP (via Citizen Digital), several African outlets in search results",
+     "tags": [
+      "Rwanda",
+      "DR Congo",
+      "M23",
+      "US"
+     ],
+     "detail": [
+      "The administration had told Congress of the plan in early November, when US Trade Representative Jamieson Greer cited practices inconsistent with the programme's rules (Citizen Digital, AFP). South Africa's removal is a separate dispute.",
+      "Washington has increased economic pressure on Rwanda over its alleged backing of M23 in eastern Democratic Republic of Congo, which Rwanda denies."
+     ],
+     "sources": [
+      {
+       "name": "Citizen Digital (AFP)",
+       "url": "https://citizen.digital/article/trump-removes-south-africa-rwanda-from-africa-trade-deal-n396363"
+      }
+     ],
+     "about": "AGOA is a US law giving eligible sub-Saharan African countries duty-free access to the US market. M23 is a rebel group holding parts of eastern Congo."
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "gurez-avalanche-gg-sheikh-village-december-31",
+     "title": "Avalanche buries a village in Kashmir's Gurez valley, and the Chief Minister fears about 60 people are dead",
+     "summary": "The slide hit GG Sheikh village in Bandipora district. Officials on 31 December 2026 reported 28 bodies recovered and dozens of people missing, and the final toll is not known.",
+     "score": 89,
+     "heat": "Ground News 14 sources; PTI, Greater Kashmir, Kashmir Observer, Rising Kashmir; breaking on 31 December",
+     "tags": [
+      "Kashmir",
+      "avalanche",
+      "disaster",
+      "weather"
+     ],
+     "detail": [
+      "An avalanche buried houses in GG Sheikh village, in the Tulail area of the Gurez valley near the Line of Control (Kashmir Observer, Free Press Journal). Rescue teams from the National Disaster Response Force were being mobilised (Rising Kashmir).",
+      "Officials cited by Kashmir Observer said at least 28 people were dead and 63 missing. Rising Kashmir reported 28 bodies recovered, 15 injured and about 40 missing. Free Press Journal gave the Press Trust of India's figures of 28 dead and 63 missing and said it could not verify them.",
+      "Chief Minister Omar Abdullah said the exact toll was not yet established, with early signs pointing to about 60 deaths (Kashmir Observer, Rising Kashmir); Free Press Journal quoted him as saying it is likely to exceed 60.",
+      "Local MLA Nazir Ahmad Khan said the avalanche is believed to have struck on Sunday 27 December, with word emerging only on Wednesday evening (Kashmir Observer). Fresh snow is hampering the rescue, and Chinook helicopters could not approach closely for fear their downdraft would set off more slides (Rising Kashmir).",
+      "Before this, snow had already killed at least 28 people across Kashmir, Ladakh and Himachal Pradesh from 26 to 29 December (Hindustan Times figure, via 3News). Five forestry workers were still missing in Himachal's Chamba district after a 29 December avalanche (The Tribune)."
+     ],
+     "sources": [
+      {
+       "name": "Kashmir Observer",
+       "url": "https://kashmirobserver.net/2026/12/31/avalanche-wipes-out-gurez-village-63-missing/"
+      },
+      {
+       "name": "Rising Kashmir",
+       "url": "https://risingkashmir.com/breaking/gurezavalancebodiesrecovered-12969312"
+      },
+      {
+       "name": "Free Press Journal",
+       "url": "https://www.freepressjournal.in/india/massive-avalanche-strikes-jks-gurez-heaviest-snowfall-in-valley-in-decades-kills-25-within-days"
+      },
+      {
+       "name": "The Business Standard (PTI/Reuters)",
+       "url": "https://www.tbsnews.net/world/south-asia/dozens-feared-buried-under-avalanche-indian-kashmir-official-1648011"
+      },
+      {
+       "name": "3News",
+       "url": "https://3news.com/news/world/himalayas-snow-avalanches-28-dead-driver-alive"
+      },
+      {
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/himachal/chamba-avalanche-no-trace-of-five-missing-labourers-ndrf-joins-search/"
+      },
+      {
+       "name": "Greater Kashmir",
+       "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-28-bodies-recovered-around-60-feared-dead-40-still-missing-12969278"
+      }
+     ]
+    },
+    {
+     "id": "delimitation-commission-sharma-december-30",
+     "title": "Centre sets up the Delimitation Commission to redraw Lok Sabha and Assembly seats, and the Opposition calls it rigged",
+     "summary": "A notification dated 30 December 2026 names retired Supreme Court judge Satish Chandra Sharma to head the two-year panel, with Chief Election Commissioner Gyanesh Kumar as a member. Congress leader Rahul Gandhi called the exercise a \"fraud\".",
+     "score": 88,
+     "heat": "LiveLaw, The Quint, Onmanorama, The Federal, ANI, The Statesman; dominant political story of 31 December",
+     "tags": [
+      "delimitation",
+      "Parliament",
+      "elections",
+      "women's reservation"
+     ],
+     "detail": [
+      "The Law Ministry constituted the commission under the Delimitation Act, 2026, in a notification dated 30 December (LiveLaw). Its members include Kumar and, ex officio, the State Election Commissioners. It has two years (LiveLaw, The Quint). Each state also gets five Lok Sabha MPs and five MLAs as associate members without a vote (Onmanorama, The Quint).",
+      "The law raises the Lok Sabha's maximum strength from 543 to 850 and the cap on state Assembly seats from 500 to 650. Seat shares between states stay based on 1971 population figures, while boundaries inside each state are redrawn using the 2011 Census. The new seats are meant to carry one-third reservation for women from the 2029 elections (Onmanorama, The Quint).",
+      "Rahul Gandhi, the Leader of the Opposition in the Lok Sabha, alleged that Prime Minister Narendra Modi and Home Minister Amit Shah already have the panel's report ready and that Kumar would deliver a BJP win. Congress president Mallikarjun Kharge objected to Kumar's inclusion (The Federal). These are allegations.",
+      "The objection to Sharma, who retired on 29 November, rests on a LiveLaw report that his son was a standing counsel for the Election Commission while Sharma heard a case on how Election Commissioners are appointed. A Constitution Bench rejected a plea to recall his reference order in that case (LiveLaw).",
+      "Shashi Tharoor and Jairam Ramesh of Congress said two years is too short, noting that the previous exercise took about six. Samajwadi Party chief Akhilesh Yadav questioned the lack of backward-class and minority members (The Federal). The BJP defended the panel (The Statesman headline). A Supreme Court challenge to the new law is due to be heard in early January 2027 (The Quint)."
+     ],
+     "sources": [
+      {
+       "name": "LiveLaw",
+       "url": "https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443"
+      },
+      {
+       "name": "The Quint",
+       "url": "https://www.thequint.com/news/breaking-news/delimitation-commission-formed-justice-sharma-gyanesh-kumar"
+      },
+      {
+       "name": "Onmanorama",
+       "url": "https://onmanorama.com/news/india/2026/12/31/delimitation-commission-constituted-for-lok-sabha-satish-chandra-gyanesh-kumar.html"
+      },
+      {
+       "name": "The Federal",
+       "url": "https://thefederal.com/category/news/delimitation-row-rahul-targets-modi-shah-kharge-calls-exercise-a-weapon-268033"
+      },
+      {
+       "name": "The Statesman",
+       "url": "https://www.thestatesman.com/india/delimitation-commission-row-rahul-gandhi-kharge-question-panel-bjp-defends-exercise-1503680705.html"
+      }
+     ],
+     "about": "Delimitation is the redrawing of constituency boundaries and the number of seats."
+    },
+    {
+     "id": "bangladesh-sweep-532-arrests-after-hasina-return",
+     "title": "Bangladesh arrests 532 in an army-backed sweep after former Prime Minister Sheikh Hasina's failed return from India",
+     "summary": "The operation covered Gopalganj, Hasina's home district, and other southern areas on 30 December 2026. At least 17 people were killed in clashes on 28 December, according to Al Jazeera.",
+     "score": 76,
+     "heat": "Ground News 39 sources on the crackdown, 41% right; wider Hasina story 118 sources",
+     "tags": [
+      "Bangladesh",
+      "Sheikh Hasina",
+      "neighbourhood"
+     ],
+     "detail": [
+      "Police, army, border guards and intelligence agencies began a nationwide operation that Home Minister Salahuddin Ahmed said is meant to eliminate \"terrorism\"; he did not name a group (Al Jazeera). On 30 December, 532 people, including Awami League leaders and activists, were arrested in joint operations (ANI via The Tribune).",
+      "Al Jazeera reported at least 17 dead and nearly 200 injured in clashes on 28 December, at least nine of them near a bridge linking Gopalganj and Narail where security forces blocked Hasina supporters heading for the border.",
+      "Former cricket captain Mashrafe Bin Mortaza, a former Awami League MP, and his father were arrested and remanded for six days over an alleged bomb attack on police (Al Jazeera).",
+      "The Awami League, which is banned, has alleged shootings, arrests and torture by security forces and warned of a human rights catastrophe (ANI, from a search extract). For India, the stakes are Hasina's continued stay and Dhaka's extradition request, which New Delhi says needs careful judicial process (Al Jazeera)."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
+      },
+      {
+       "name": "The Tribune (ANI)",
+       "url": "https://www.tribuneindia.com/news/world/bangladesh-army-backed-joint-operations-launched-in-hasinas-home-district-gopalganj"
+      },
+      {
+       "name": "ANI",
+       "url": "https://www.aninews.in/news/world/asia/awami-league-warns-of-human-rights-catastrophe-in-bangladesh-urges-global-action-against-state-repression20261231105758/"
+      }
+     ]
+    },
+    {
+     "id": "karnataka-maharashtra-drought-relief-10339-crore",
+     "title": "Centre clears Rs 10,339 crore in drought relief for Maharashtra and Karnataka, and Karnataka calls its share grossly inadequate",
+     "summary": "Maharashtra gets Rs 7,112 crore and Karnataka Rs 3,227 crore from the national disaster fund, far below what each state sought. Karnataka says the usable new money is only about Rs 2,762 crore.",
+     "score": 67,
+     "heat": "Business Today, Deccan Herald, Vartha Bharati, Deccan Chronicle; also BJP and opposition reactions",
+     "tags": [
+      "drought",
+      "Karnataka",
+      "Maharashtra",
+      "federalism"
+     ],
+     "detail": [
+      "Maharashtra had asked the National Disaster Response Fund for Rs 30,221 crore and Karnataka for Rs 22,400 crore. The drought covers 304 taluks in 33 Maharashtra districts and 226 taluks in 31 Karnataka districts (Business Today).",
+      "Karnataka Deputy Chief Minister G Parameshwara said the Centre approved Rs 3,957.83 crore but deducted Rs 1,195.55 crore already in the state's disaster fund, leaving Rs 2,762 crore, about 12% of the request (Vartha Bharati). Outlets variously report Rs 2,762 crore, Rs 3,227 crore and Rs 3,958 crore. State BJP leaders and Union Minister H D Kumaraswamy thanked the Prime Minister.",
+      "Rabi crop sowing was 7.64% lower than a year earlier as of 25 December, and rainfall from 1 October to 27 December was about 25% below normal (Business Today)."
+     ],
+     "sources": [
+      {
+       "name": "Business Today",
+       "url": "https://www.businesstoday.in/india/story/centre-clears-rs-10339-crore-drought-relief-for-maharashtra-karnataka-576520-2026-12-31"
+      },
+      {
+       "name": "Vartha Bharati",
+       "url": "https://english.varthabharati.in/karnataka/dy-cm-parameshwara-terms-centres-drought-relief-to-karnataka-inadequate-bjp-jds-welcome-assistance-2302950"
+      },
+      {
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/india/karnataka/karnataka-govt-slams-centre-over-paltry-drought-aid-mulling-supreme-court-move-or-inadequate-relief-4272799"
+      }
+     ]
+    },
+    {
+     "id": "yes-bank-smbc-control-deal-shares-fall",
+     "title": "Japan's SMBC agrees a Rs 69,928 crore plan to take control of Yes Bank, and the shares fall",
+     "summary": "Yes Bank's board approved the deal on 30 December 2026. The stock was down 5% at 11 am on 31 December, with some reports showing a steeper fall.",
+     "score": 66,
+     "heat": "Ground News 11 sources, 0% left (Blindspot); Business Standard, Millennium Post, Angel One",
+     "tags": [
+      "banking",
+      "markets",
+      "foreign investment",
+      "Japan"
+     ],
+     "detail": [
+      "Sumitomo Mitsui Banking Corporation (SMBC), which holds 24.9%, would put in up to Rs 53,180 crore of fresh equity, fold four of its Indian branches into Yes Bank and make an open offer for up to 26% at Rs 22.10 a share. Its stake would reach about 62% and it would become the promoter (Millennium Post, Angel One).",
+      "The companies call it the largest primary equity investment in an Indian financial institution. The deal needs approval from the Reserve Bank of India, the Competition Commission and others (Millennium Post, Angel One).",
+      "Shares traded at Rs 20.91, down 5.04%, at 11:01 am (Angel One); Business Standard's headline put the fall at more than 9%. A legal risk remains: courts have quashed the 2020 write-off of Rs 8,415 crore of AT-1 bonds, and the bank has sought a review (Millennium Post)."
+     ],
+     "sources": [
+      {
+       "name": "Millennium Post",
+       "url": "https://www.millenniumpost.in/business/japans-smbc-set-to-take-control-of-yes-bank-in-rs-69928-crore-deal-688980"
+      },
+      {
+       "name": "Angel One",
+       "url": "https://angelone.in/news/stocks/yes-bank-share-price-falls-over-5-after-smbc-deal-proposal"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/markets/news/yes-bank-shares-fall-over-9-after-smbc-deal-nomura-retains-neutral-rating-126123100161_1.html"
+      }
+     ]
+    },
+    {
+     "id": "sp-offers-congress-44-seats-up-2027",
+     "title": "Samajwadi Party offers Congress 44 of Uttar Pradesh's 403 seats for the 2027 election, and Congress leaders scoff",
+     "summary": "Reports citing sources say SP chief Akhilesh Yadav gave Congress leader Priyanka Gandhi Vadra the list on 30 December 2026. Congress is reported to want at least 73.",
+     "score": 64,
+     "heat": "Business Upturn, DNA, Odisha Bytes, ZoomNews; widely reported from sources",
+     "tags": [
+      "Uttar Pradesh",
+      "elections",
+      "INDIA bloc"
+     ],
+     "detail": [
+      "The offer was made in New Delhi, according to sources. In eight of the 44 seats, including Rae Bareli and Gorakhpur Sadar, SP-chosen candidates would stand on the Congress symbol (Business Upturn).",
+      "Unnamed Congress leaders called the offer \"a joke\". Reports put the party's demand at 73 or 74 seats, and 26 of the 44 offered gave Congress under 2% of the vote in 2022 (Business Upturn, citing ABP and Bansal News). Reports disagree on whether Amethi and Rae Bareli seats are on the list. No deal is announced."
+     ],
+     "sources": [
+      {
+       "name": "Business Upturn",
+       "url": "https://businessupturn.com/nation/sp-offers-congress-44-seats-for-2027-up-polls-with-eight-fought-on-hand-symbol-by-sp-candidates-congress-calls-it-a-joke/"
+      },
+      {
+       "name": "DNA",
+       "url": "https://www.dnaindia.com/india/report-up-election-2027-sp-puts-44-seat-offer-on-table-for-congress-to-seal-pre-poll-alliance-sources-3226212"
+      }
+     ]
+    },
+    {
+     "id": "cm-kamal-50-lakh-more-women-december-31",
+     "title": "Uttar Pradesh is due to pay Rs 10,000 each to 50 lakh more women on 31 December, months before the state election",
+     "summary": "Defence Minister Rajnath Singh and Chief Minister Yogi Adityanath were due at the Sitapur event under the CM Kamal scheme. Akhilesh Yadav of the Samajwadi Party calls the scheme a debt trap.",
+     "score": 63,
+     "heat": "Daily Jagran, The Hawk/IANS, Newstrack, The Hans India",
+     "tags": [
+      "Uttar Pradesh",
+      "cash transfer",
+      "women",
+      "elections"
+     ],
+     "detail": [
+      "The transfer adds 50 lakh beneficiaries to the roughly 1 crore women paid on 22 December, when Prime Minister Narendra Modi released the first instalment (Daily Jagran). It comes to about Rs 5,000 crore.",
+      "A second Rs 10,000 depends on choosing a business activity, training and district approval; no official date has been announced (Daily Jagran).",
+      "Akhilesh Yadav has argued that the money is a way to push women into loans that will be recovered later (ThePrint). The state government says it is a grant."
+     ],
+     "sources": [
+      {
+       "name": "Daily Jagran",
+       "url": "https://www.thedailyjagran.com/business/news/cm-kamal-yojana-payment-status-50-lakh-more-women-to-receive-rs-10000-today-know-how-to-check-application-status-10342009"
+      },
+      {
+       "name": "The Hawk",
+       "url": "https://www.thehawk.in/news/india/rajnath-singh-to-visit-ups-sitapur-today-to-transfer-rs-10000-to-women-under-cm-kamal-yojana"
+      },
+      {
+       "name": "ThePrint",
+       "url": "https://theprint.in/india/conspiracy-to-burden-women-with-debt-akhilesh-slams-cm-kamal-scheme/3127658/"
+      }
+     ]
+    },
+    {
+     "id": "delhi-new-years-eve-fog-restrictions-2027",
+     "title": "Delhi puts over 20,000 police on New Year's Eve duty and limits vehicles around Connaught Place as dense fog persists",
+     "summary": "Traffic curbs start at 7 pm on 31 December 2026. The weather office has forecast dense fog across north India into early January.",
+     "score": 58,
+     "heat": "India.com, Zee Business, Mint and others on the advisory; national fog coverage",
+     "tags": [
+      "Delhi",
+      "New Year",
+      "traffic",
+      "fog"
+     ],
+     "detail": [
+      "Only permitted vehicles may enter the Connaught Place area from 7 pm until celebrations end, with 12 points restricted. About 45 flying squads are deployed, and police urge visitors to use the Metro (India.com).",
+      "The India Meteorological Department forecast dense fog from 31 December into early January across parts of north India, with Delhi minimums around 5 to 7 degrees Celsius, as reported on 30 December (Free Press Journal)."
+     ],
+     "sources": [
+      {
+       "name": "India.com",
+       "url": "https://www.india.com/news/india/delhi-new-year-traffic-alert-over-20000-cops-45-flying-squads-deployed-12-entry-points-restricted-around-cp-from-7pm-6-check-parking-spots-and-diversions-8558362/"
+      },
+      {
+       "name": "Free Press Journal",
+       "url": "https://www.freepressjournal.in/india/dense-fog-engulfs-north-india-as-imd-issues-alerts-delhi-flights-delayed-igi-airport-issues-advisory-amid-cold-conditions"
+      }
+     ]
+    },
+    {
+     "id": "new-rules-january-1-2027",
+     "title": "New rules from 1 January 2027: fewer bank texts for small payments, tighter limits on loan recovery and SIM checks for messaging apps",
+     "summary": "Changes also cover fraud compensation and late revisions of tax returns. 31 December 2026 is the last day to revise a 2026-27 return without a fee.",
+     "score": 55,
+     "heat": "Many explainers: Pioneer, Bharat Samachar, Kotak Neo and others",
+     "tags": [
+      "banking",
+      "tax",
+      "telecom",
+      "consumer"
+     ],
+     "detail": [
+      "Banks need not text for electronic payments of Rs 500 or less, though alerts above that stay mandatory. HDFC Bank stops small UPI texts on 1 January and ICICI Bank on 7 January (The Pioneer). Recovery agents may contact borrowers only between 8 am and 7 pm, and small-fraud victims can get up to Rs 25,000 (Bharat Samachar).",
+      "New WhatsApp, Telegram and Signal accounts need the registered SIM in the phone; existing users are not logged out at once. Revising a 2026-27 tax return from 1 January costs Rs 1,000 or Rs 5,000 depending on income (Bharat Samachar). Check your own bank's notice, since dates differ."
+     ],
+     "sources": [
+      {
+       "name": "The Pioneer",
+       "url": "https://dailypioneer.com/business-and-finance/new-rules-from-january-1-2027-bank-sms-alerts-sim-binding-used-car-sales-and-more"
+      },
+      {
+       "name": "Bharat Samachar",
+       "url": "https://bharatsamachar.com/explainers/new-rules-from-1-january-2027/"
+      }
+     ]
+    },
+    {
+     "id": "rbi-stability-report-household-debt-45-9",
+     "title": "RBI says household debt has reached 45.9% of GDP and warns about borrowers juggling several loans",
+     "summary": "The Reserve Bank of India's Financial Stability Report of 30 December 2026 calls banks resilient but flags unsecured credit, gold loans, cyber threats and AI-linked risks.",
+     "score": 52,
+     "heat": "Business Standard, ETV Bharat, Lapaas Voice and others",
+     "tags": [
+      "RBI",
+      "debt",
+      "banking"
+     ],
+     "detail": [
+      "Household debt stood at 45.9% of GDP in March 2026, up from 45.5% in September 2025. More than three-fourths of non-housing retail loans went to consumption, and 72.1% of small personal loans under Rs 50,000 involved borrowers with three or more active loans. The RBI calls the overall level manageable (Lapaas Voice).",
+      "Governor Sanjay Malhotra said the system's resilience \"should neither breed complacency nor be mistaken for safety\". The report also points to high global public debt and growing scrutiny of AI financing (ETV Bharat)."
+     ],
+     "sources": [
+      {
+       "name": "Lapaas Voice",
+       "url": "https://lapaasvoice.com/indias-household-debt-rises-to-45-9-of-gdp-as-consumption-loans-surge"
+      },
+      {
+       "name": "ETV Bharat",
+       "url": "https://www.etvbharat.com/en/business/rbi-financial-stability-report-rising-global-debt-ai-financing-and-cyber-threats-pose-risks-even-as-domestic-financial-system-stays-resilient-enn26123005268"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/amp/finance/news/household-debt-rises-to-45-9-of-gdp-rbi-flags-unsecured-loan-risks-126123001177_1.html"
+      }
+     ]
+    },
+    {
+     "id": "markets-last-session-2026-december-31",
+     "title": "Indian shares rise on the last trading day of 2026, but the Nifty is set for its first yearly fall in over a decade",
+     "summary": "By early afternoon on 31 December 2026 the Sensex and Nifty were up about 0.3%. The Nifty is still below its 2025 close of 26,129.6.",
+     "score": 48,
+     "heat": "Business Standard live blog, Zee Business, India TV, Indian Opinion",
+     "tags": [
+      "markets",
+      "Sensex",
+      "Nifty"
+     ],
+     "detail": [
+      "At 1 pm the Sensex was up 233 points at 81,779 and the Nifty up 79 points at 25,158 (Business Standard, from a search extract). The market had not closed when this was written.",
+      "The Nifty rose in every calendar year from 2016 to 2025 and ended 2025 at 26,129.6; high crude prices and higher interest rates weighed on 2026 (Indian Opinion). It closed at 25,078.65 on 30 December, down 0.78% (Business Today)."
+     ],
+     "sources": [
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+      },
+      {
+       "name": "Indian Opinion",
+       "url": "https://indianopinion.org/nifty-set-to-snap-decade-long-winning-streak-in-2026/"
+      },
+      {
+       "name": "Business Today",
+       "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinema",
+   "title": "Cinema",
+   "stories": [
+    {
+     "id": "avengers-doomsday-passes-infinity-war-681m",
+     "title": "Avengers: Doomsday passes Avengers: Infinity War in North America and reaches about $1.64 billion worldwide",
+     "summary": "Marvel's film took $23 million in North America on Tuesday 29 December, lifting its domestic total to $681.4 million, past the $678.8 million that Avengers: Infinity War earned there.",
+     "score": 83,
+     "heat": "The Disney Scoop, Khanlist (relaying Deadline), Gulf News; top global release this week",
+     "tags": [
+      "Hollywood",
+      "box-office",
+      "Marvel"
+     ],
+     "detail": [
+      "The Disney Scoop, in a report dated 30 December 2026, puts Avengers: Doomsday at $681.4 million domestic, $958.4 million international and $1.64 billion worldwide. Worldwide takings on Tuesday 29 December were $48 million.",
+      "Deadline's headline and Khanlist, which relays it, give the worldwide figure as $1.63 billion. Khanlist says it is the third-biggest release of 2026, behind Spider-Man: Brand New Day ($2.5 billion) and The Odyssey ($1.8 billion).",
+      "The third weekend is projected at $50 million to $60 million in North America, and the film is less than $19 million short of $700 million domestic (The Disney Scoop).",
+      "China had contributed nearly $150 million after the second weekend (The Disney Scoop). Gulf News reports that the film's domestic total has also pushed Titanic out of the all-time top 10 in that market."
+     ],
+     "sources": [
+      {
+       "name": "The Disney Scoop",
+       "url": "https://thedisneyscoop.com/avengers-doomsday-passes-infinity-war-domestic-681-million/"
+      },
+      {
+       "name": "Khanlist (Deadline relay)",
+       "url": "https://khanlist.com/story/doomsday-at-16b-ww-is-third-highest-ytd-dune-3-hits-400m-3e54c1b7"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/entertainment/avengers-doomsday-ends-titanics-29-year-top-10-run-upset-fans-call-for-re-release-1.500801194"
+      }
+     ]
+    },
+    {
+     "id": "king-week-one-crosses-200-crore",
+     "title": "Shah Rukh Khan's King crosses Rs 200 crore net in India in its first week",
+     "summary": "Trade trackers put the film between Rs 201 crore (Pinkvilla) and Rs 210.45 crore (Sacnilk) India net after the seven days to Wednesday 30 December. Sacnilk's worldwide gross estimate is Rs 411.13 crore.",
+     "score": 80,
+     "heat": "Sacnilk, Pinkvilla, Gulf News, Bollywood Hungama; lead Bollywood box-office story",
+     "tags": [
+      "Bollywood",
+      "box-office",
+      "Shah-Rukh-Khan"
+     ],
+     "detail": [
+      "Sacnilk estimates Rs 11.75 crore India net on Wednesday 30 December, 14.9% below Tuesday, for Rs 210.45 crore net over seven days. Pinkvilla has Rs 10.50 crore for the day and Rs 201 crore in total, and Gulf News reports Rs 11.25 crore for the day.",
+      "Gulf News puts the worldwide gross at about Rs 410 crore. It says King is trailing the pace of Khan's two 2023 hits, Jawan and Pathaan, both of which had passed Rs 600 crore worldwide by their seventh day.",
+      "On Thursday 31 December, Sacnilk's live estimate at 2:03 PM IST was Rs 2.83 crore net so far. That figure is partial and will rise through the day.",
+      "All of these are tracker estimates, not certified collections."
+     ],
+     "sources": [
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_8"
+      },
+      {
+       "name": "Pinkvilla",
+       "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-shah-rukh-khan-film-earns-rs-10-50-cr-on-wednesday-tops-rs-200-cr-in-7-days-in-india-1407213"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/entertainment/king-worldwide-box-office-collection-shah-rukh-khan-film-crosses-rs-4-billion-in-a-week-lags-behind-jawan-1.500801215"
+      }
+     ]
+    },
+    {
+     "id": "pirates-6-margot-robbie-depp-talks",
+     "title": "Margot Robbie is reportedly set to lead Pirates of the Caribbean 6, with Johnny Depp in talks to return",
+     "summary": "Deadline reported on 30 December that Johnny Depp could return as Jack Sparrow in a smaller supporting role. Disney has announced no cast, director or release date.",
+     "score": 76,
+     "heat": "Deadline report picked up by Gulf News, Dark Horizons, World of Reel, The Disney Scoop, Yahoo",
+     "tags": [
+      "Hollywood",
+      "casting",
+      "Disney"
+     ],
+     "detail": [
+      "According to Deadline's report, as relayed by Gulf News and Dark Horizons, Margot Robbie has the lead in the sixth film and a younger male actor is being sought to star opposite. No deal has been announced.",
+      "Depp's Jack Sparrow would be a smaller but still essential character, according to the report. Producer Jerry Bruckheimer had said in August 2026 that Disney was talking to Depp and that a screenplay was being written (Gulf News).",
+      "The last film, Dead Men Tell No Tales (2017), took $795.9 million worldwide, the lowest in the series (Dark Horizons)."
+     ],
+     "sources": [
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/entertainment/margot-robbie-to-lead-pirates-of-the-caribbean-6-johnny-depp-in-talks-report-1.500801225"
+      },
+      {
+       "name": "Dark Horizons",
+       "url": "https://www.darkhorizons.com/robbie-leads-depp-returns-for-new-pirates/"
+      },
+      {
+       "name": "The Disney Scoop",
+       "url": "https://thedisneyscoop.com/margot-robbie-to-lead-pirates-of-the-caribbean-6-johnny-depp-in-talks/"
+      }
+     ]
+    },
+    {
+     "id": "dune-part-three-china-opening-dalai-lama",
+     "title": "Dune: Part Three opens in China on 31 December after a row over a Dalai Lama remark",
+     "summary": "Chinese cinemas had pulled previews and the Beijing premiere was cancelled after the film's costume designer linked a costume to the Dalai Lama. Worldwide takings stand at about $405 million.",
+     "score": 66,
+     "heat": "Variety, Screen Rant, Dark Horizons, The Statesman, ANI",
+     "tags": [
+      "Hollywood",
+      "China",
+      "box-office",
+      "censorship"
+     ],
+     "detail": [
+      "An official notice issued on 29 December confirmed the 31 December release, and a distribution notice sets the run to 30 January 2027 (Variety). Advance sales had passed 20 million yuan, about $2.8 million, by the evening of 30 December.",
+      "The row began after costume designer Jacqueline West said she wanted Timothée Chalamet's character to be \"almost kind of a Dalai Lama figure\". Beijing regards the Dalai Lama as a separatist. Cinemas pulled previews on 18 December, and the premiere and a second round of previews were also dropped (Variety).",
+      "The film had grossed $405 million worldwide as of 29 December, ahead of the $389.5 million Dune: Part Two had at the same point (Dark Horizons). Page Six, cited by Dark Horizons, puts break-even near $600 million, while a Warner Bros. source says it is closer to $500 million."
+     ],
+     "sources": [
+      {
+       "name": "Variety",
+       "url": "https://au.variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-44094"
+      },
+      {
+       "name": "Screen Rant",
+       "url": "https://screenrant.com/dune-part-three-china-theatrical-release-restored-dalai-lama-controversy/"
+      },
+      {
+       "name": "Dark Horizons",
+       "url": "https://www.darkhorizons.com/dune-part-three-profitability-in-question/"
+      }
+     ]
+    },
+    {
+     "id": "neetu-kapoor-dubai-party-aicwa-apology",
+     "title": "Film workers' body demands an apology from Neetu Kapoor over a Dubai party with Pakistani artistes",
+     "summary": "Videos showed actor Neetu Kapoor at a 29 December gathering in Dubai where Pakistani singer Rahat Fateh Ali Khan performed. The All Indian Cine Workers Association wants a public apology from the Indian celebrities there.",
+     "score": 62,
+     "heat": "Bollywood Hungama, Deccan Herald, The Statesman, News24, Siasat",
+     "tags": [
+      "Bollywood",
+      "controversy"
+     ],
+     "detail": [
+      "Clips also showed Neetu Kapoor and daughter Riddhima Kapoor Sahni singing with Pakistani actor Humayun Saeed, whose reported remarks during India's May 2025 Operation Sindoor drew particular anger (Bollywood Hungama).",
+      "Filmmaker Ashoke Pandit condemned the gathering, and the association said, \"India's wounds are not background music for your party.\" As of 31 December, search coverage reported no public response from Neetu Kapoor."
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/bollywood/ashoke-pandit-condemns-neetu-kapoor-over-dubai-party-with-pakistani-artistes-aicwa-demands-public-apology/"
+      },
+      {
+       "name": "Deccan Herald",
+       "url": "https://www.deccanherald.com/entertainment/neetu-kapoor-bonds-with-humayun-saeed-at-rahat-fateh-ali-khans-dubai-performance-aicwa-slams-gathering-4273106"
+      }
+     ]
+    },
+    {
+     "id": "irandu-vaanam-outearns-king-wednesday",
+     "title": "Tamil romance Irandu Vaanam earned more in India than Shah Rukh Khan's King on Wednesday 30 December",
+     "summary": "Sacnilk estimates Rs 12.80 crore net for Irandu Vaanam against Rs 11.75 crore for King that day, although Irandu Vaanam had less than a third as many shows. King remains far ahead on total earnings.",
+     "score": 60,
+     "heat": "India.com, Pinkvilla, Sacnilk, Gulf News, Hollywood Reporter India",
+     "tags": [
+      "Tamil",
+      "box-office"
+     ],
+     "detail": [
+      "Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, had 4,140 shows on Wednesday against 13,726 for King (India.com, citing Sacnilk). Its Sacnilk total after six days is Rs 56.10 crore India net and Rs 70.10 crore worldwide gross, against King's Rs 210.45 crore India net after seven days.",
+      "Pinkvilla's estimates are higher: Rs 14.50 crore on Wednesday and Rs 62.75 crore in six days, without saying whether that is net or gross. It projects a first week of about Rs 77 crore."
+     ],
+     "sources": [
+      {
+       "name": "India.com",
+       "url": "https://india.com/entertainment/regional/irandu-vaanam-box-office-collection-day-6-vishnu-vishal-mamitha-baiju-film-earns-more-than-shah-rukh-khan-king-8558456"
+      },
+      {
+       "name": "Pinkvilla",
+       "url": "https://www.pinkvilla.com/entertainment/box-office/irandu-vaanam-india-box-office-vishnu-vishal-and-mamitha-baiju-starrer-sci-fi-romantic-drama-continues-dream-run-smashes-rs-62-crore-in-6-days-1407216"
+      }
+     ]
+    },
+    {
+     "id": "spider-man-brand-new-day-us-netflix",
+     "title": "Spider-Man: Brand New Day reaches Netflix in the US and is reported as its top movie",
+     "summary": "The extended cut of 2026's highest-grossing film began streaming on Netflix in the United States on 29 December, 151 days after its cinema release.",
+     "score": 55,
+     "heat": "What's on Netflix, Forbes, Men's Journal, MovieWeb, FandomWire",
+     "tags": [
+      "Hollywood",
+      "streaming",
+      "Marvel"
+     ],
+     "detail": [
+      "The version on Netflix is the longer cut that returned to cinemas on 4 December, with added scenes including a post-credits lead-in to Avengers: Doomsday. It is due to stay for 18 months (What's on Netflix).",
+      "Forbes reported on 30 December that it was the number one movie on Netflix; this rests on a search extract. The film had earned $2.536 billion worldwide as of 14 December (What's on Netflix)."
+     ],
+     "sources": [
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/paultassi/2026/12/30/netflixs-best-new-movie-has-an-unsurprising-97-rotten-tomatoes-audience-score/"
+      }
+     ]
+    },
+    {
+     "id": "jumanji-open-world-tuesday-74m",
+     "title": "Jumanji: Open World rises to $10.3 million on its first Tuesday in North America",
+     "summary": "The Sony sequel with Dwayne Johnson reached $74.5 million in North America after five days, up 21% day on day on Tuesday 29 December.",
+     "score": 46,
+     "heat": "Khanlist (relaying Deadline), Screen Daily, American Bazaar, Koimoi",
+     "tags": [
+      "Hollywood",
+      "box-office"
+     ],
+     "detail": [
+      "The film opened with $56 million in North America and $114 million worldwide over the 25-27 December weekend, including $58 million from overseas markets (Screen Daily).",
+      "Tuesday brought $10.3 million, for a five-day domestic total of $74.5 million (Khanlist, relaying Deadline)."
+     ],
+     "sources": [
+      {
+       "name": "Screen Daily",
+       "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article"
+      },
+      {
+       "name": "Khanlist (Deadline relay)",
+       "url": "https://khanlist.com/story/doomsday-at-16b-ww-is-third-highest-ytd-dune-3-hits-400m-3e54c1b7"
+      }
+     ]
+    },
+    {
+     "id": "shah-rukh-khan-next-film-nelson-talks",
+     "title": "Shah Rukh Khan is reportedly weighing Jailer 2 director Nelson for his next film",
+     "summary": "Bollywood Hungama, citing Pinkvilla, says Nelson Dilipkumar is developing an idea for the actor, while Farah Khan, Aryan Khan and Yash Raj Films also have options in play. Nothing is confirmed.",
+     "score": 45,
+     "heat": "Bollywood Hungama, Pinkvilla (report of 30 December)",
+     "tags": [
+      "Bollywood",
+      "casting",
+      "Shah-Rukh-Khan"
+     ],
+     "detail": [
+      "Nelson's project is at an early stage and a decision would wait for a script. Farah Khan is said to have a locked script for a double role, Aryan Khan is developing ideas, and Yash Raj Films has offered a large-scale romance (Bollywood Hungama)."
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-in-talks-with-jailer-2-director-nelson-farah-khan-aryan-khan-and-yrf-also-in-contention-report/"
+      }
+     ],
+     "unverified": true
+    },
+    {
+     "id": "spirit-pre-teaser-expected-1-january",
+     "title": "A three-minute preview of Prabhas film Spirit is expected on 1 January 2027",
+     "summary": "Reports say India's censor board certified the pre-teaser on 29 December. The makers of Sandeep Reddy Vanga's police drama had not confirmed a release time.",
+     "score": 44,
+     "heat": "Pinkvilla, Sacnilk, Variety India, Filmibeat",
+     "tags": [
+      "Telugu",
+      "trailer",
+      "Prabhas"
+     ],
+     "detail": [
+      "Spirit stars Prabhas as a police officer, with Triptii Dimri and Vivek Oberoi. The film itself is dated 29 October 2027 after a move from 5 March 2027 (Pinkvilla)."
+     ],
+     "sources": [
+      {
+       "name": "Pinkvilla",
+       "url": "https://www.pinkvilla.com/entertainment/south/spirit-prabhas-and-sandeep-reddy-vangas-actioners-pre-teaser-to-release-on-new-years-day-heres-what-we-know-1407202"
+      },
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/news/prabhas-spirit-three-minute-pre-teaser-gets-ua-13-certificate-from-cbfc"
+      }
+     ]
+    },
+    {
+     "id": "golmaal-5-cleared-without-cuts",
+     "title": "Golmaal 5 is reportedly cleared by India's censor board without cuts at 2 hours 40 minutes",
+     "summary": "Bollywood Hungama says Rohit Shetty's comedy, due on 8 January 2027, received a U/A certificate and is the longest film in the series.",
+     "score": 40,
+     "heat": "Bollywood Hungama exclusive, 31 December",
+     "tags": [
+      "Bollywood",
+      "release",
+      "censorship"
+     ],
+     "detail": [
+      "The cast includes Ajay Devgn, Arshad Warsi, Tusshar Kapoor, Kunal Kemmu and Shreyas Talpade, with Akshay Kumar joining the series (Bollywood Hungama, citing an unnamed source)."
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-golmaal-5-cleared-by-cbfc-without-cuts-is-2-hours-and-40-minutes-long/"
+      }
+     ],
+     "unverified": true
+    },
+    {
+     "id": "eetha-day-27-134-crore",
+     "title": "Shraddha Kapoor's Eetha reaches about Rs 134 crore net in India after 27 days",
+     "summary": "Pinkvilla estimates Rs 1.35 crore on Wednesday 30 December and projects a final total of about Rs 150 crore net.",
+     "score": 32,
+     "heat": "Pinkvilla",
+     "tags": [
+      "Bollywood",
+      "box-office"
+     ],
+     "detail": [
+      "The film earned Rs 49.50 crore in each of its first two weeks and Rs 23 crore in its third, and has lost screens to King (Pinkvilla). Other trackers have run higher: The Week reported Rs 141.25 crore net as of 28 December."
+     ],
+     "sources": [
+      {
+       "name": "Pinkvilla",
+       "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-shraddha-kapoors-film-collects-rs-1-35-crore-on-4th-wednesday-nets-rs-134-crore-in-27-days-1407217"
+      },
+      {
+       "name": "The Week",
+       "url": "https://www.theweek.in/news/entertainment/2026/12/29/shraddha-kapoor-eetha-box-office-day-25.html"
+      }
+     ],
+     "about": "Eetha, released on 4 December 2026 and directed by Laxman Utekar, stars Shraddha Kapoor as a Lavani and Tamasha performer."
+    }
+   ]
+  }
+ ]
+}
