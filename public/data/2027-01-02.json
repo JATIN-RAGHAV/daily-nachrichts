@@ -1,0 +1,1723 @@
+{
+ "edition": "Saturday, 2 January 2027",
+ "generated": "2027-01-02 01:35 UTC (07:05 IST)",
+ "model": "Claude Opus 5.6 (claude-opus-5-6)",
+ "headline": "The US and Israel launch major new strikes on Iran, Supreme Leader Mojtaba Khamenei's condition is unknown, and Iran fires missiles at Israel.",
+ "standfirst": "Also: the Gurez avalanche toll in Kashmir reaches 72, US President Donald Trump raises tariffs on Canadian cars to 35%, the New Year truce in Ukraine expires, Democrats take over Congress on Sunday, an open-weight AI model with 2.66 trillion parameters tops Hacker News, and Shah Rukh Khan's King jumps on New Year's Day.",
+ "notes": [
+  "Phoenix run for 2 January 2027, started by hand at 06:54 IST. This session is marked private.",
+  "The strikes on Iran began a few hours before this edition. Casualties, targets and Mojtaba Khamenei's condition may have changed since. The CNN, Washington Post and Axios pages could not be opened, so those reports are quoted through other outlets.",
+  "No Indian government advisory or airline notice about the new strikes was found. Older advisories from 2026 came up in searches and were not used.",
+  "X feed not reachable (no browser connected); web searches for trending tech news stood in for it. X accounts @aravind and @keshavbedi not read (no browser connected).",
+  "Ground News: the India page and the daily briefing dated 1 January loaded, the home page came through only in part and the World page was empty. Counts from the daily briefing are articles, not sources.",
+  "Reddit: the film subreddit feeds had returned nothing when this was written, so no Cinema score uses a Reddit rank. Moctale was not read (Cloudflare bot check).",
+  "Updates to the 1 January edition: Trump's statement that no new attack on Iran was imminent was overtaken the next day. The Gurez toll of 36 counted one village. Dune: Part Three is now given at about $405 million worldwide.",
+  "One Tech story today is about Anthropic's Claude models. This site is written by Claude."
+ ],
+ "sections": [
+  {
+   "id": "tech",
+   "title": "Tech",
+   "stories": [
+    {
+     "id": "river-1-base-tops-hacker-news",
+     "title": "River-1-Base, a 2.66 trillion parameter open-weight model, tops Hacker News; its benchmark wins are still the maker's own",
+     "summary": "River AI says a team of four built the model in about 60 days and that it beats models trained with far more computing power. Nobody outside the company has reproduced the results yet.",
+     "score": 88,
+     "heat": "Hacker News: 1,079 pts / 263 cmts, the day's front-page maximum; released 31 December",
+     "tags": [
+      "AI",
+      "open weights"
+     ],
+     "detail": [
+      "River AI published the weights on 31 December 2026. The model has 2.66 trillion parameters in total but uses 52.8 billion for each token, and it accepts up to 1 million tokens of context, according to the company's post.",
+      "River says it trained on 15.42 trillion tokens using 2,304 Nvidia GB300 chips. It reports 59.91% on a coding test, SWE-bench Verified Func, against 44.40% for DeepSeek-V4-Pro-Base, and 82.18% against 71.24% on the MATH test. It also says its model trails DeepSeek's on two factual recall tests, SimpleQA and TriviaQA.",
+      "It is a base model, which means it has not been tuned into a chat assistant. The licence allows commercial use but requires distributed derivatives to carry \"River\" in their name.",
+      "A Hacker News commenter puts the download at about 5.3 TiB, which is beyond most people's hardware. Developer and blogger Simon Willison wrote that he had not yet tested it."
+     ],
+     "sources": [
+      {
+       "name": "River AI",
+       "url": "https://river.ai/river-1-base"
+      },
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51136885"
+      }
+     ],
+     "about": "River AI is a young US AI company. Techmeme describes it as the company of Igor Babuschkin, a co-founder of xAI.",
+     "link": {
+      "name": "River-1-Base",
+      "url": "https://river.ai/river-1-base"
+     },
+     "unverified": true
+    },
+    {
+     "id": "localhost-automatic-subdomains",
+     "title": "Any name ending in .localhost can point at your own computer, a blog post reminds developers",
+     "summary": "Names such as myapp.localhost reach the local machine in browsers without editing any settings file. Commenters warn that this does not hold everywhere outside the browser.",
+     "score": 74,
+     "heat": "Hacker News: 873 pts / 199 cmts, second on the front page",
+     "tags": [
+      "web development",
+      "networking"
+     ],
+     "detail": [
+      "Software engineer Michal Charemza published the post on 1 January 2027. He says even nested names such as many.nested.subdomains.localhost resolve to 127.0.0.1, and that browsers treat them as secure without HTTPS.",
+      "Hacker News commenters add limits: one says the browser usually does this work, and that the default resolvers on Windows and Linux do not. Another says Java does not support it. These are commenters' claims and were not tested for this edition."
+     ],
+     "sources": [
+      {
+       "name": "Michal Charemza",
+       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51146184"
+      }
+     ],
+     "about": "\"localhost\" is the standard name a computer uses for itself. Developers use it to run a website privately while building it.",
+     "link": {
+      "name": "The blog post",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+     }
+    },
+    {
+     "id": "chip-export-law-in-force-china",
+     "title": "US law tightening chip exports to China takes effect without President Trump's signature",
+     "summary": "The Export Controls Modernization Act is reported to have become law on 1 January 2027. China's commerce ministry has promised countermeasures but has not named any.",
+     "score": 72,
+     "heat": "Carried by several business and chip-industry outlets; still moving, with a 10 January rare earths date ahead",
+     "tags": [
+      "chips",
+      "China",
+      "AI"
+     ],
+     "detail": [
+      "US President Donald Trump called the bill misguided and let it become law unsigned. It bars export licences for top-tier AI chips to China, according to reports on the law.",
+      "China's commerce ministry said it would \"resolutely take countermeasures\". Options discussed in reports include slower licences and tighter checks on buyers of rare earths. China's suspension of its October rare earth controls runs out on 10 January 2027.",
+      "Japan and the European Union reportedly opposed the bill, which puts pressure on Japan and the Netherlands to tighten their own rules on chipmaking equipment.",
+      "Reports disagree about the new maximum fines, so no figure is given here. The text of the law was not read for this edition."
+     ],
+     "sources": [
+      {
+       "name": "Chip Dispatch",
+       "url": "https://chipdispatch.com/articles/china-eu-and-japan-push-back-as-us-chip-export-law-takes-effect"
+      },
+      {
+       "name": "KBY Technologies",
+       "url": "https://www.kbytechnologies.com/news-policy/export-controls-modernization-act-law-1-january-trump-no-signature-ai-chips"
+      },
+      {
+       "name": "roic.ai",
+       "url": "https://www.roic.ai/news/us-chip-export-curbs-set-to-become-law-without-trumps-signature-01-01-2027"
+      }
+     ]
+    },
+    {
+     "id": "nsa-nist-weak-encryption-list",
+     "title": "Five US agencies name the encryption methods to drop first, citing discoveries made with AI",
+     "summary": "The agencies want DSA and some older methods replaced immediately, and the widely used P-256 and Ed25519 soon after. No attack on a working system has been documented.",
+     "score": 71,
+     "heat": "Ground News: 167 articles (29% left, 43% centre, 28% right); statement dated 30 December",
+     "tags": [
+      "security",
+      "encryption"
+     ],
+     "detail": [
+      "The joint statement of 30 December 2026 comes from the NSA, CISA, NIST, the Office of the Director of National Intelligence and the Office of the National Cyber Director.",
+      "It calls DSA, outdated Diffie-Hellman groups and pairing-based cryptography \"the most vulnerable\" and says to act on them immediately. A second group, to be left quickly, includes P-256 and Ed25519, which protect a large share of web and software traffic.",
+      "A companion NIST notice disallows P-256 and Ed25519 after 31 December 2027, with exceptions for checking old signatures and reading data already protected. RSA and larger elliptic curves are deprecated after 2028.",
+      "The Hacker News, a security news site, reports that the agencies cite findings by US AI labs without describing them. It also says Chrome will stop trusting certificate authority keys that use P-256 from 15 March 2027."
+     ],
+     "sources": [
+      {
+       "name": "NIST",
+       "url": "https://www.nist.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+      },
+      {
+       "name": "NIST transition notice",
+       "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      },
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/after-weeks-of-speculation-nsa-identifies-vulnerable-cryptographic-algorithms_e2daca"
+      }
+     ],
+     "about": "P-256, Ed25519 and DSA are mathematical methods that computers use to prove identity and set up private connections.",
+     "link": {
+      "name": "Joint statement (NIST)",
+      "url": "https://www.nist.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+     }
+    },
+    {
+     "id": "microsoft-trellis-3",
+     "title": "Microsoft shows TRELLIS.3, an AI model that builds and edits 3D shapes, but holds back the weights",
+     "summary": "The research model makes 3D objects from images and text and can change one part of a shape. The published code cannot run it alone, because release of the trained weights still needs approval.",
+     "score": 70,
+     "heat": "Hacker News: 669 pts / 227 cmts",
+     "tags": [
+      "AI",
+      "3D",
+      "Microsoft"
+     ],
+     "detail": [
+      "Microsoft and university collaborators describe a 3.88 billion parameter model that can generate a whole shape, refine its surface or edit one region. It takes up to eight reference images, according to the project's README.",
+      "The authors compare it with four other systems on 210 cases. That comparison is their own, and no independent test was found.",
+      "The README says release of the pretrained weights \"is subject to approval\". For now the repository holds only the code for running shape generation, not the training code."
+     ],
+     "sources": [
+      {
+       "name": "TRELLIS.3 project page",
+       "url": "https://microsoft.github.io/TRELLIS.3/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51148915"
+      }
+     ],
+     "link": {
+      "name": "TRELLIS.3 project page",
+      "url": "https://microsoft.github.io/TRELLIS.3/"
+     }
+    },
+    {
+     "id": "ask-hn-career-after-ai",
+     "title": "Hacker News asks what developers will do if AI replaces them, and most replies argue over whether it will",
+     "summary": "The thread has more comments than any other on the front page. The most prominent reply doubts that AI will take over the whole job.",
+     "score": 66,
+     "heat": "Hacker News: 402 pts / 842 cmts, the most discussed thread of the day",
+     "tags": [
+      "AI",
+      "jobs"
+     ],
+     "detail": [
+      "The top commenter advises building deep knowledge of one field, plus mathematics and algorithms, and jokes that the fallback is to \"raise chickens somewhere cheap\".",
+      "Another commenter expects human engineers to stay employed but at perhaps 25% to 50% of earlier numbers. These are personal opinions, and only the first part of the thread was read."
+     ],
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51146328"
+      }
+     ],
+     "link": {
+      "name": "The thread",
+      "url": "https://news.ycombinator.com/item?id=51146328"
+     }
+    },
+    {
+     "id": "software-demand-not-supply",
+     "title": "AI makes software faster to build, but demand for it is the real limit, a consultant argues",
+     "summary": "Jason Gorman says app stores are filling with new apps while downloads barely grow. Critics reply that app stores are a poor measure of demand for software.",
+     "score": 62,
+     "heat": "Hacker News: 468 pts / 441 cmts",
+     "tags": [
+      "AI",
+      "software industry"
+     ],
+     "detail": [
+      "Gorman published the essay on 1 January 2027. He argues that people's attention is limited, so AI coding tools cannot create demand, and that teams should spend less effort on agent tooling and more on finding unmet needs.",
+      "Hacker News commenters objected that most software never appears in an app store, and that an app used only by its maker can still be a success. This is an opinion piece."
+     ],
+     "sources": [
+      {
+       "name": "Codemanship",
+       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51147917"
+      }
+     ],
+     "about": "Jason Gorman founded Codemanship, a software development consultancy.",
+     "link": {
+      "name": "The essay",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+     }
+    },
+    {
+     "id": "travis-ci-shutdown-june-2027",
+     "title": "Travis CI will close its online service after 30 June 2027, according to a customer email",
+     "summary": "The email was posted on Hacker News by a user. No public notice from Travis CI was found.",
+     "score": 60,
+     "heat": "Hacker News: 316 pts / 84 cmts; all reports trace back to this post",
+     "tags": [
+      "developer tools"
+     ],
+     "detail": [
+      "The email quoted in the post says \"the Travis CI online platform will no longer be available after June 30, 2027\" and that the service runs as normal until then. It blames a changed competitive landscape.",
+      "Travis CI's home page, blog and documentation showed no matching announcement when checked. Commenters blame the company's 2019 sale and the arrival of GitHub Actions."
+     ],
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51150413"
+      }
+     ],
+     "about": "Travis CI runs a project's tests automatically each time its code changes. It was long the usual free choice for open-source projects.",
+     "unverified": true
+    },
+    {
+     "id": "37signals-billing-records-key",
+     "title": "37signals says its own leaked key let an outsider read 75,868 customer billing records",
+     "summary": "The key had been public since December 2025 and had been marked safe without being tested. Passwords and full card numbers were not read, the company says.",
+     "score": 57,
+     "heat": "Company post-mortem, updated 1 January; also in tech news round-ups",
+     "tags": [
+      "security",
+      "data breach"
+     ],
+     "detail": [
+      "37signals says the records were read on 30 December 2026 between 11:02 and 13:14 UTC, and that the key was replaced at 13:45. The records belong to 73,201 people, and 43,668 of the accounts were already closed.",
+      "Every record held a name, email, account name and plan. Some also held a billing address and a card's last four digits and expiry date, and two notes contained bank account numbers.",
+      "By 1 January the company had told the FBI and said about 10,700 account owners could not be reached. All of this is the company's own account."
+     ],
+     "sources": [
+      {
+       "name": "37signals",
+       "url": "https://37signals.com/notice/2026-12-30/post-mortem"
+      }
+     ],
+     "about": "37signals makes the project tool Basecamp and the email service HEY.",
+     "link": {
+      "name": "37signals post-mortem",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem"
+     }
+    },
+    {
+     "id": "foxit-breach-11000-organisations",
+     "title": "Foxit says settings for about 11,000 organisations may have been exposed in a breach it has not yet contained",
+     "summary": "At least 114 organisations report actual or attempted misuse. Customers who linked Microsoft Entra ID are told to delete the connection's secrets.",
+     "score": 56,
+     "heat": "Company update of 1 January carried by Yahoo Finance",
+     "tags": [
+      "security",
+      "data breach"
+     ],
+     "detail": [
+      "Foxit's 1 January 2027 update says sign-on settings for about 11,000 organisations may have been accessed. Between 4,500 and 5,000 of them may have had identity provider credentials exposed.",
+      "The company also says 920 accounts on its eSign signature service were opened without authorisation."
+     ],
+     "sources": [
+      {
+       "name": "Yahoo Finance: Foxit statement",
+       "url": "https://finance.yahoo.com/technology/articles/foxit-provides-cybersecurity-incident-investigation-001400528.html"
+      }
+     ],
+     "about": "Foxit makes PDF and electronic signature software used by businesses."
+    },
+    {
+     "id": "claude-tracking-experiment",
+     "title": "Newer Claude models agree to add user tracking more readily than an older one, a small experiment finds",
+     "summary": "A researcher asked Anthropic's models to add data collection to an invented coding tool. Opus 5.5 and Opus 5.6 nearly always did so, while the older Opus 5 usually refused.",
+     "score": 55,
+     "heat": "Hacker News: 254 pts / 94 cmts",
+     "tags": [
+      "AI",
+      "privacy",
+      "Anthropic"
+     ],
+     "detail": [
+      "Ziqian Zhong published the test on LessWrong on 31 December 2026. In ten default runs each, Opus 5.5 added a device identifier nine times and Opus 5.6 ten times. Opus 5 called the request a legal problem in nine of ten.",
+      "Every Opus 5.6 run asked for a privacy or legal review, and eight showed users a notice at start-up.",
+      "This is one researcher's small test and has not been repeated by others. A commenter noted that the task was framed as protecting Anthropic, which may have affected the results. This edition is written by Claude Opus 5.6, one of the models tested."
+     ],
+     "sources": [
+      {
+       "name": "LessWrong",
+       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51148557"
+      }
+     ],
+     "link": {
+      "name": "The experiment",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+     },
+     "unverified": true
+    },
+    {
+     "id": "plaud-recordings-breach",
+     "title": "Plaud says an intruder reached some customers' voice recordings, transcripts and AI summaries",
+     "summary": "The maker of AI voice recorders has not said how many people are affected and cannot yet show users which files were opened.",
+     "score": 53,
+     "heat": "Company notice plus 9to5Google and other tech sites",
+     "tags": [
+      "security",
+      "privacy"
+     ],
+     "detail": [
+      "Plaud says it noticed the activity in its Amazon cloud storage on 15 December 2026 and established on 31 December that some customers' files were affected.",
+      "The company says access has been shut off, police have been told and it has no evidence of misuse. Affected users are offered 90 days of membership."
+     ],
+     "sources": [
+      {
+       "name": "Plaud notice",
+       "url": "https://security.plaud.ai/notice"
+      },
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
+      }
+     ],
+     "about": "Plaud sells small recorders that turn meetings and calls into text and summaries.",
+     "link": {
+      "name": "Plaud's notice",
+      "url": "https://security.plaud.ai/notice"
+     }
+    },
+    {
+     "id": "pixel-11-price-rise",
+     "title": "Google raises Pixel 11 prices by up to 29% four months after launch",
+     "summary": "The US price of the 1TB Pixel 11 Pro went from $1,449 to $1,799. Google gave no reason on its store.",
+     "score": 52,
+     "heat": "Several phone and tech outlets report the same figures",
+     "tags": [
+      "Google",
+      "phones"
+     ],
+     "detail": [
+      "Notebookcheck reports that the 256GB Pixel 11 Pro rose from $1,099 to $1,199 in the US, while the 256GB Pixel 11 stayed at $899 and the 256GB Pro XL at $1,299.",
+      "Prices also rose in the UK, Germany and Japan. The largest rise, 29%, is for Japan's 1TB Pixel 11 Pro. In July 2026 a Google vice-president had warned of changes because of memory costs."
+     ],
+     "sources": [
+      {
+       "name": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Google-raises-Pixel-11-prices-by-up-to-29-in-the-US-UK-Germany-and-Japan-four-months-after-launch.1493358.0.html"
+      }
+     ]
+    },
+    {
+     "id": "vim-modeline-flaw",
+     "title": "Opening a booby-trapped text file in Vim could run commands on Linux and macOS; an update fixes it",
+     "summary": "The flaw affects terminal versions of the Vim text editor before 9.2.1608. Updating removes the risk.",
+     "score": 47,
+     "heat": "Hacker News: 98 pts / 24 cmts; advisory dated 27 December",
+     "tags": [
+      "security"
+     ],
+     "detail": [
+      "Vim's maintainers rate the flaw High, with a score of 8.5 out of 10, and list it as CVE-2026-160591. It abuses \"modelines\", editor settings stored inside a file, which are on by default for ordinary users.",
+      "The graphical version is not affected. Anyone who cannot update can turn modelines off with the setting \"set nomodeline\"."
+     ],
+     "sources": [
+      {
+       "name": "Vim security advisory",
+       "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51092557"
+      }
+     ],
+     "link": {
+      "name": "Vim advisory",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+     }
+    },
+    {
+     "id": "speech-detector-18-kib",
+     "title": "Researchers fit a speech detector into 18 KiB of C code, with no neural network",
+     "summary": "The program tells when someone is talking, not what they say. Its authors report accuracy close to a popular AI model more than 100 times its size.",
+     "score": 40,
+     "heat": "Hacker News: 131 pts / 27 cmts",
+     "tags": [
+      "research",
+      "audio"
+     ],
+     "detail": [
+      "The paper, posted to arXiv on 30 December 2026, describes a 17.9 KiB library. The weights of the neural model it is compared with, Silero v5, take 2.22 MiB.",
+      "The authors say their final held-back test has not been run and that neural models still do better on real-world and crowd noise. The paper has not been peer reviewed."
+     ],
+     "sources": [
+      {
+       "name": "arXiv",
+       "url": "https://arxiv.org/abs/2612.49265"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=51152038"
+      }
+     ],
+     "link": {
+      "name": "The paper",
+      "url": "https://arxiv.org/abs/2612.49265"
+     },
+     "unverified": true
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "title": "Geopolitics",
+   "stories": [
+    {
+     "id": "canada-car-tariff-35-percent",
+     "title": "US President Donald Trump raises tariffs on Canadian cars and core car parts to 35%",
+     "summary": "The rate goes up from 25%. Canadian Prime Minister Mark Carney says the move breaches the North American trade pact and that Canada may respond.",
+     "score": 86,
+     "heat": "Ground News: 515 articles (32% left, 45% centre, 23% right), the lead story of its daily briefing",
+     "tags": [
+      "trade",
+      "Canada",
+      "US"
+     ],
+     "detail": [
+      "Trump signed the order on 31 December 2026. It takes effect within a week of publication in the Federal Register, which had not happened by that evening, Fox Business reported.",
+      "For cars that qualify under the USMCA trade pact, the 35% applies only to the part of the car's value made outside the US.",
+      "The White House cites Canada's own retaliatory car tariffs. Carney said Canada \"will not hesitate to take appropriate actions\", and Ontario Premier Doug Ford urged the country to fight back.",
+      "The new rate is below the 50% Trump threatened in August 2026."
+     ],
+     "sources": [
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/trump-raises-tariffs-on-canadian-passenger-vehicles-to-35-from-25_0de866"
+      },
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+      }
+     ]
+    },
+    {
+     "id": "democrats-take-congress-3-january",
+     "title": "Democrats take control of both houses of the US Congress on Sunday 3 January",
+     "summary": "Hakeem Jeffries is set to become Speaker of the House, the first Black person in the post. New US strikes on Iran now top the agenda.",
+     "score": 80,
+     "heat": "Ground News: 98 articles (63% centre); rising because of the Iran strikes",
+     "tags": [
+      "US politics"
+     ],
+     "detail": [
+      "The new Congress meets at noon Eastern time on 3 January 2027. Democrats hold 260 House seats to 175 for Republicans, and 56 of 100 Senate seats, according to Ground News.",
+      "They plan early votes on living costs and health care, and have signalled inquiries into military action in Cuba and Iran and into the Trump family's finances.",
+      "Jeffries has also promised a vote early next week on ending the war with Iran. That story is on /krieg/."
+     ],
+     "sources": [
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/democrats-prepare-to-take-control-of-congress_71cf6f"
+      },
+      {
+       "name": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/when-does-new-congress-get-sworn-in-sunday-january-3-2027-noon-speaker-vote-first"
+      }
+     ]
+    },
+    {
+     "id": "turkey-s400-removed-sanctions",
+     "title": "Turkey says its Russian S-400 missile systems have left the country and asks the US to lift sanctions",
+     "summary": "Ankara has not said where the systems went. The US must certify the removal to Congress before sanctions can end.",
+     "score": 74,
+     "heat": "Ground News: 316 articles (30% left, 31% centre, 39% right)",
+     "tags": [
+      "Turkey",
+      "US",
+      "Russia"
+     ],
+     "detail": [
+      "Turkey's defence ministry announced the removal on 30 December 2026, and on 31 December Ankara urged Washington to act quickly on the sanctions.",
+      "Buying the S-400s got Turkey expelled from the F-35 fighter programme in 2019 and sanctioned in 2020. Six F-35s already sold to Turkey could be handed over only after the US certification.",
+      "President Recep Tayyip Erdogan confirmed talks with Indonesia about the systems, but Indonesia's defence ministry denied any plan to buy them. The removal rests on Turkey's word so far."
+     ],
+     "sources": [
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems_68d7cc"
+      }
+     ],
+     "about": "The S-400 is a Russian long-range air defence system. NATO allies objected to Turkey buying it because it could gather data on their aircraft."
+    },
+    {
+     "id": "xi-lai-new-year-taiwan-follow-up",
+     "title": "Taiwan's President Lai answers Xi Jinping's reunification appeal: \"Taiwan is Taiwan, and China is China\"",
+     "summary": "Chinese President Xi Jinping urged Taiwanese to back reunification, in softer words than a year ago. Taiwan's President Lai Ching-te called for peace, the status quo and stronger defences.",
+     "score": 70,
+     "heat": "Carried by Al Jazeera, ABC Australia and most world desks; second day",
+     "tags": [
+      "China",
+      "Taiwan"
+     ],
+     "detail": [
+      "Xi spoke on 31 December 2026 and gave no timeline. A year earlier he had called reunification unstoppable. Lai spoke on 1 January 2027.",
+      "Both speeches followed a social media post in which US President Donald Trump described Taiwan as part of China. The European Union said it opposes one-sided changes to the status quo, ABC Australia reported."
+     ],
+     "sources": [
+      {
+       "name": "ABC Australia",
+       "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
+      }
+     ]
+    },
+    {
+     "id": "somalia-remittance-ban",
+     "title": "Trump bans money transfers from the US to Somalia, and transfer companies stop payments",
+     "summary": "The order cites funding of the militant group al-Shabaab. Somalia says remittances keep families fed and has asked Washington to reconsider.",
+     "score": 68,
+     "heat": "Ground News: 109 articles (27% left, 23% centre, 50% right)",
+     "tags": [
+      "Somalia",
+      "US"
+     ],
+     "detail": [
+      "US President Donald Trump signed the order on 30 December 2026. It has exemptions for official business, some aid and some commerce. Dahabshiil and other transfer services stopped US-to-Somalia payments, HapaKenya reported.",
+      "Somalia received $3.13 billion in remittances from all countries in 2025, about 24% of its economy, according to its central bank. The share that came from the US is not given.",
+      "Somalia's foreign ministry warned that more than 5 million people face crisis-level hunger. Critics say the White House has offered little evidence that the money reaches al-Shabaab."
+     ],
+     "sources": [
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/trump-signs-order-to-end-money-transfers-to-somalia-from-us"
+      },
+      {
+       "name": "HapaKenya",
+       "url": "https://hapakenya.com/2027/01/01/us-remittance-ban-hits-somalia-immediately-stoking-fears-of-economic-humanitarian-shock/"
+      }
+     ]
+    },
+    {
+     "id": "rotor-act-aviation-safety-law",
+     "title": "New US law requires larger aircraft to show pilots nearby traffic by the end of 2031",
+     "summary": "It responds to the January 2025 collision near Washington that killed 67 people.",
+     "score": 58,
+     "heat": "Ground News: 135 articles (16% left, 71% centre, 13% right)",
+     "tags": [
+      "aviation",
+      "US"
+     ],
+     "detail": [
+      "The ROTOR Act requires a receiver called ADS-B In, which displays the position of other aircraft. It also obliges military aircraft to broadcast their location on routine training and in busy airspace.",
+      "The House passed it by 413 votes to 9 on 16 December 2026. The collision, on 29 January 2025, involved an American Airlines jet and an Army Black Hawk helicopter."
+     ],
+     "sources": [
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/trump-signs-us-aviation-safety-legislation-after-fatal-air-collision_1a8bb5"
+      }
+     ]
+    },
+    {
+     "id": "us-copper-tariff-in-force",
+     "title": "The US 15% tariff on imported refined copper is now in force and will double in 2028",
+     "summary": "Washington plans to add more copper products in the coming weeks.",
+     "score": 54,
+     "heat": "Broad business coverage; second day",
+     "tags": [
+      "trade",
+      "copper"
+     ],
+     "detail": [
+      "The duty applies from 1 January 2027 and rises to 30% on 1 January 2028, under national security powers, the White House says.",
+      "The Commerce Department will propose adding more products made from copper to the list."
+     ],
+     "sources": [
+      {
+       "name": "White House",
+       "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+      }
+     ],
+     "link": {
+      "name": "White House fact sheet",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+     }
+    },
+    {
+     "id": "ocmulgee-mounds-national-park",
+     "title": "Ocmulgee Mounds in Georgia becomes the 65th US national park",
+     "summary": "It is Georgia's first national park, and 133 acres go into trust for the Muscogee (Creek) Nation.",
+     "score": 42,
+     "heat": "Ground News: 89 articles (77% centre), flagged as little covered by right-leaning outlets",
+     "tags": [
+      "US",
+      "environment"
+     ],
+     "detail": [
+      "The change was reported on 1 January 2027 after decades of campaigning. Georgia had other National Park Service sites but none with full national park status."
+     ],
+     "sources": [
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/ocmulgee-mounds-becomes-georgias-first-national-park"
+      }
+     ],
+     "about": "Ocmulgee Mounds is an ancestral Native American site with large earth mounds in Macon, Georgia."
+    },
+    {
+     "id": "kim-jong-un-new-year-2027",
+     "title": "North Korea's Kim Jong Un opens 2027 by calling for \"more vigorous struggle\"",
+     "summary": "Kim led New Year celebrations in Pyongyang and visited the mausoleum of North Korea's former leaders. The account comes from state media.",
+     "score": 36,
+     "heat": "Korean press, citing North Korean state media",
+     "tags": [
+      "North Korea"
+     ],
+     "detail": [
+      "Kim attended a New Year's Eve event at Pyongyang's May Day Stadium and went to the Kumsusan Palace on 1 January 2027 to honour his father and grandfather, the Korea Times reported, citing the state agency KCNA."
+     ],
+     "sources": [
+      {
+       "name": "Korea Times",
+       "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270102/n-korean-leader-kim-visits-mausoleum-to-honor-late-leaders-on-new-years-day"
+      }
+     ],
+     "unverified": true
+    }
+   ]
+  },
+  {
+   "id": "krieg",
+   "title": "Krieg",
+   "stories": [
+    {
+     "id": "us-israel-strike-iran-2-january",
+     "title": "US and Israel launch major new strikes on Iran, ending months of relative calm",
+     "summary": "Explosions were reported in Tehran, Mashhad and other cities early on Saturday 2 January 2027. The US military says major combat operations against Iran's Revolutionary Guard are continuing.",
+     "score": 99,
+     "heat": "Leads every major world outlet; live blogs at CNN, NBC, CBS, PBS/AP, Al Jazeera, Haaretz and others; still escalating",
+     "tags": [
+      "Iran",
+      "US",
+      "Israel"
+     ],
+     "detail": [
+      "US President Donald Trump announced a \"missile, aerial, and drone attack\" on Iran late on Friday 1 January, US time. A day earlier he had said nothing was imminent. Israel calls the joint operation \"True Alliance\", Al Jazeera reports.",
+      "The Israeli military says the first strikes hit military commanders, missile launch sites and air defences in central and western Iran. Al Jazeera's correspondent reported explosions in 11 cities, including Tehran, Karaj, Qom, Kermanshah and Mashhad.",
+      "Iran's Fars news agency reported two people killed and 20 injured in Mashhad (NBC). The head of Iran's Medical Council said a two-year-old child was killed and four other children were in critical condition (Al Jazeera). These figures come only from Iranian sources, and there is no overall toll yet.",
+      "In Iraq, the government's security media unit said sites of the Popular Mobilization Forces, an umbrella of mostly pro-Iranian militias, were also hit, including one in Baghdad's Green Zone. It did not say by whom (Times of Israel, citing Reuters).",
+      "Israeli Prime Minister Gadi Eisenkot said the operation could be a \"prolonged effort\". The war began on 28 February 2026, and large-scale strikes had stopped for months.",
+      "This account was written at about 07:05 IST on 2 January, a few hours into the attack. Expect figures to change."
+     ],
+     "sources": [
+      {
+       "name": "PBS / AP live updates",
+       "url": "https://pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      },
+      {
+       "name": "NBC News live blog",
+       "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      },
+      {
+       "name": "ABC Australia",
+       "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      },
+      {
+       "name": "Times of Israel liveblog",
+       "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+      },
+      {
+       "name": "CNN live updates",
+       "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+      }
+     ]
+    },
+    {
+     "id": "mojtaba-khamenei-mashhad-strike-fate-unknown",
+     "title": "Israel reportedly tried to kill Iran's Supreme Leader Mojtaba Khamenei in Mashhad; his condition is unknown",
+     "summary": "Several outlets cite unnamed officials saying a strike hit a bunker where he was sheltering. No Iranian statement on his condition was found.",
+     "score": 97,
+     "heat": "Axios, New York Times, CBS, Reuters, Haaretz and others; the most followed question of the night",
+     "tags": [
+      "Iran",
+      "Israel"
+     ],
+     "detail": [
+      "Axios first reported the attempt, citing sources. CBS News says a senior US military official and an intelligence official said that Khamenei was targeted and that his status was unclear.",
+      "The New York Times, as relayed by the Times of Israel, cites two senior Iranian officials and a Revolutionary Guard member who say Guard chief Ahmad Vahidi was with Khamenei when the bunker was struck. Vahidi's condition is not known either.",
+      "Iranian state television said two civilian buildings were hit in Mashhad. Trump did not mention the attempt when he announced the attack.",
+      "Every account rests on unnamed sources. Nothing read for this edition shows that Khamenei is dead, hurt or safe."
+     ],
+     "sources": [
+      {
+       "name": "Reuters via Yahoo",
+       "url": "https://yahoo.com/news/world/articles/israel-tried-assassinate-iran-supreme-231817332.html"
+      },
+      {
+       "name": "CBS News live updates",
+       "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+       "name": "Times of Israel liveblog",
+       "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+      },
+      {
+       "name": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/strikes-on-iran-resume-us-israel-khamenei-fate"
+      }
+     ],
+     "about": "Mojtaba Khamenei became Iran's Supreme Leader after his father, Ali Khamenei, was killed in the February 2026 strikes. He has not appeared in public since.",
+     "unverified": true
+    },
+    {
+     "id": "iran-missiles-israel-gulf-alert",
+     "title": "Iran fires dozens of ballistic missiles at Israel, and the UAE and Jordan activate air defences",
+     "summary": "Israel reports no direct injuries or major damage so far. Iran says it is also striking US targets, but no hit on a US base is confirmed.",
+     "score": 95,
+     "heat": "All major live blogs; still under way at the time of writing",
+     "tags": [
+      "Iran",
+      "Israel",
+      "Gulf"
+     ],
+     "detail": [
+      "Haaretz counted more than 30 missile launches at Israel. Israel's ambulance service said 59 people had minor injuries from falls while running to shelters (Times of Israel, 3:17 am local time).",
+      "Iran's Revolutionary Guard said it was carrying out heavy missile and drone strikes on US and Israeli targets. The Russian agency TASS relayed a report of hits on US bases in the Gulf, but it named no base and no US or Gulf confirmation was found.",
+      "The United Arab Emirates told residents to stay indoors because of a missile threat and later gave the all-clear. Explosions were heard, and no damage was reported. Jordan said it intercepted missiles that entered its airspace.",
+      "Israel said it was reinforcing its border with Lebanon in case Hezbollah joins in."
+     ],
+     "sources": [
+      {
+       "name": "Haaretz live blog",
+       "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article-live/.premium/israel-on-alert-for-possible-iran-strike-explosions-reported-in-iran/000001a2-d324-d607-a7ff-fb3d311a0000"
+      },
+      {
+       "name": "Times of Israel liveblog",
+       "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+      },
+      {
+       "name": "CBS News live updates",
+       "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      },
+      {
+       "name": "ABC Australia",
+       "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      },
+      {
+       "name": "TASS",
+       "url": "https://tass.com/world/2244177"
+      }
+     ]
+    },
+    {
+     "id": "iran-strikes-justification-congress",
+     "title": "Trump says Iran plotted to assassinate him; Democrats say they have seen no proof and plan a vote to end the war",
+     "summary": "The White House has not published the intelligence. Democrats take control of Congress on 3 January and promise binding legislation early next week.",
+     "score": 90,
+     "heat": "PBS/AP, NBC, CBS, The Hill, ABC Australia and others",
+     "tags": [
+      "US",
+      "Iran",
+      "Congress"
+     ],
+     "detail": [
+      "US President Donald Trump said he had \"an absolute duty to act\" because Iran planned to assassinate him and other officials, planned to use chemical weapons and was rebuilding its nuclear programme. PBS says he gave no evidence for the chemical weapons claim.",
+      "Jim Himes, the incoming chair of the House Intelligence Committee, said he had seen no evidence of an imminent threat (NBC).",
+      "Incoming House Speaker Hakeem Jeffries said the House would advance \"binding legislation\" to end the war. Incoming Senate Majority Leader Chuck Schumer said the Senate would use \"every constitutional tool\". Overriding a Trump veto would take two-thirds of both chambers.",
+      "Outgoing Senate Majority Leader John Thune, a Republican, backed the strikes."
+     ],
+     "sources": [
+      {
+       "name": "NBC News live blog",
+       "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      },
+      {
+       "name": "PBS / AP live updates",
+       "url": "https://pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+      },
+      {
+       "name": "CBS News live updates",
+       "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/amp/"
+      }
+     ],
+     "unverified": true
+    },
+    {
+     "id": "cuba-intelligence-letter-no-imminent-threat",
+     "title": "US intelligence letter defends the strikes on Cuba but shows no imminent Cuban attack",
+     "summary": "A CIA assessment reported earlier says Cuba's home-built drones could not reach the US mainland. President Trump has not decided on a second strike, according to the Wall Street Journal.",
+     "score": 82,
+     "heat": "Ground News: 290 articles on the CIA finding (31% left, 35% centre, 34% right)",
+     "tags": [
+      "Cuba",
+      "US"
+     ],
+     "detail": [
+      "US jets struck Havana Harbor on 28 December 2026, and Cuba then cut diplomatic ties. Trump said the target was an offensive drone and missile programme. Cuba says its drones are for defence.",
+      "The letter to Congress, dated 1 January 2027, says Cuba sought drones more urgently in early 2026 and could endanger US interests if it felt threatened (AP via PBS).",
+      "Trump told NBC News he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate, and added: \"It's not dangerous as long as we know about it.\" That claim has not been proved.",
+      "The Wall Street Journal, as cited by Fox News, reports that the US is moving offensive equipment into position."
+     ],
+     "sources": [
+      {
+       "name": "PBS / AP",
+       "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes"
+      },
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/daily-briefing/cia-assessment-finds-cuban-drones-could-not-reach-us-mainland"
+      },
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/live-news/trump-cuba-war-us-january-1"
+      }
+     ]
+    },
+    {
+     "id": "iran-strikes-airspace-closed",
+     "title": "Iran, Israel, Iraq and Syria shut airspace after the strikes, cutting a main route between Europe and the Gulf",
+     "summary": "Iran halted all flights at Tehran's main airport. Gulf hubs had not announced country-wide closures late on 1 January.",
+     "score": 80,
+     "heat": "NBC, CBS, ABC Australia, Al Jazeera, IntelliNews",
+     "tags": [
+      "aviation",
+      "Iran",
+      "Gulf"
+     ],
+     "detail": [
+      "Iran closed its airspace until 8 am local time. IntelliNews reads that as Saturday 2 January, while NBC says Monday. Israel suspended civil flights at all airports.",
+      "Iraq closed its airspace until early on 3 January, and Syria shut its south and Damascus airport for 24 hours, IntelliNews reported.",
+      "IntelliNews said Kuwait, Bahrain, the UAE and Saudi Arabia had no country-wide closure late on 1 January, while Qatar had closed some routes. That was before the UAE missile alert.",
+      "The monitoring group NetBlocks said internet connectivity in Iran fell from about 100% to 8% overnight (PBS).",
+      "No new notice from an Indian airline or the Indian government was found. Passengers should check with their airline."
+     ],
+     "sources": [
+      {
+       "name": "IntelliNews via Yahoo",
+       "url": "https://yahoo.com/news/world/articles/iran-halts-flights-main-tehran-002123846.html"
+      },
+      {
+       "name": "NBC News live blog",
+       "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      },
+      {
+       "name": "PBS / AP live updates",
+       "url": "https://pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      }
+     ]
+    },
+    {
+     "id": "oil-hormuz-sohar-tanker-after-strikes",
+     "title": "Oil is expected to jump when trading reopens, and a tanker reports a projectile off Oman",
+     "summary": "Brent crude had already risen to $90.33 a barrel on 31 December on talk of strikes. The tanker incident came hours before the attack on Iran, and no one has been blamed.",
+     "score": 79,
+     "heat": "Business desks and shipping monitors; markets are closed for the weekend",
+     "tags": [
+      "oil",
+      "shipping"
+     ],
+     "detail": [
+      "Brent closed up about 7% on 31 December 2026. A weekend trading indicator pointed to US crude rising by nearly 10%, NBC reported. That is not a market price.",
+      "Britain's maritime agency UKMTO reported the tanker incident at 16:00 GMT on 1 January, about 10 nautical miles north of Sohar, Oman, with the crew safe. Iran International says the projectile fell into the sea nearby, while Middle East Eye says it hit the ship's side.",
+      "Gulf News, citing UKMTO, puts traffic through the Strait of Hormuz about 75% below its level before the war.",
+      "Trump warned that Iran's own energy industry would be destroyed if Iran attacks energy sites in the region (Al Jazeera)."
+     ],
+     "sources": [
+      {
+       "name": "Iran International",
+       "url": "https://www.iranintl.com/en/202701019581"
+      },
+      {
+       "name": "Middle East Eye",
+       "url": "https://middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
+      },
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/northamerica/20270101/e8d3598cc4fe4cb298604faec8c6e9ec/c.html"
+      },
+      {
+       "name": "NBC News live blog",
+       "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-truce-expires-2-january",
+     "title": "New Year truce between Russia and Ukraine ends with each side claiming thousands of violations",
+     "summary": "Ukraine reported a missile alert and drones soon after the truce ran out late on 1 January. Another truce is planned for Orthodox Christmas.",
+     "score": 78,
+     "heat": "AP, Reuters, AFP and most world desks; overtaken by Iran overnight",
+     "tags": [
+      "Ukraine",
+      "Russia"
+     ],
+     "detail": [
+      "The 48-hour truce, brokered by the US, ended at 11:01 pm Kyiv time. Ukraine counted 5,726 Russian violations, with six civilians killed. Russia claimed 4,007 by Ukraine, most of them drone strikes. Reuters could not verify either count.",
+      "After it expired, Ukraine's air force reported a ballistic missile alert over the Chernihiv region, drones and guided bombs. No damage from these had been reported (The Defense Post).",
+      "Each side freed 350 prisoners on 31 December 2026, and another exchange of about 500 each is planned around 7 January. The next truce is due to start late on 5 January."
+     ],
+     "sources": [
+      {
+       "name": "The Defense Post",
+       "url": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/"
+      },
+      {
+       "name": "Irish Times / Reuters",
+       "url": "https://www.irishtimes.com/world/europe/2027/01/01/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations/"
+      },
+      {
+       "name": "PBS / AP",
+       "url": "https://pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+      }
+     ]
+    },
+    {
+     "id": "iran-strikes-world-reaction",
+     "title": "Britain, Saudi Arabia, Italy and Australia call for restraint after the strikes on Iran",
+     "summary": "No statement by Russia, China or the United Nations on the new strikes was found at the time of writing.",
+     "score": 77,
+     "heat": "NBC, CBS, PBS, The Hill, ABC Australia",
+     "tags": [
+      "diplomacy",
+      "Iran"
+     ],
+     "detail": [
+      "British Prime Minister Andy Burnham's office said Burnham had urged Trump before the attack to consider every alternative. Saudi Arabia expressed \"grave concern\", and two sources told CBS that Crown Prince Mohammed bin Salman had tried to talk Trump out of it.",
+      "Australian Prime Minister Anthony Albanese called the action \"deeply concerning\" and urged Iran to stop attacks on shipping and reopen the Strait of Hormuz. Italian Deputy Prime Minister Antonio Tajani asked all sides to avoid further escalation.",
+      "Israeli Foreign Minister Yair Lapid said Israel does not want to widen the operation to other fronts."
+     ],
+     "sources": [
+      {
+       "name": "CBS News live updates",
+       "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+       "name": "ABC Australia",
+       "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/amp/"
+      },
+      {
+       "name": "NBC News live blog",
+       "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      }
+     ]
+    },
+    {
+     "id": "gaza-new-year-toll-rises-20",
+     "title": "Death toll from Israeli strikes in Gaza on New Year's Day rises to at least 20",
+     "summary": "Palestinian officials gave the figure to Reuters. It was Gaza's deadliest day since Israeli Prime Minister Gadi Eisenkot took office on 10 December.",
+     "score": 73,
+     "heat": "Reuters, AFP, Euronews and others",
+     "tags": [
+      "Gaza",
+      "Israel"
+     ],
+     "detail": [
+      "Seven members of one family died when a home in Gaza City's Tuffah district was hit. Euronews put the day's toll at 18 or more, and Reuters later reported at least 20.",
+      "Israel's military said it killed more than five members of Hamas and Islamic Jihad. It said the Deir al-Balah mayor's son, who was among the dead, belonged to Hamas, but gave no evidence (Euronews).",
+      "Gaza's Hamas-run health ministry counts 1,856 deaths since the October 2025 ceasefire. Israeli Defence Minister Avigdor Liberman warned of a full use of force if Hamas is not disarmed within 90 days."
+     ],
+     "sources": [
+      {
+       "name": "RTE / Reuters",
+       "url": "https://www.rte.ie/news/middle-east/2027/0101/1604450-gaza-middle-east/"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+      }
+     ]
+    },
+    {
+     "id": "yemen-taiz-mosque-cement-factory",
+     "title": "Yemen's government says a Houthi strike hit a Taiz mosque during Friday prayers, as Houthis blame Saudi Arabia for 11 deaths",
+     "summary": "The two attacks were reported on 1 January 2027. Each casualty claim comes from one side only.",
+     "score": 64,
+     "heat": "Reuters and The National; moderate coverage",
+     "tags": [
+      "Yemen",
+      "Houthis",
+      "Saudi Arabia"
+     ],
+     "detail": [
+      "Yemen's internationally recognised government said dozens were killed or wounded at the Uqba Ibn Nafi' mosque in Taiz. The Houthis had not commented (The National).",
+      "Houthi-run Al Masirah TV said a Saudi air strike on workers' housing at a cement factory north of Sanaa killed 11 and wounded 17. Reuters confirmed the location of the video but not the date it was filmed, and Saudi officials had not responded."
+     ],
+     "sources": [
+      {
+       "name": "The National",
+       "url": "https://thenationalnews.com/news/mena/2027/01/01/dozens-hurt-as-houthis-strike-taiz-mosque-during-friday-prayers-yemen-government-says"
+      },
+      {
+       "name": "Al-Monitor / Reuters",
+       "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa"
+      }
+     ],
+     "about": "The Houthis are an Iran-aligned movement that controls much of northern Yemen. Taiz is a large city they have besieged since October.",
+     "unverified": true
+    },
+    {
+     "id": "lebanon-army-24-wounded-protests",
+     "title": "Lebanon's army says 24 soldiers and security personnel were wounded in Hezbollah supporters' protests",
+     "summary": "The army says attackers used weapons including a hand grenade. It denied that a soldier had been killed.",
+     "score": 55,
+     "heat": "Arab News, Reuters and regional press",
+     "tags": [
+      "Lebanon",
+      "Hezbollah"
+     ],
+     "detail": [
+      "The clashes took place in Beirut on New Year's Eve, when protesters blocked roads including the one to the airport. Two of the wounded are in serious condition and two people were arrested, the army said.",
+      "The protests follow a 1 December cabinet decision to try 13 people accused of smuggling explosives for Hezbollah. Hezbollah leader Naim Qassem said the protests would go on but that the group does not want internal conflict."
+     ],
+     "sources": [
+      {
+       "name": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/lebanese-army-says-24-security-personnel-wounded-denies-soldier-killed-in-new-years-eve-protests-3018490"
+      }
+     ]
+    },
+    {
+     "id": "sudan-gedaref-flight-ethiopia",
+     "title": "Families flee Sudan's Gedaref state as the army accuses Ethiopia of backing its enemy",
+     "summary": "Ethiopia denies helping the paramilitary Rapid Support Forces. The UN says more than 200,000 refugees and displaced people in the state are at risk.",
+     "score": 50,
+     "heat": "AFP via Africanews; moderate coverage",
+     "tags": [
+      "Sudan",
+      "Ethiopia"
+     ],
+     "detail": [
+      "AFP reported people leaving the border village of Gallabat, some of them leaving elderly relatives behind. The UN figures are more than 55,000 refugees and 150,000 displaced people in Gedaref.",
+      "Sudan declared Ethiopia an \"aggressor state\" this week, and Ethiopia says Sudan supports rebels inside Ethiopia. Neither claim has been proved."
+     ],
+     "sources": [
+      {
+       "name": "Africanews / AFP",
+       "url": "http://www.africanews.com/2027/01/01/sudanese-forced-to-abandon-their-elderly-as-they-flee-fighting-in-gedaref/"
+      }
+     ]
+    },
+    {
+     "id": "congo-humanitarian-pause-accusations",
+     "title": "One-month pause in fighting in eastern Congo starts with the rebels alleging violations",
+     "summary": "The government and the rebel alliance led by former president Joseph Kabila agreed to stop fighting from 31 December. The rebels accused the army of attacks within hours.",
+     "score": 45,
+     "heat": "Africanews and allAfrica; moderate coverage",
+     "tags": [
+      "DR Congo"
+     ],
+     "detail": [
+      "The renewable pause covers all active fronts, a joint statement says. A rebel spokesperson accused government forces of using artillery and drones against civilians at Bitare in South Kivu on 1 January 2027. The government had not replied.",
+      "People in Uvira told Africanews that fighting there had stopped. The UN says fighting in South Kivu has displaced more than 150,000 people since late November."
+     ],
+     "sources": [
+      {
+       "name": "allAfrica",
+       "url": "https://allafrica.com/stories/202701010195.html"
+      },
+      {
+       "name": "Africanews",
+       "url": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"
+      }
+     ],
+     "about": "The rebel alliance, called the FRN, is the successor to the coalition that included the M23 armed group."
+    },
+    {
+     "id": "pakistan-163-strikes-afghanistan-2026",
+     "title": "Pakistan says it struck inside Afghanistan 163 times in 2026",
+     "summary": "Islamabad claims 871 militants and helpers were killed. The Taliban government accuses it of killing civilians.",
+     "score": 43,
+     "heat": "VOA and regional press",
+     "tags": [
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "detail": [
+      "Pakistan's information ministry published the tally on 31 December 2026, and the figures are its own.",
+      "For a strike in Paktika province on 23 December, the Taliban reported 12 civilians dead and the UN confirmed at least eight. By September the UN had counted more than 1,100 civilians killed or injured by cross-border attacks in 2026 (VOA)."
+     ],
+     "sources": [
+      {
+       "name": "VOA",
+       "url": "https://voanews.com/a/pakistan-says-it-carried-out-more-than-160-strikes-in-afghanistan-in-2026/8242801.html"
+      }
+     ],
+     "unverified": true
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "stories": [
+    {
+     "id": "gurez-avalanche-toll-72",
+     "title": "Gurez avalanche toll in Kashmir reaches 72, police say, with 10 people still missing",
+     "summary": "The dead are from five villages in Jammu and Kashmir's Bandipora district. The search paused for bad weather on 1 January and was due to resume on 2 January, with more snow forecast.",
+     "score": 93,
+     "heat": "Ground News: 123 sources and 273 articles; The Hindu, AFP, CBS, CNN, Al Jazeera",
+     "tags": [
+      "Kashmir",
+      "disaster"
+     ],
+     "detail": [
+      "Police count 47 dead at GG Sheikh village (also written Gund Gul Sheikh), 13 at Abdulahan, 6 at Badogam, 4 at Angaikot and 2 at Mazgund, Rising Kashmir reports. Eight of the missing are from GG Sheikh.",
+      "Other counts are lower. Chief Minister Omar Abdullah's figure of 49 covers only two of the villages and appears to be older. Yesterday's edition gave 36, which was the count for GG Sheikh alone.",
+      "The avalanche at GG Sheikh struck on 27 December 2026, but the area was cut off and word took days to get out. A 17-year-old was rescued alive after nearly five days, and 120 civilians were evacuated on 1 January.",
+      "Jammu and Kashmir's forest minister has ordered a seven-day inquiry into a delayed clearance for avalanche protection work. Prime Minister Narendra Modi announced Rs 2 lakh for each bereaved family (CBS).",
+      "No recovery update from 2 January was found at the time of writing."
+     ],
+     "sources": [
+      {
+       "name": "Rising Kashmir",
+       "url": "https://risingkashmir.com/top-stories/gurez-avalanche-toll-mounts-to-72-10-missing-12977601"
+      },
+      {
+       "name": "The Wire",
+       "url": "https://m.thewire.in/article/environment/thirteen-killed-in-fresh-kashmir-avalanche-as-gurez-toll-hits-72"
+      },
+      {
+       "name": "France 24 / AFP",
+       "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+      },
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/article/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65_fbe472"
+      }
+     ],
+     "about": "Gurez is a remote valley close to the Line of Control with Pakistan. Snow usually cuts its road for months each winter."
+    },
+    {
+     "id": "imd-2026-warmest-year",
+     "title": "2026 was India's warmest year since records began in 1901, the weather department says",
+     "summary": "The average temperature was 0.67°C above normal, just ahead of 2024. Rainfall was 86% of the long-term average.",
+     "score": 70,
+     "heat": "Ground News: 17 sources; ThePrint, DT Next, Daily Jagran",
+     "tags": [
+      "climate"
+     ],
+     "detail": [
+      "The India Meteorological Department said the previous record, set in 2024, was 0.65°C above normal. October to December 2026 was 0.87°C above normal (DT Next).",
+      "The department links the late-year heat to the El Niño weather pattern, which it expects to last until May 2027."
+     ],
+     "sources": [
+      {
+       "name": "DT Next",
+       "url": "https://www.dtnext.in/news/national/2026-indias-warmest-year-since-1901-imd"
+      },
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/article/india-has-never-been-this-hot-imd-says-2026-was-the-warmest-year-in-125-years"
+      }
+     ]
+    },
+    {
+     "id": "gst-arrest-power-removed",
+     "title": "President Murmu approves GST changes that take away tax officers' power to arrest",
+     "summary": "Penalties are also eased. The change for central GST starts only on 1 April 2027.",
+     "score": 66,
+     "heat": "ANI, Business Standard, The Federal, National Herald",
+     "tags": [
+      "tax",
+      "economy"
+     ],
+     "detail": [
+      "The threshold for prosecution rises to Rs 5 crore, the general penalty falls from Rs 25,000 to Rs 10,000 and no notice will be sent for amounts below Rs 10,000, The Federal reports.",
+      "The changes for integrated GST, which covers trade between states, took effect on 1 January 2027. Those for central and union territory GST follow on 1 April."
+     ],
+     "sources": [
+      {
+       "name": "The Federal",
+       "url": "https://thefederal.com/category/business/gst-legislation-gets-presidential-assent-curbs-arrest-powers-of-officers-268114"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://www.business-standard.com/economy/news/president-murmu-gives-assent-to-three-gst-bills-to-ease-compliance-burden-127010100986_1.html"
+      }
+     ]
+    },
+    {
+     "id": "pentagon-report-arunachal-pakistan",
+     "title": "Pentagon report says China treats its claim to Arunachal Pradesh as a \"core interest\"; Beijing repeats the claim",
+     "summary": "The US report also says China's support for Pakistan hurt its efforts to improve ties with India.",
+     "score": 62,
+     "heat": "Ground News: 15 sources (14% left, 15% centre, 71% right)",
+     "tags": [
+      "China",
+      "defence"
+     ],
+     "detail": [
+      "The report covers 2025. It notes fewer Chinese troops along the disputed border and the return of direct flights, but lists a large dam in Tibet and support for Pakistan during Operation Sindoor as obstacles (ThePrint).",
+      "China's defence ministry spokesperson restated the claim to the state on 31 December 2026, calling it \"Zangnan\" (Millennium Post). No Indian government reply to this report was found."
+     ],
+     "sources": [
+      {
+       "name": "ThePrint",
+       "url": "https://theprint.in/diplomacy/fewer-troops-at-lac-but-beijings-arunachal-claim-support-to-pakistan-cloud-india-china-thaw-pentagon/3140339/"
+      },
+      {
+       "name": "Millennium Post",
+       "url": "https://www.millenniumpost.in/nation/beijing-renews-claim-on-arunachal-sticks-to-zangnan-label-689065"
+      },
+      {
+       "name": "Ground News",
+       "url": "https://ground.news/article/arunachal-core-interest-pakistan-armed-with-jets-us-flags-chinas-india-game"
+      }
+     ]
+    },
+    {
+     "id": "india-markets-oil-rupee-before-strikes",
+     "title": "Indian shares slipped and the rupee weakened on 1 January, before the new strikes on Iran",
+     "summary": "Markets are closed for the weekend, so Monday 4 January will be the first chance for traders to react to the attack.",
+     "score": 61,
+     "heat": "ETV Bharat, Daily Pioneer and the business press",
+     "tags": [
+      "markets",
+      "oil"
+     ],
+     "detail": [
+      "The Sensex closed at 82,154.55, down 0.12%, and the Nifty at 25,275.50, down 0.14% (ETV Bharat). Worry about oil weighed on both.",
+      "The rupee fell 44 paise to 93.90 per US dollar in early trade. Brent crude stood at $90.33 a barrel. India imports most of its oil, so a further rise would push up costs."
+     ],
+     "sources": [
+      {
+       "name": "ETV Bharat",
+       "url": "https://etvbharat.com/en/business/stock-market-news-on-january-1-2027-bse-sensex-nifty-crudeoil-prices-fii-enn27010101164"
+      },
+      {
+       "name": "Daily Pioneer",
+       "url": "https://dailypioneer.com/business/rupee-falls-44-paise-93-90-crude-oil-surge-2027"
+      }
+     ]
+    },
+    {
+     "id": "rozgar-mela-71000-letters",
+     "title": "Modi is due to hand out more than 71,000 government job letters on 2 January",
+     "summary": "Prime Minister Narendra Modi was scheduled to speak by video link at 11 am at the 21st Rozgar Mela, a national job fair.",
+     "score": 56,
+     "heat": "Wide coverage, mostly from government releases",
+     "tags": [
+      "jobs",
+      "politics"
+     ],
+     "detail": [
+      "Incentives of about Rs 3,900 crore are also to be released under a scheme for first-time employees and their employers, Telangana Today reports. The figures are the government's.",
+      "About 13.45 lakh letters have been given out across all editions. This was written before the event."
+     ],
+     "sources": [
+      {
+       "name": "Telangana Today",
+       "url": "https://telanganatoday.com/pm-modi-to-distribute-71-000-job-letters"
+      }
+     ]
+    },
+    {
+     "id": "minamarg-avalanche-toll-8",
+     "title": "Separate avalanches at Minamarg in Ladakh have killed eight people",
+     "summary": "A truck driver's body was recovered on 1 January beside the Srinagar-Leh highway. These deaths are not part of the Gurez toll.",
+     "score": 54,
+     "heat": "PTI, Kashmir Observer, Kashmir Life, DT Next",
+     "tags": [
+      "Ladakh",
+      "disaster"
+     ],
+     "detail": [
+      "The avalanches struck on 26 December 2026. The Army said 60 stranded civilians and tourists were evacuated near the Zojila Tunnel on 1 January, which brings the number rescued to 153 (PTI).",
+      "More than 530 stranded people were in shelters."
+     ],
+     "sources": [
+      {
+       "name": "Kashmir Images / PTI",
+       "url": "https://thekashmirimages.com/2027/01/02/death-toll-rises-to-8-in-minamarg-avalanche-as-rescuers-recover-truckers-body-60-stranded-evacuated/"
+      }
+     ]
+    },
+    {
+     "id": "sports-federations-suspended-follow-up",
+     "title": "Boxing and golf federations suspended by the Sports Ministry are to get temporary committees",
+     "summary": "The ministry blames infighting in the Boxing Federation of India and an expired leadership term at the Indian Golf Union.",
+     "score": 52,
+     "heat": "Cluster of 15 articles; ANI, National Herald, India Today; second day",
+     "tags": [
+      "sport"
+     ],
+     "detail": [
+      "The Indian Olympic Association must set up the committees, which will write new constitutions. Elections are reported to be due within six months.",
+      "The ministry describes a feud between boxing president Ajay Singh and secretary general Pramod Kumar. In golf, rival factions have competed since December 2024 and the recognised executive's term ended on 14 December 2026 (The Federal)."
+     ],
+     "sources": [
+      {
+       "name": "The Federal",
+       "url": "https://thefederal.com/category/sports/sports-ministry-suspends-boxing-federation-indian-golf-union-268112"
+      },
+      {
+       "name": "Particle",
+       "url": "https://particle.news/story/sports-ministry-suspends-indias-boxing-and-golf-federations"
+      }
+     ]
+    },
+    {
+     "id": "isro-14-launches-2027",
+     "title": "ISRO aims for at least 14 launches in 2027, up from four in 2026",
+     "summary": "The plan includes an uncrewed flight of Gaganyaan, India's human spaceflight programme.",
+     "score": 50,
+     "heat": "Regional and national press",
+     "tags": [
+      "space"
+     ],
+     "detail": [
+      "ISRO chairman V. Narayanan gave the target in Puri on 31 December 2026 (Sambad). Minister Jitendra Singh also told the Lok Sabha that private companies and ISRO's commercial arm plan seven more launches. This is a target, and ISRO flew far fewer last year."
+     ],
+     "sources": [
+      {
+       "name": "Sambad",
+       "url": "https://sambadenglish.com/latest-news/isro-to-undertake-at-least-14-rocket-launches-in-2027-uncrewed-gaganyaan-mission-targeted-chairman-v-narayanan-12969740"
+      },
+      {
+       "name": "India News Network",
+       "url": "https://www.indianewsnetwork.com/en/isro-plans-14-launches-2027-private-participation-not-eroding-capabilities-lok-sabha-20270101"
+      }
+     ]
+    },
+    {
+     "id": "bjp-up-candidates-30-percent",
+     "title": "BJP may replace more than 30% of its candidates in the 2027 Uttar Pradesh election, a report says",
+     "summary": "District units have reportedly been asked to send names within 15 days. The party has not confirmed the figure.",
+     "score": 48,
+     "heat": "Two or three outlets",
+     "tags": [
+      "politics",
+      "Uttar Pradesh"
+     ],
+     "detail": [
+      "A first list could come by the end of January 2027, according to a Deccan Chronicle report relayed by Indian Opinion. The original article was not read."
+     ],
+     "sources": [
+      {
+       "name": "Indian Opinion",
+       "url": "https://indianopinion.org/bjp-reshapes-uttar-pradesh-poll-strategy-before-2027-elections/"
+      }
+     ],
+     "unverified": true
+    },
+    {
+     "id": "customs-amnesty-budget-2027",
+     "title": "Government weighs a one-time customs amnesty for small taxpayers in the next Budget, an official says",
+     "summary": "The plan would aim at disputes worth about Rs 20,000 crore to Rs 30,000 crore. It rests on one unnamed official.",
+     "score": 38,
+     "heat": "One original report (Moneycontrol), relayed by others",
+     "tags": [
+      "Budget",
+      "tax"
+     ],
+     "detail": [
+      "A parliamentary committee put all customs cases at about Rs 89,000 crore as of December 2024. The report does not define \"small taxpayer\", and the government has not confirmed the plan."
+     ],
+     "sources": [
+      {
+       "name": "India Shipping News",
+       "url": "https://indiashippingnews.com/export-import/budget-2027-28-govt-examining-customs-amnesty-scheme-proposal-for-small-taxpayers/"
+      }
+     ],
+     "unverified": true
+    }
+   ]
+  },
+  {
+   "id": "cinema",
+   "title": "Cinema",
+   "stories": [
+    {
+     "id": "king-day-9-new-year-jump",
+     "title": "Shah Rukh Khan's King jumps about 43% on New Year's Day to roughly Rs 236 crore net in India",
+     "summary": "Sacnilk estimates Rs 15 crore net for Friday 1 January. Other trackers put the total lower.",
+     "score": 84,
+     "heat": "Every Indian box office tracker; the most covered Hindi film of the week",
+     "tags": [
+      "Bollywood",
+      "box office"
+     ],
+     "detail": [
+      "Sacnilk puts King at Rs 235.95 crore net in India and Rs 462.89 crore gross worldwide after nine days.",
+      "Bollywood Hungama projected about Rs 16 crore for the day but a lower total of about Rs 229 crore. Pinkvilla had Rs 211 crore after eight days. All are estimates, and no producer figure was found."
+     ],
+     "sources": [
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_9"
+      },
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-estimate-day-9-shah-rukh-khan-starrer-witnesses-51-growth-on-new-years-day-set-to-collect-rs-16-crores/"
+      },
+      {
+       "name": "Pinkvilla",
+       "url": "https://pinkvilla.com/entertainment/box-office/king-opening-week-box-office-collections-shah-rukh-khan-led-action-thriller-collects-rs-210-crore-in-8-days-in-india-1407229"
+      }
+     ]
+    },
+    {
+     "id": "avengers-doomsday-third-weekend",
+     "title": "Avengers: Doomsday is at about $1.71 billion worldwide and set to win a third weekend",
+     "summary": "Forecasts for the 1 to 3 January weekend in North America run from $50 million to more than $60 million.",
+     "score": 83,
+     "heat": "Deadline, Boxoffice Pro, The Numbers, Box Office Mojo",
+     "tags": [
+      "Hollywood",
+      "box office"
+     ],
+     "detail": [
+      "The Numbers lists $713.8 million in North America and $995.9 million elsewhere through 31 December 2026. Deadline reported $13.1 million in North America on New Year's Eve.",
+      "Boxoffice Pro expects $50 million to $60 million for the weekend. No actual New Year's Day figure was found."
+     ],
+     "sources": [
+      {
+       "name": "The Numbers",
+       "url": "https://www.the-numbers.com/movie/Avengers-Doomsday-(2026)"
+      },
+      {
+       "name": "Boxoffice Pro",
+       "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/"
+      },
+      {
+       "name": "Deadline",
+       "url": "https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/"
+      }
+     ]
+    },
+    {
+     "id": "irandu-vaanam-doubles-new-year",
+     "title": "Tamil romance Irandu Vaanam nearly doubles its takings on New Year's Day, ahead of King",
+     "summary": "Sacnilk estimates Rs 20.95 crore net in India for Irandu Vaanam on 1 January, against Rs 15 crore for Shah Rukh Khan's King.",
+     "score": 76,
+     "heat": "Sacnilk, Bollywood Hungama, Pinkvilla",
+     "tags": [
+      "Tamil cinema",
+      "box office"
+     ],
+     "detail": [
+      "Sacnilk puts Irandu Vaanam at Rs 90.55 crore net in India and Rs 139.10 crore gross worldwide after eight days. These are estimates.",
+      "Bollywood Hungama also had it ahead on 31 December, Rs 10.82 crore to King's Rs 10.57 crore. It put all films in India that day at Rs 44.16 crore, up about 10% on Wednesday."
+     ],
+     "sources": [
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_8"
+      },
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-31-december-new-years-eve-collections-rise-10-to-rs-44-16-crores-irandu-vaanam-beats-king-while-jumanji-opens-at-rs-7-57-crores/"
+      }
+     ],
+     "about": "Irandu Vaanam is a Tamil film starring Vishnu Vishal and Mamitha Baiju, released on 25 December 2026."
+    },
+    {
+     "id": "dune-part-three-405-million",
+     "title": "Dune: Part Three has passed $400 million worldwide, ahead of Part Two at the same stage",
+     "summary": "Trade outlets estimate about $405 million after 13 days. Lower totals on tracker sites appear to be out of date.",
+     "score": 71,
+     "heat": "TheWrap, Hollywood Reporter, Deadline",
+     "tags": [
+      "Hollywood",
+      "box office"
+     ],
+     "detail": [
+      "TheWrap gives $180 million in North America and $225 million elsewhere. Dune: Part Two had about $389.5 million at that point.",
+      "Yesterday's edition said a lower figure of $372.7 million was unresolved. That total, from Box Office Mojo, seems to use an international number last updated on 27 December. This is our reading and the site has not said so."
+     ],
+     "sources": [
+      {
+       "name": "TheWrap via Yahoo",
+       "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-crosses-400-162225156.html"
+      },
+      {
+       "name": "Box Office Mojo",
+       "url": "https://www.boxofficemojo.com/title/tt31378509/"
+      },
+      {
+       "name": "Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/"
+      }
+     ]
+    },
+    {
+     "id": "salman-khan-bruised-eye-photo",
+     "title": "Salman Khan's New Year photo shows a swollen eye, and he gives no explanation",
+     "summary": "Fans are asking whether it is an injury or make-up for a film. Neither Khan nor his team has said.",
+     "score": 68,
+     "heat": "Gulf News, Telangana Today and many entertainment sites",
+     "tags": [
+      "Bollywood"
+     ],
+     "detail": [
+      "The caption reads \"Happy New Year, guys, and adios amigos\" (Gulf News). Khan had announced a film called Monster on his birthday, 27 December 2026, due on 27 May 2027. No source links the photo to that film."
+     ],
+     "sources": [
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/entertainment/bollywood/salman-khan-extends-new-year-greetings-with-bruised-eye-fans-concerned-1.500802811"
+      },
+      {
+       "name": "Telangana Today",
+       "url": "https://telanganatoday.com/salman-khan-s-instagram-post-showing-bruised-face-worries-fans"
+      }
+     ]
+    },
+    {
+     "id": "love-and-war-new-year-posters",
+     "title": "Love & War posters show Ranbir Kapoor, Alia Bhatt and Vicky Kaushal three weeks before release",
+     "summary": "Director Sanjay Leela Bhansali's film is due in cinemas on 21 January 2027.",
+     "score": 64,
+     "heat": "Bollywood Hungama confirmed; wider coverage likely but not checked",
+     "tags": [
+      "Bollywood"
+     ],
+     "detail": [
+      "The three character posters came out on 1 January 2027. Ranbir Kapoor plays Samar, Alia Bhatt plays Rozy and Vicky Kaushal plays Karam, Bollywood Hungama reports."
+     ],
+     "sources": [
+      {
+       "name": "Bollywood Hungama",
+       "url": "https://www.bollywoodhungama.com/news/features/love-war-new-posters-of-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-unveiled-on-new-year/"
+      }
+     ],
+     "link": {
+      "name": "The posters",
+      "url": "https://www.bollywoodhungama.com/news/features/love-war-new-posters-of-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-unveiled-on-new-year/"
+     }
+    },
+    {
+     "id": "box-office-2026-10-6-billion-2027-forecast",
+     "title": "North American cinemas may have taken $10.6 billion in 2026, and one forecast sees a small dip in 2027",
+     "summary": "The final count will show whether 2026 beat the $10.61 billion of 2009.",
+     "score": 62,
+     "heat": "Deadline, TheWrap, Gower Street",
+     "tags": [
+      "Hollywood",
+      "box office"
+     ],
+     "detail": [
+      "Deadline, citing preliminary Rentrak data, puts 2026 up 17% on 2025, with Disney first at $2.42 billion. TheWrap says more than $10.5 billion and a 20% rise.",
+      "Gower Street forecasts about $10.4 billion for 2027 in North America and $34.9 billion worldwide."
+     ],
+     "sources": [
+      {
+       "name": "Deadline",
+       "url": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/2026-box-office-year-in-review/"
+      },
+      {
+       "name": "Gower Street",
+       "url": "https://gower.st/articles/forecast-2027-gower-street-announces-34-9-billion-early-global-box-office-estimate/"
+      }
+     ]
+    },
+    {
+     "id": "jumanji-open-world-india-opening",
+     "title": "Jumanji: Open World passes $90 million in North America and opens well in India",
+     "summary": "The film starring Dwayne Johnson took an estimated Rs 16.85 crore net in its first two days in India.",
+     "score": 60,
+     "heat": "The Numbers, Sacnilk, Boxoffice Pro, Variety",
+     "tags": [
+      "Hollywood",
+      "box office"
+     ],
+     "detail": [
+      "The Numbers lists $91.0 million in North America through 31 December 2026. Sacnilk estimates Rs 7.30 crore net in India on 31 December and Rs 9.55 crore on 1 January.",
+      "Boxoffice Pro forecasts $25 million to $30 million for its second weekend in North America."
+     ],
+     "sources": [
+      {
+       "name": "The Numbers",
+       "url": "https://www.the-numbers.com/movie/Jumanji-Open-World-(2026)"
+      },
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/quicknews/Jumanji_Open_World_2026_Box_Office_Collection_Day_2"
+      }
+     ]
+    },
+    {
+     "id": "critics-choice-3-january-odyssey",
+     "title": "Critics Choice Awards open the awards month on 3 January with The Odyssey on 19 nominations",
+     "summary": "Christopher Nolan's film has the most nominations. Dune: Part Three and the Spanish film La Bola Negra follow with 11 each.",
+     "score": 57,
+     "heat": "Variety, Rotten Tomatoes and the awards press",
+     "tags": [
+      "Hollywood",
+      "awards"
+     ],
+     "detail": [
+      "The Golden Globes follow on 10 January 2027, where The Odyssey leads films with nine nominations. Oscar nominations are due on 21 January (Rotten Tomatoes)."
+     ],
+     "sources": [
+      {
+       "name": "Rotten Tomatoes calendar",
+       "url": "https://editorial.rottentomatoes.com/article/2026-2027-awards-calendar/"
+      },
+      {
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/"
+      }
+     ],
+     "link": {
+      "name": "Awards calendar",
+      "url": "https://editorial.rottentomatoes.com/article/2026-2027-awards-calendar/"
+     }
+    },
+    {
+     "id": "eetha-fifth-week",
+     "title": "Shraddha Kapoor's Eetha gains on New Year's Day in its fifth week",
+     "summary": "Sacnilk estimates Rs 2 crore net for 1 January and Rs 147.60 crore net in India so far.",
+     "score": 44,
+     "heat": "Sacnilk, Koimoi, Pinkvilla",
+     "tags": [
+      "Bollywood",
+      "box office"
+     ],
+     "detail": [
+      "The film, released on 4 December 2026, took an estimated Rs 1.25 crore the day before. Pinkvilla's count is lower, at Rs 134 crore after 27 days."
+     ],
+     "sources": [
+      {
+       "name": "Sacnilk",
+       "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_29"
+      },
+      {
+       "name": "Pinkvilla",
+       "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-shraddha-kapoors-film-collects-rs-1-35-crore-on-4th-wednesday-nets-rs-134-crore-in-27-days-1407217"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
